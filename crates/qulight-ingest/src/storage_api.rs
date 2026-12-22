@@ -107,16 +107,54 @@ pub(crate) fn report_json(
 /// Answers `GET /v1/storage`.
 pub(crate) fn handle<B>(state: &State, req: &Request<B>) -> Response<RespBody> {
     let keyed = api_key(req.headers()).is_some();
-    let project = match authenticate_read(state, req) {
-        Ok(caller) => caller.project,
+    let caller = match authenticate_read(state, req) {
+        Ok(caller) => caller,
         Err(reply) => return reply_response(reply, false),
     };
-    let names: std::collections::HashMap<i64, String> = state.catalog.projects().map_or_else(
-        |_| std::collections::HashMap::new(),
-        |v| v.into_iter().map(|p| (p.id, p.name)).collect(),
-    );
-    let report = state.store.storage_report();
-    let only = keyed.then_some(project);
+    let only = keyed.then_some(caller.project);
+    let names: std::collections::HashMap<i64, String> = if keyed {
+        [(caller.project, caller.project_name)].into()
+    } else {
+        state.catalog.projects().map_or_else(
+            |_| std::collections::HashMap::new(),
+            |v| v.into_iter().map(|p| (p.id, p.name)).collect(),
+        )
+    };
+    let mut report = state.store.storage_report();
+    // A new project can have a retention policy before it stores its first span.
+    // Preserve the usual storage report and never list new names to anonymous clients.
+    if (keyed || caller.access == "local")
+        && req
+            .uri()
+            .query()
+            .is_some_and(|q| q.split('&').any(|s| s == "include_empty=true"))
+    {
+        let stored: std::collections::HashSet<_> =
+            report.projects.iter().map(|p| p.project).collect();
+        for (&project, name) in &names {
+            if !stored.contains(&project) {
+                report.projects.push(qulight_store::ProjectUsage {
+                    project,
+                    retention_days: state
+                        .config
+                        .project_retention_days
+                        .get(name)
+                        .copied()
+                        .unwrap_or(report.default_retention_days),
+                    retention_max_bytes: state
+                        .config
+                        .project_retention_max_bytes
+                        .get(name)
+                        .copied()
+                        .filter(|n| *n > 0),
+                    local_bytes: 0,
+                    remote_bytes: 0,
+                    days: Vec::new(),
+                });
+            }
+        }
+        report.projects.sort_unstable_by_key(|p| p.project);
+    }
     let mut v = report_json(&report, &|id| names.get(&id).cloned(), only);
     v["wal"] = wal_json(&state.pressure.report());
     respond(StatusCode::OK, &v)

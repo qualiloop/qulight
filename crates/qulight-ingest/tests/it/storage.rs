@@ -237,6 +237,19 @@ async fn sealing_retention_and_the_storage_endpoint() {
     drop(catalog);
     let own = storage(addr, Some(&key)).await;
     assert_eq!(own["projects"].as_array().unwrap().len(), 0);
+    let path = "/v1/storage?include_empty=true";
+    let (status, body) = request(addr, "GET", path, Some(&key), Vec::new()).await;
+    assert_eq!(status, StatusCode::OK);
+    let own: Value = serde_json::from_slice(&body).unwrap();
+    assert_eq!(own["projects"].as_array().unwrap().len(), 1);
+    assert_eq!(own["projects"][0]["project"], "other");
+    assert_eq!(own["projects"][0]["retention_days"], 0);
+    assert_eq!(own["projects"][0]["local_bytes"], 0);
+    let (_, body) = request(addr, "GET", path, None, Vec::new()).await;
+    let local: Value = serde_json::from_slice(&body).unwrap();
+    assert_eq!(local["projects"].as_array().unwrap().len(), 2);
+    let (status, _) = request(addr, "GET", path, Some(&ingest_only), Vec::new()).await;
+    assert_eq!(status, StatusCode::FORBIDDEN);
     server.shutdown().await;
 
     // Restart with 1 day for this project: the day before yesterday goes.

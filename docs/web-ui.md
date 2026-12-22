@@ -186,6 +186,24 @@ except new rows in Live.
 
 ## Keys and security
 
+Select **Project** in the bottom bar to see your access or switch projects with
+another read key. Qulight checks the new key before switching. A successful
+switch opens a fresh trace list and clears the previous filters. The browser
+remembers at most one key, and only if you ask it to.
+
+On a shared server, use `auth = "required"` and HTTPS. Give each app an ingest
+key and each teammate a separate read key per project. Expand **Create a
+project on the server** for commands to run against the server's catalog.
+The first key creates the project. See [access scopes and revocation](security.md#who-can-send-and-read).
+
+**Storage → Retention settings** shows the current age limit and previews
+the TOML for an operator to apply on the server. Select a project or, with
+keyless local access, the server default. Zero disables age-based deletion.
+Size caps still apply. Preserve existing project entries when editing the
+[configuration](configuration.md) and restart the server. Environment variables
+and command line flags override the file. Shortening retention can permanently
+remove whole UTC days, including remote copies.
+
 The UI reads data through the [query API](query-api.md) with the same rules as any other
 client. When the server takes data without a key from this machine (the default, loopback
 only), the UI from this machine needs no key. Otherwise it asks for a read key

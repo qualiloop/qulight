@@ -393,6 +393,37 @@ try {
     }
   }
 
+  // Server settings stay a preview. Opening or cancelling a switch needs no new key.
+  await waitFor(`document.querySelector('#project:not([hidden])')`);
+  const settings = await evaluate(`(() => {
+    const $ = s => document.querySelector(s);
+    const button = [...document.querySelectorAll('.line button')].find(b => b.textContent === 'Retention settings');
+    if (!button) return 'Missing retention settings';
+    button.click();
+    const days = $('#retention input');
+    if (!days) return 'Missing retention preview';
+    days.value = '0';
+    days.dispatchEvent(new Event('input'));
+    if ($('#retention code')?.textContent !== 'retention_days = 0') return 'Wrong server default';
+    days.value = '-1';
+    days.dispatchEvent(new Event('input'));
+    if ($('#retention code')) return 'Negative retention produced TOML';
+    $('#retention').close();
+    $('#project').click();
+    const name = $('#project-access details input');
+    if (!name) return 'Missing project setup';
+    name.value = 'invalid;name';
+    name.dispatchEvent(new Event('input'));
+    if ($('#project-access code')) return 'Unsafe project name';
+    name.value = 'team-1';
+    name.dispatchEvent(new Event('input'));
+    const commands = [...document.querySelectorAll('#project-access code')].map(c => c.textContent);
+    $('#project-access').close();
+    if (commands.join('|') !== 'qulight key create team-1 --scope ingest|qulight key create team-1 --scope read') return 'Unexpected project key scopes';
+    return '';
+  })()`);
+  if (settings) fail(settings);
+
   // Live tail: send a span and see it arrive.
   await theme(true);
   await nav('#/live');

@@ -47,8 +47,8 @@ header::before { content: ""; position: absolute; inset: 0 0 auto; height: 2px; 
 #version.available { border-color: var(--c); color: var(--c); background: var(--sel); }
 #updates { width: min(430px, 92vw); }
 #updates a { color: var(--c); text-decoration: underline; }
-#updates .command { display: flex; align-items: center; gap: 8px; padding: 8px; background: var(--h); border-radius: 6px; }
-#updates code { flex: 1; overflow-wrap: anywhere; font: 12px/1.5 var(--mono); }
+.command { display: flex; align-items: center; gap: 8px; padding: 8px; background: var(--h); border-radius: 6px; }
+.command code { flex: 1; overflow-wrap: anywhere; font: 12px/1.5 var(--mono); }
 #search { flex: 1; min-width: 0; height: 32px; padding: 0 12px; border: 1px solid var(--g); border-radius: 8px; background: var(--h); text-overflow: ellipsis; }
 #search:focus { background: var(--b); }
 #search::placeholder { color: var(--d); opacity: 1; }
@@ -62,6 +62,9 @@ nav [aria-current] { color: var(--i); font-weight: 600; box-shadow: inset 0 2px 
 footer > span { padding: 0 12px; overflow: hidden; text-overflow: ellipsis; }
 footer > span:empty { padding: 0; }
 footer > button { border: 0; border-radius: 0; background: none; padding: 0 12px; }
+#project { max-width: 28vw; min-width: 100px; text-align: left; text-overflow: ellipsis; overflow: hidden; }
+#project::after { content: ' ▾'; color: var(--c); }
+#project:hover, #forget-key:hover { background: var(--sel); }
 #say { color: var(--i); }
 
 /* Tables */
@@ -217,6 +220,19 @@ dialog table { border-top: 1px solid var(--g); }
 dialog form p { padding: 4px 0; }
 dialog :is(input:not([type="checkbox"]), select) { width: 100%; height: 34px; padding: 0 10px; border: 1px solid var(--g); border-radius: 6px; background: var(--b); }
 dialog label { display: flex; gap: 6px; align-items: center; padding: 6px 0; }
+#project-access h2 { overflow-wrap: anywhere; }
+#project-access a { color: var(--c); text-decoration: underline; }
+#project-access p { padding-block: 2px; }
+#project-access .btns { padding: 8px 0 0; }
+#project-access button[type="submit"] { color: var(--c); border-color: currentColor; }
+.setup { border-top: 1px solid var(--g); padding: 12px 16px; }
+.setup summary { cursor: pointer; font-weight: 600; }
+details.setup p { padding: 0; margin: 8px 0; }
+.setup .command, .setup input { margin-bottom: 10px; }
+.setup .command { margin-top: 5px; }
+#retention label { display: block; font-weight: 600; }
+#retention :is(select, input) { margin: 4px 0 0; font-weight: 400; }
+#retention p { padding: 4px 0; }
 .pick button { display: block; width: 100%; min-height: 34px; text-align: left; border-width: 0 0 1px; border-radius: 0; overflow-wrap: anywhere; }
 .btns { display: flex; justify-content: flex-end; gap: 8px; padding: 10px 16px; }
 button.danger { color: var(--r); border-color: var(--r); font-weight: 600; }
@@ -236,7 +252,7 @@ button.danger { color: var(--r); border-color: var(--r); font-weight: 600; }
   nav a { flex: 1; text-align: center; padding: 0 4px; line-height: 40px; }
   footer > button { order: 9; border-top: 1px solid var(--g); min-width: 40px; }
   footer > span { flex: 0 1 auto; }
-  #project { order: -1; flex: 1 1 110px; max-width: 55vw; }
+  #project { order: -1; flex: 1 1 110px; max-width: 55vw; border-top: 0; }
   #forget-key { order: 0; border-top: none; }
   #sum, #row, #say { max-width: 100%; }
   header kbd, header label, #brand { display: none; }

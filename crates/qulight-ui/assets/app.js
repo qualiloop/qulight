@@ -159,6 +159,7 @@ async function api(path, params, opt = {}) {
       const body = await r.json().catch(() => ({}));
       valid();
       await askKey(r.status, body.error && body.error.message);
+      valid();
       continue;
     }
     if (!r.ok) {
@@ -246,24 +247,70 @@ function sessionView(view, pages) {
   return view;
 }
 
-function askKey(status, message) {
+const projectName = /^[a-z0-9][a-z0-9_-]{0,63}$/;
+const command = (text) => h('div', { class: 'command' }, h('code', { text }),
+  btn('Copy', () => copy(text, 'Command'), { 'aria-label': 'Copy ' + text }));
+
+function projectSetup() {
+  const name = h('input', { placeholder: 'my-app', maxlength: 64, 'aria-label': 'New project name', autocomplete: 'off', spellcheck: 'false' });
+  const commands = h('div', {});
+  name.oninput = () => {
+    const v = name.value;
+    commands.replaceChildren();
+    if (!v) return;
+    if (!projectName.test(v)) {
+      commands.append('Start with a lowercase letter or digit. Use only lowercase letters, digits, hyphens and underscores.');
+      return;
+    }
+    commands.append('For the app (send only)', command('qulight key create ' + v + ' --scope ingest'),
+      'For the viewer (read only)', command('qulight key create ' + v + ' --scope read'),
+      'Paste the read key above. Give each teammate a separate key so you can revoke access individually.');
+  };
+  return h('details', { class: 'setup' }, h('summary', { text: 'Create a project on the server' }),
+    h('p', { text: 'Enter a name to get the commands. Run them on the server with the same --data-dir or --config used at startup. The first key creates the project.' }),
+    name, commands);
+}
+
+function askKey(status, message, active) {
   if (auth.waiting) return auth.waiting;
   auth.waiting = new Promise((resolve) => {
     const input = h('input', { type: 'password', autocomplete: 'off', spellcheck: 'false', placeholder: 'ql_...', 'aria-label': 'API key' });
     const remember = h('input', { type: 'checkbox' });
     const err = h('div', { class: 'r', role: 'alert' });
-    const dlg = h('dialog', { 'aria-labelledby': 'key-h' },
-      h('h2', { id: 'key-h', text: status === 403 ? 'This key cannot read' : 'API key needed' }),
-      h('p', { text: status === 403
-        ? 'The key you gave may only send data. Create one that can read: qulight key create <project> --scope read'
-        : 'This server needs a key to read. Paste a read key (qulight key create <project> --scope read).' }),
-      message && auth.key && status !== 403 ? h('p', { class: 'd', text: message }) : null,
-      h('form', { method: 'dialog', onsubmit: (e) => {
+    const submit = h('button', { type: 'submit', text: active ? 'Switch project' : 'Use key' });
+    const dlg = h('dialog', { id: 'project-access', 'aria-labelledby': 'key-h' },
+      h('h2', { id: 'key-h', text: active ? 'Project ' + active.project : 'API key needed' }),
+      active && h('p', { class: 'd' }, active.access, ' · ', h('a', { href: '#/storage', text: 'Storage and retention', onclick: () => dlg.close() })),
+      h('p', { text: active ? 'Paste a read key to switch projects or change your access.'
+        : 'Ask the server operator for a read key for your project.' }),
+      h('form', { method: 'dialog', onsubmit: async (e) => {
         e.preventDefault();
+        if (submit.disabled) return;
         const v = input.value.trim();
         // Other characters cannot be sent in a header.
         if (!/^[!-~]+$/.test(v)) { err.textContent = v ? 'This is not a key: keys have no spaces or special letters.' : 'Paste a key first.'; return; }
+        // Verify before replacing a working key or discarding the current view.
+        submit.disabled = input.disabled = true;
+        err.textContent = '';
+        try {
+          const r = await fetch('/api/v1/me', { headers: { authorization: 'Bearer ' + v }, redirect: 'error', cache: 'no-store' });
+          if (r.status === 403) { err.textContent = 'This key can only send data. Use a read key.'; return; }
+          if (r.status === 401) { err.textContent = 'This server did not recognize that key.'; return; }
+          if (!r.ok || !(await r.json()).project) throw new Error();
+        } catch {
+          err.textContent = 'Could not check the key. Check the server connection and try again.';
+          return;
+        } finally {
+          submit.disabled = input.disabled = false;
+          if (dlg.open && err.textContent) input.focus();
+        }
+        if (!dlg.open) return;
         const replacing = auth.key !== v;
+        if (replacing && (active || auth.key)) {
+          history.replaceState(null, '', '#/traces');
+          remembered = null;
+          navigations = 0;
+        }
         auth.key = v;
         if (replacing) auth.generation++;
         viewCache.clear();
@@ -271,6 +318,8 @@ function askKey(status, message) {
           asking = null;
           clearTimeout(checkTimer);
           put('#project', '');
+          $('#project').hidden = true;
+          $('#project').onclick = null;
           $('#version').hidden = true;
           for (const old of document.querySelectorAll('dialog')) if (old !== dlg) old.remove();
           reload(true);
@@ -283,11 +332,15 @@ function askKey(status, message) {
         dlg.close();
       } },
         input,
-        h('label', {}, remember, 'Remember on this device (stored in this browser)'),
+        h('label', {}, remember, 'Remember this key in this browser'),
+        auth.remembered && h('p', { class: 'd', text: 'Switching removes the previously saved key.' }),
         err,
-        h('button', { type: 'submit', text: 'Use key' })));
+        h('div', { class: 'btns' }, active && btn('Cancel', () => dlg.close()), submit)),
+      projectSetup());
+    if (status === 403) err.textContent = 'This key cannot read. Ask for a read key.';
+    else if (message && auth.key) err.textContent = message;
     dlg.addEventListener('close', () => { dlg.remove(); auth.waiting = null; showKeyButton(); showProject(); resolve(); });
-    dlg.addEventListener('cancel', (e) => e.preventDefault());
+    if (!active) dlg.addEventListener('cancel', (e) => e.preventDefault());
     document.body.append(dlg);
     dlg.showModal();
     input.focus();
@@ -302,10 +355,12 @@ function showProject() {
   clearTimeout(checkTimer);
   const pending = api('me').then((me) => {
     if (asking !== pending) return;
-    put('#project', 'Project ' + me.project);
     const access = { read: 'Read only', full: 'Read and send', admin: 'Read, send and delete', local: 'Local access without a key, including deletion', anonymous: 'Anonymous read and send' }[me.access];
-    $('#project').title = 'Project ' + me.project + (access ? ' / ' + access : '');
-    if (me.access) put('#project', 'Project ' + me.project + ' / ' + me.access);
+    const project = $('#project');
+    project.hidden = false;
+    project.title = 'Switch project · ' + me.project + ' · ' + (access || me.access);
+    put('#project', 'Project ' + me.project + (me.access ? ' / ' + me.access : ''));
+    project.onclick = () => askKey(null, null, { project: me.project, access });
     if (!me.update) return;
     const u = me.update;
     const button = $('#version');
@@ -324,8 +379,6 @@ function showProject() {
 function updateDialog(me, available) {
   const u = me.update;
   const newer = ['available', 'manual'].includes(u.status);
-  const command = (text) => h('div', { class: 'command' }, h('code', { text }),
-    btn('Copy', () => copy(text, 'Command'), { 'aria-label': 'Copy ' + text }));
   const note = (text) => h('p', { text });
   const checks = {
     off: 'Automatic checks are off. The server stays offline for updates.',
@@ -374,6 +427,7 @@ function showKeyButton() {
     // project or version response before another key can be used.
     $('#main').replaceChildren();
     put('#project', '');
+    history.replaceState(null, '', '#/traces');
     location.reload();
   }, { id: 'forget-key', title: 'Remove the API key from this page' + (auth.remembered ? ' and this browser' : '') }));
 }
@@ -2457,12 +2511,58 @@ function fmtBytes(n) {
 const exactBytes = (n) => (n == null ? '' : fmtInt(n) + ' bytes');
 const share = (used, cap) => (cap ? Math.min(999, (used / cap) * 100) : null);
 
+const retentionText = (days) => days ? days + (days === 1 ? ' day' : ' days') : 'No age limit';
+
+function retentionConfig(name, days) {
+  if (name !== '' && !projectName.test(name)) return '';
+  if (!/^\d+$/.test(days) || Number(days) > 4294967295) return '';
+  return (name ? 'project_retention_days.' + name : 'retention_days') + ' = ' + Number(days);
+}
+
+function retentionDialog(v) {
+  const scopes = (v.projects || []).filter((p) => p.project && projectName.test(p.project));
+  if (v.store_local_bytes != null) {
+    scopes.unshift({ project: '', retention_days: v.default_retention_days });
+  }
+  if (!scopes.length) return dialog('retention-empty', 'Retention', h('p', { text: 'No project details available. Refresh Storage and try again.' }));
+  const scope = h('select', { 'aria-label': 'Apply to' }, scopes.map((p) => h('option', { text: p.project || 'Server default', value: p.project })));
+  const current = h('p', { class: 'd' });
+  const days = h('input', { type: 'number', min: 0, max: 4294967295, step: 1, inputmode: 'numeric', 'aria-label': 'Days to keep' });
+  const preview = h('div', {});
+  const hint = h('p', {});
+  const warning = h('p', { class: 'r', role: 'alert' });
+  const update = () => {
+    const line = retentionConfig(scope.value, days.value);
+    preview.replaceChildren(line ? command(line) : 'Enter a whole number of days, starting at 0.');
+    const old = scopes[scope.selectedIndex].retention_days;
+    warning.hidden = !line || !Number(days.value) || (old > 0 && Number(days.value) >= old);
+    warning.textContent = warning.hidden ? '' : 'Applying this shorter limit can permanently delete whole UTC days, including data in remote storage.';
+  };
+  scope.onchange = () => {
+    const p = scopes[scope.selectedIndex];
+    current.textContent = 'Current setting · ' + retentionText(p.retention_days);
+    days.value = p.retention_days;
+    hint.textContent = p.project
+      ? 'If the project already has a setting, edit its entry in project_retention_days. Keep the other projects.'
+      : 'Projects with their own setting keep it.';
+    update();
+  };
+  days.oninput = update;
+  scope.onchange();
+  dialog('retention', 'Retention settings', h('div', { class: 'setup' },
+    h('label', {}, 'Apply to', scope), current,
+    h('label', {}, 'Days to keep', days),
+    h('p', { text: 'Use 0 for no age limit. Storage size caps still apply.' }),
+    h('p', { text: 'Preview only. To apply, update the server’s qulight.toml before any table headings and restart Qulight.' }),
+    preview, hint, warning));
+}
+
 /** Disk use against the size cap, per project, from GET /v1/storage. */
 function storageView() {
   const ac = new AbortController();
   const el = h('div', { class: 'usage fill', tabindex: '-1' }, h('h1', { class: 'sr', text: 'Storage' }), boot('Loading'));
   const grids = [];
-  api('/v1/storage', null, { signal: ac.signal }).then((v) => {
+  api('/v1/storage', { include_empty: true }, { signal: ac.signal }).then((v) => {
     const cap = v.retention_max_bytes;
     const used = v.store_local_bytes ?? v.local_bytes;
     const pct = share(used, cap);
@@ -2488,7 +2588,7 @@ function storageView() {
         { label: 'Of its cap', w: 80, n: 1, at: 520, bar: 1, v: (p) => share(p.local_bytes, p.retention_max_bytes) || 0, fmt: (x) => x.toFixed(0) + '%', text: (p) => (p.retention_max_bytes == null ? '' : share(p.local_bytes, p.retention_max_bytes).toFixed(0) + '%') },
         { label: 'Remote', w: 90, n: 1, at: 600, v: (p) => p.remote_bytes, fmt: fmtBytes, text: (p) => fmtBytes(p.remote_bytes), full: (p) => exactBytes(p.remote_bytes) },
         C.int('Days', (p) => p.days.length, 440, 56),
-        { label: 'Keeps', w: 80, at: 680, text: (p) => (p.retention_days ? p.retention_days + ' days' : 'all days') },
+        { label: 'Retention', w: 104, text: (p) => retentionText(p.retention_days) },
         { label: 'Oldest day', w: 96, at: 760, text: (p) => fmtDayNumber(p.oldest_day), full: (p) => isoDay(p.oldest_day) },
         { label: 'Newest day', w: 96, at: 840, text: (p) => fmtDayNumber(p.newest_day), full: (p) => isoDay(p.newest_day) },
       ],
@@ -2509,7 +2609,9 @@ function storageView() {
     }
     const danger = pct >= 90 || (free != null && free < 1073741824) || projects.some(p => share(p.local_bytes, p.retention_max_bytes) >= 90);
     el.replaceChildren(el.firstChild, grids[0].el, h('div', { class: 'line' }, h('span', { class: danger ? 'r' : 'd', text: (danger ? 'Storage pressure. ' : '') + note })),
-      h('div', { class: 'line' }, h('h2', { text: 'By project' })), grid.el);
+      h('div', { class: 'line' }, h('h2', { text: 'By project' }),
+        btn('Retention settings', () => retentionDialog(v), { 'aria-haspopup': 'dialog' }),
+        v.store_local_bytes != null && h('span', { text: 'Server default · ' + retentionText(v.default_retention_days) })), grid.el);
     chain(grids);
     for (const g of grids) g.width = g.el.clientWidth;
     for (const g of grids) g.paint();
@@ -2701,7 +2803,10 @@ if (typeof document === 'undefined') {
   // route would run twice).
   window.addEventListener('hashchange', route);
   window.addEventListener('storage', (e) => {
-    if (auth.remembered && (e.key === KEY_STORE || e.key === null) && e.newValue !== auth.key) location.reload();
+    if (auth.remembered && (e.key === KEY_STORE || e.key === null) && e.newValue !== auth.key) {
+      history.replaceState(null, '', '#/traces');
+      location.reload();
+    }
   });
   window.addEventListener('pageshow', (e) => { if (e.persisted) location.reload(); });
   document.addEventListener('keydown', onKey);
