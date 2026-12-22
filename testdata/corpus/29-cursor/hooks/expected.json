@@ -1,0 +1,49 @@
+{
+  "source": "cursor-hooks",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": true,
+    "cache_read": false,
+    "cache_write": false,
+    "reasoning": false,
+    "cost": false,
+    "conversation_id": true,
+    "tools": true,
+    "failed_calls": false,
+    "tokens": false
+  },
+  "records": {
+    "spans": 0,
+    "log_records": 0,
+    "metric_points": 0,
+    "other": 34
+  },
+  "sessions": [
+    {
+      "conversation_id": "d26d42a8-6aa8-48c5-820a-e80781b5e05a",
+      "traces": 2,
+      "llm_calls": 13,
+      "failed_llm_calls": null,
+      "tool_calls": 11,
+      "failed_tool_calls": 0,
+      "agent_runs": 3,
+      "tokens": {
+        "input": null,
+        "output": null,
+        "cache_read": null,
+        "cache_write": null,
+        "reasoning": null
+      },
+      "cost_usd": null,
+      "models": [
+        "claude-sonnet-4-5"
+      ],
+      "unique_messages": 29,
+      "message_sends": 130
+    }
+  ],
+  "notes": [
+    "Cursor hooks (hooks.json, stdin JSON per event). No tokens, no cost and no per-call model requests: llm_calls in expected.json are not observable here (one generation_id per prompt).",
+    "Shell commands use beforeShellExecution / afterShellExecution, other tools preToolUse; every tool ends with postToolUse or postToolUseFailure. Event payload keys beyond the documented common keys are illustrative."
+  ]
+}

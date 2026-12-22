@@ -1,0 +1,15 @@
+== phoenix: start
+{"step":"start","stack":"phoenix","ready_secs":18.7,"containers":1}
+== phoenix: settle 120 s, idle 60 s
+{"step":"idle","stack":"phoenix","memory":{"samples": 30, "total": {"mean_mib": 477.8, "peak_mib": 478.0}, "total_cpu_pct": {"mean": 0.6, "peak": 2.5}, "containers": {"plcmp-phoenix": {"mean_mib": 477.8, "peak_mib": 478.0, "cpu_mean_pct": 0.6}}}}
+== phoenix: send 100000 spans at 500/s
+{"step":"load","stack":"phoenix","send":{"step":"send","label":"phoenix","proto":"http","conns":4,"rate_target_spans_per_s":500.0,"requests_ok":21577,"requests_retried_429_503":34839,"requests_failed":0,"first_failure":null,"span_equivalents":100003,"bytes":408468156,"max_body_bytes":1182759,"secs":594.87,"spans_per_s":168.0,"mb_per_s":0.69,"latency":{"n":21577,"p50_ms":12.29,"p95_ms":691.76,"p99_ms":1125.4,"max_ms":2120.8841770000004},"memory":null,"feed":{"source":"generated","stopped_early":true}},"stored_count":99987,"drain_secs":121.7,"memory":{"samples": 385, "total": {"mean_mib": 824.1, "peak_mib": 855.1}, "total_cpu_pct": {"mean": 79.1, "peak": 102.1}, "containers": {"plcmp-phoenix": {"mean_mib": 824.1, "peak_mib": 855.1, "cpu_mean_pct": 79.1}}}}
+== phoenix: idle after load
+{"step":"after","stack":"phoenix","memory":{"samples": 30, "total": {"mean_mib": 854.8, "peak_mib": 855.0}, "total_cpu_pct": {"mean": 0.6, "peak": 1.4}, "containers": {"plcmp-phoenix": {"mean_mib": 854.8, "peak_mib": 855.0, "cpu_mean_pct": 0.6}}}}
+== phoenix: disk
+{"step":"disk_after_drain","stack":"phoenix","volumes":{"plcmp-phoenix-data":796849424},"subdirs":{"plcmp-phoenix-data/inferences":4096,"plcmp-phoenix-data/phoenix.db":788848640,"plcmp-phoenix-data/phoenix.db-shm":32768,"plcmp-phoenix-data/phoenix.db-wal":7951632,"plcmp-phoenix-data/trace_datasets":4096,"plcmp-phoenix-data/wasm":4096},"storage":null,"count":99987}
+== phoenix: wait 900 s, then disk again
+{"step":"late","stack":"phoenix","waited_secs":902,"memory":{"samples": 447, "total": {"mean_mib": 854.8, "peak_mib": 855.3}, "total_cpu_pct": {"mean": 0.5, "peak": 1.4}, "containers": {"plcmp-phoenix": {"mean_mib": 854.8, "peak_mib": 855.3, "cpu_mean_pct": 0.5}}}}
+{"step":"disk_detail","stack":"phoenix","subdirs":{"plcmp-phoenix-data/inferences":4096,"plcmp-phoenix-data/phoenix.db":788848640,"plcmp-phoenix-data/phoenix.db-shm":32768,"plcmp-phoenix-data/phoenix.db-wal":7951632,"plcmp-phoenix-data/trace_datasets":4096,"plcmp-phoenix-data/wasm":4096},"storage":null}
+{"step":"disk","count":99987,"stack":"phoenix","volumes":{"plcmp-phoenix-data":796849424},"volumes_allocated":{"plcmp-phoenix-data":796856320},"clickhouse_tables":null,"tempo_metrics":null}
+== phoenix: done, /home/ubuntu/w/benchmarks-on-aws/harness/../raw/compare/phoenix-1.json

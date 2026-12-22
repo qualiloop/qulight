@@ -1,0 +1,22 @@
+{
+  "conversation_id": "d26d42a8-6aa8-48c5-820a-e80781b5e05a",
+  "generation_id": "2805bf01-3888-4221-8362-31b572590e4b",
+  "model": "claude-sonnet-4-5-thinking",
+  "model_id": "claude-sonnet-4-5",
+  "hook_event_name": "postToolUse",
+  "cursor_version": "3.1.0",
+  "workspace_roots": [
+    "/work/app"
+  ],
+  "user_email": "user_3yEEHlzR@example.com",
+  "transcript_path": "/home/dev/.cursor/projects/work-app/agent-transcripts/d26d42a8-6aa8-48c5-820a-e80781b5e05a.txt",
+  "tool_name": "Grep",
+  "tool_input": {
+    "pattern": "fn handle",
+    "path": "src"
+  },
+  "tool_output": "{\"output\":\"/work/app/lib/state_index.ts:369:Forecast system of the this on you the slow input are prompt, when invoice.\\n/work/app/src/value_state.py:110:Failed of with data to an of, the with time with change.\\n/work/app/lib/config_response.toml:220:By first page need value return call have it will and parse.\\n/work/app/app/reader_handler.rs:579:Write as version it one when this message branch answer you, across file it.\\n/work/app/pkg/server/context_builder.go:658:As invoice the latency check while, is, that at.\\n/work/app/tests/limit_handler.py:462:A should the write be on not also.\\n/work/app/lib/request_context.ts:599:Query agent the as client can the.\\n/work/app/src/config_request.toml:641:Parse add type some system message will value make that for so a config other global forecast.\\n/work/app/src/limit_error.md:155:In so storage of like is, with on on failed on you can city system.\\n/work/app/app/user_payload.tsx:369:Other make all batch an only store so plan.\\n/work/app/lib/client_error.md:315:About they string time only some what right record be shipping, right is.\\n/work/app/pkg/server/client_cache.json:604:State in schema if or around of have is price failed.\\n/work/app/lib/order_payload.md:475:Is of before on on of, late cluster again failed agent sure in as we valid pending wrong the storage.\\n/work/app/src/state_total.rs:506:That first the in the to budget the request is for previous open convert.\\n/work/app/src/order_offset.py:632:Number be estimate on plan event to into on but, on address create.\\n/work/app/src/api/options_response.toml:405:In from previous for that, in and and parse without your header commit answer.\\n/work/app/src/api/count_entry.tsx:529:In some but the have as about account after we clear that to that body return.\\n/work/app/tests/request_client.rs:703:To invoice number user can not and as can report are test some if to this first.\\n/work/app/app/context_client.toml:461:Render to user to an where by until change some.\\n/work/app/src/client_total.md:761:The an not not, at how tool to have open with more step into to be.\\n/work/app/lib/order_index.rs:385:Where if time an previous your they again from, then of list which this in have return history make across between summary.\\n/work/app/app/cache_limit.json:297:Report other which agent just other that in on one request only agent to fix.\\n/work/app/lib/entry_result.tsx:583:A list, timeout this into are then one not what private number it when global field because session is the often.\\n/work/app/tests/options_session.rs:24:Start the or with into summary just, deploy run time however default great be if.\\n/work/app/lib/entry_handler.json:79:There customer the which document build are this value so, first of into first type fix limit.\"}",
+  "tool_use_id": "toolu_01rU2vHFkrUbDPdBnbRGg8q2",
+  "duration": 908,
+  "cwd": "/work/app"
+}

@@ -1,0 +1,89 @@
+{
+  "source": "otel-genai-1.37",
+  "cases": [
+    {
+      "file": "bad-json-in-message-attribute.json",
+      "expect": "accept the request; keep the span and the raw attribute text; mark messages unparsed"
+    },
+    {
+      "file": "missing-trace-id.json",
+      "expect": "reject or drop the spans without ids (partial success with rejectedSpans); keep the rest"
+    },
+    {
+      "file": "wrong-types.json",
+      "expect": "accept; parse \"123\" strings and bare JSON numbers as ints (lenient), keep the original type in raw"
+    },
+    {
+      "file": "huge-attribute.json",
+      "expect": "accept; store or truncate the 256 KiB value by the configured limit without failing the request"
+    },
+    {
+      "file": "traces.json.gz",
+      "expect": "accept with Content-Encoding: gzip, Content-Type: application/json"
+    },
+    {
+      "file": "traces.pb.gz",
+      "expect": "accept with Content-Encoding: gzip, Content-Type: application/x-protobuf"
+    },
+    {
+      "file": "truncated.pb.bin",
+      "expect": "reject with 400 Bad Request; no partial write"
+    },
+    {
+      "file": "truncated.json.bin",
+      "expect": "reject with 400 Bad Request; no partial write"
+    }
+  ],
+  "valid_counterpart": {
+    "source": "otel-genai-1.37",
+    "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+    "carries": {
+      "content": true,
+      "cache_read": true,
+      "cache_write": true,
+      "reasoning": true,
+      "cost": false,
+      "conversation_id": true,
+      "tools": true,
+      "failed_calls": true,
+      "tokens": true
+    },
+    "records": {
+      "spans": 1,
+      "log_records": 0,
+      "metric_points": 3,
+      "other": 0
+    },
+    "sessions": [
+      {
+        "conversation_id": "5198eead-e99b-492f-9c57-b304c3e8a5c1",
+        "traces": 1,
+        "llm_calls": 1,
+        "failed_llm_calls": 0,
+        "tool_calls": 0,
+        "failed_tool_calls": 0,
+        "agent_runs": 0,
+        "tokens": {
+          "input": 155,
+          "output": 23,
+          "cache_read": 0,
+          "cache_write": 0,
+          "reasoning": 0
+        },
+        "cost_usd": null,
+        "models": [
+          "gpt-4.1-mini"
+        ],
+        "unique_messages": 3,
+        "message_sends": 2
+      }
+    ],
+    "notes": [
+      "core 1.37 to 1.41: message attributes are JSON strings; cache write is gen_ai.usage.cache_creation.input_tokens; output messages keep finish_reason.",
+      "Metrics: gen_ai.client.token.usage histogram with gen_ai.token.type input/output (removed in genai v0.1.0)."
+    ]
+  },
+  "notes": [
+    "Each file is one request body. All are derived from the valid request whose expected values are under valid_counterpart. Expectations are the receiver behaviour the OTLP spec asks for; the exact limits are Qulight decisions still open."
+  ]
+}

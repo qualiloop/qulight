@@ -1,0 +1,475 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "crew"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "opentelemetry.instrumentation.crewai",
+            "version": "0.63.1"
+          },
+          "spans": [
+            {
+              "traceId": "47bced18ab70846a8192fbee22a5e747",
+              "spanId": "e40c648786f219c0",
+              "parentSpanId": "4c0d7356a6b39a01",
+              "flags": 257,
+              "name": "gpt-4o-mini.llm",
+              "kind": 3,
+              "startTimeUnixNano": "1796288400130000000",
+              "endTimeUnixNano": "1796288401044000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4o-mini"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4o-mini-2024-07-18"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "267"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "12"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"system\",\"parts\":[{\"type\":\"text\",\"content\":\"You are triage, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Message value issue retry and the and in just order will system goal.\\n2. For slow have in to cluster data commit stream other with request string a large.\\n3. Event large on in would and on.\\n4. Receive the from type on for not not.\\n5. About event as they system at and, the one version should, are during a.\\n6. Storage these fast start some in file your a result stop.\\n7. In storage check that tool status again a client in.\\n8. Save also list until it local time shipping and which page into, you if, use schema.\\n9. Message the during each order in same and body an.\\n10. This to latency test order, document, state from, agent service are they response because as on it record a in.\\n11. Or value commit model and already request.\\n\\n# That\\n\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Please review the log query and tell me what changed. Are prompt into customer your so prompt price there of, are that function other add to around and as store other the. Already input in is index of, header at function.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_UtlmUxbpmusNS5jSMFEizUow\",\"name\":\"transfer_to_researcher\",\"arguments\":{}}],\"finish_reason\":\"tool_calls\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "47bced18ab70846a8192fbee22a5e747",
+              "spanId": "e09afbd2eea9faa8",
+              "parentSpanId": "2c384dcefa07c3f4",
+              "flags": 257,
+              "name": "triage_task.task",
+              "kind": 1,
+              "startTimeUnixNano": "1796288400130000000",
+              "endTimeUnixNano": "1796288401061000000",
+              "attributes": [
+                {
+                  "key": "traceloop.span.kind",
+                  "value": {
+                    "stringValue": "task"
+                  }
+                },
+                {
+                  "key": "crewai.task.name",
+                  "value": {
+                    "stringValue": "triage_task"
+                  }
+                },
+                {
+                  "key": "crewai.task.expected_output",
+                  "value": {
+                    "stringValue": "A short report"
+                  }
+                },
+                {
+                  "key": "traceloop.entity.output",
+                  "value": {
+                    "stringValue": "\"\""
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "47bced18ab70846a8192fbee22a5e747",
+              "spanId": "4c0d7356a6b39a01",
+              "parentSpanId": "e09afbd2eea9faa8",
+              "flags": 257,
+              "name": "Triage.agent",
+              "kind": 1,
+              "startTimeUnixNano": "1796288400130000000",
+              "endTimeUnixNano": "1796288401061000000",
+              "attributes": [
+                {
+                  "key": "traceloop.span.kind",
+                  "value": {
+                    "stringValue": "agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "crewai"
+                  }
+                },
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "Triage"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.id",
+                  "value": {
+                    "stringValue": "agent_c00366ef44b1"
+                  }
+                },
+                {
+                  "key": "crewai.agent.role",
+                  "value": {
+                    "stringValue": "Triage"
+                  }
+                },
+                {
+                  "key": "crewai.agent.goal",
+                  "value": {
+                    "stringValue": "Find sources and answer"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4o-mini"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "267"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "12"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "47bced18ab70846a8192fbee22a5e747",
+              "spanId": "2bdec290d9159024",
+              "parentSpanId": "1bea31fe131203e2",
+              "flags": 257,
+              "name": "gpt-4o-mini.llm",
+              "kind": 3,
+              "startTimeUnixNano": "1796288401061000000",
+              "endTimeUnixNano": "1796288402108000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4o-mini"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4o-mini-2024-07-18"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "298"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "13"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"system\",\"parts\":[{\"type\":\"text\",\"content\":\"You are researcher, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Price config, pending or user update close same result after, to are pending from input chunk to.\\n2. Of on version cache one, would file event slow what a data and for is a on by a make.\\n3. Ensure you can they are change still at from just number for.\\n\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Please review the log query and tell me what changed. Are prompt into customer your so prompt price there of, are that function other add to around and as store other the. Already input in is index of, header at function.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_dH6UPt5q9gQtMhwf0rW5io3H\",\"name\":\"get_weather\",\"arguments\":{\"city\":\"Lisbon\"}}],\"finish_reason\":\"tool_calls\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "47bced18ab70846a8192fbee22a5e747",
+              "spanId": "c35c45948e4b7514",
+              "parentSpanId": "1bea31fe131203e2",
+              "flags": 257,
+              "name": "gpt-4o-mini.llm",
+              "kind": 3,
+              "startTimeUnixNano": "1796288403713000000",
+              "endTimeUnixNano": "1796288404340000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4o-mini"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4o-mini-2024-07-18"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "341"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "25"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"system\",\"parts\":[{\"type\":\"text\",\"content\":\"You are researcher, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Price config, pending or user update close same result after, to are pending from input chunk to.\\n2. Of on version cache one, would file event slow what a data and for is a on by a make.\\n3. Ensure you can they are change still at from just number for.\\n\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Please review the log query and tell me what changed. Are prompt into customer your so prompt price there of, are that function other add to around and as store other the. Already input in is index of, header at function.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_dH6UPt5q9gQtMhwf0rW5io3H\",\"name\":\"get_weather\",\"arguments\":{\"city\":\"Lisbon\"}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"call_dH6UPt5q9gQtMhwf0rW5io3H\",\"response\":{\"city\":\"Lisbon\",\"temp_c\":3,\"condition\":\"cloudy\",\"humidity\":72}}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Failed one invoice and of index field that header issue sure will, there by as of an we are in how.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "47bced18ab70846a8192fbee22a5e747",
+              "spanId": "2c384dcefa07c3f4",
+              "flags": 257,
+              "name": "crewai.workflow",
+              "kind": 1,
+              "startTimeUnixNano": "1796288400000000000",
+              "endTimeUnixNano": "1796288404342000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "crewai"
+                  }
+                },
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "traceloop.span.kind",
+                  "value": {
+                    "stringValue": "workflow"
+                  }
+                },
+                {
+                  "key": "crewai.crew.process",
+                  "value": {
+                    "stringValue": "sequential"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "47bced18ab70846a8192fbee22a5e747",
+              "spanId": "b7518ce6fdad55bc",
+              "parentSpanId": "2c384dcefa07c3f4",
+              "flags": 257,
+              "name": "researcher_task.task",
+              "kind": 1,
+              "startTimeUnixNano": "1796288401061000000",
+              "endTimeUnixNano": "1796288404342000000",
+              "attributes": [
+                {
+                  "key": "traceloop.span.kind",
+                  "value": {
+                    "stringValue": "task"
+                  }
+                },
+                {
+                  "key": "crewai.task.name",
+                  "value": {
+                    "stringValue": "researcher_task"
+                  }
+                },
+                {
+                  "key": "crewai.task.expected_output",
+                  "value": {
+                    "stringValue": "A short report"
+                  }
+                },
+                {
+                  "key": "traceloop.entity.output",
+                  "value": {
+                    "stringValue": "\"Failed one invoice and of index field that header issue sure will, there by as of an we are in how.\""
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "47bced18ab70846a8192fbee22a5e747",
+              "spanId": "1bea31fe131203e2",
+              "parentSpanId": "b7518ce6fdad55bc",
+              "flags": 257,
+              "name": "Researcher.agent",
+              "kind": 1,
+              "startTimeUnixNano": "1796288401061000000",
+              "endTimeUnixNano": "1796288404342000000",
+              "attributes": [
+                {
+                  "key": "traceloop.span.kind",
+                  "value": {
+                    "stringValue": "agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "crewai"
+                  }
+                },
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "Researcher"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.id",
+                  "value": {
+                    "stringValue": "agent_2563de5bb713"
+                  }
+                },
+                {
+                  "key": "crewai.agent.role",
+                  "value": {
+                    "stringValue": "Researcher"
+                  }
+                },
+                {
+                  "key": "crewai.agent.goal",
+                  "value": {
+                    "stringValue": "Find sources and answer"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4o-mini"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "639"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "38"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

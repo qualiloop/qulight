@@ -1,0 +1,15 @@
+{
+  "session_id": "de31c96f-907b-4bae-82f2-aa026d24529b",
+  "transcript_path": "/home/dev/.claude/projects/-work-app/de31c96f-907b-4bae-82f2-aa026d24529b.jsonl",
+  "cwd": "/work/app",
+  "permission_mode": "default",
+  "hook_event_name": "PostToolUse",
+  "prompt_id": "c2decdcf-5e1e-4554-8acd-869fa3a7d34a",
+  "tool_name": "Read",
+  "tool_input": {
+    "file_path": "/work/app/src/api/parse_config.toml"
+  },
+  "tool_response": "     1\tlet writer_reader = Reader::new(2824, \"writer\");\n     2\tlet offset_items = Items::new(2757, \"offset\");\n     3\tself.entry += buffer.len();\n     4\tself.count += response.len();\n     5\tuser.push(index.clone());\n     6\tself.context += parse.len();\n     7\tself.token += options.len();\n     8\tcache.push(count.clone());\n     9\tif client.builder.is_empty() {\n    10\t}\n    11\treader.push(request.clone());\n    12\tlet cache_reader = Reader::new(3595, \"cache\");\n    13\treader.push(items.clone());\n    14\t// A state model, between output record failed customer in an file question then one missing table or.\n",
+  "tool_use_id": "toolu_01ddSKhsW12RwdGignEMZ92s",
+  "duration_ms": 22
+}

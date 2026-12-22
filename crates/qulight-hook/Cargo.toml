@@ -1,0 +1,24 @@
+[package]
+name = "qulight-hook"
+description = "Qulight Observability: `qulight hook`, turns coding-agent hook events into OTLP spans and log records"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[dependencies]
+# JSON in (hook payloads, agent config files) and out (OTLP/HTTP JSON). `preserve_order`
+# keeps the key order of the user's agent config files when `install` merges into them.
+serde_json = { version = "1", features = ["preserve_order"] }
+# Per-session state file between hook runs.
+serde = { version = "1", features = ["derive"] }
+# Blocking HTTP client: one short request per hook run, no async runtime needed.
+# TLS through rustls with the OS trust store (no bundled root list, no OpenSSL) and the
+# provider from qulight-tls (hybrid post-quantum key exchange first).
+ureq = { version = "3", default-features = false, features = ["rustls-no-provider", "platform-verifier"] }
+qulight-tls.workspace = true
+
+[lints]
+workspace = true

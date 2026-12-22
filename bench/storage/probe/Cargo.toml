@@ -1,0 +1,28 @@
+[package]
+name = "qulight-size-probe"
+description = "Qulight Observability storage bake-off: smallest program that writes and reads with one candidate store, to measure the binary size it adds"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "Apache-2.0"
+publish = false
+
+# Build once per feature (none = baseline) with `cargo build --release -p
+# qulight-size-probe --no-default-features --features X` and compare the binaries.
+[features]
+default = []
+custom = ["dep:zstd", "dep:blake3", "dep:xorf"]
+sqlite = ["dep:rusqlite", "dep:zstd"]
+parquet = ["dep:parquet", "dep:arrow-array", "dep:arrow-schema"]
+vortex = ["dep:vortex", "dep:arrow-array", "dep:arrow-schema"]
+
+[dependencies]
+serde_json = "1"
+arrow-array = { version = "60", optional = true }
+arrow-schema = { version = "60", optional = true }
+blake3 = { version = "1", optional = true }
+parquet = { version = "60", default-features = false, features = ["arrow", "zstd"], optional = true }
+rusqlite = { version = "0.43", features = ["bundled"], optional = true }
+vortex = { version = "0.96", default-features = false, features = ["files", "zstd"], optional = true }
+xorf = { version = "0.13", default-features = false, features = ["binary-fuse"], optional = true }
+zstd = { version = "0.13", default-features = false, features = ["zdict_builder"], optional = true }

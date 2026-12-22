@@ -1,0 +1,24 @@
+[package]
+name = "qulight-import"
+description = "Qulight Observability: `qulight import`, reads the session files coding agents leave on disk and sends them as OTLP spans"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[dependencies]
+# Span and log encoding, the HTTP sender, endpoint and key settings, and the hook payload
+# replay are shared with `qulight hook`.
+qulight-hook.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+# Tests check that what the importers send normalises to the expected messages, usage
+# and cost.
+qulight-normalise.workspace = true
+tempfile.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,916 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "customer-service"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "openinference.instrumentation.openai_agents",
+            "version": "1.4.0"
+          },
+          "spans": [
+            {
+              "traceId": "2ad85a04f411c1291a21cfc448b3cf50",
+              "spanId": "7c8e4ee345b03cc3",
+              "parentSpanId": "4e6c3094150d60af",
+              "flags": 257,
+              "name": "relevance_check",
+              "kind": 1,
+              "startTimeUnixNano": "1796266800000000000",
+              "endTimeUnixNano": "1796266800040000000",
+              "attributes": [
+                {
+                  "key": "openinference.span.kind",
+                  "value": {
+                    "stringValue": "GUARDRAIL"
+                  }
+                },
+                {
+                  "key": "output.value",
+                  "value": {
+                    "stringValue": "passed"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1
+              }
+            },
+            {
+              "traceId": "2ad85a04f411c1291a21cfc448b3cf50",
+              "spanId": "14f6945acf45a478",
+              "parentSpanId": "c48857628e3e0a95",
+              "flags": 257,
+              "name": "response",
+              "kind": 1,
+              "startTimeUnixNano": "1796266800040000000",
+              "endTimeUnixNano": "1796266801165000000",
+              "attributes": [
+                {
+                  "key": "openinference.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "llm.system",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "llm.provider",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "llm.model_name",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "llm.invocation_parameters",
+                  "value": {
+                    "stringValue": "{\"model\":\"gpt-4.1\",\"temperature\":0.0,\"max_tokens\":4096}"
+                  }
+                },
+                {
+                  "key": "input.value",
+                  "value": {
+                    "stringValue": "{\"messages\":[{\"role\":\"system\",\"content\":\"You are triage, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Message value issue retry and the and in just order will system goal.\\n2. For slow have in to cluster data commit stream other with request string a large.\\n3. Event large on in would and on.\\n4. Receive the from type on for not not.\\n5. About event as they system at and, the one version should, are during a.\\n6. Storage these fast start some in file your a result stop.\\n7. In storage check that tool status again a client in.\\n8. Save also list until it local time shipping and which page into, you if, use schema.\\n9. Message the during each order in same and body an.\\n10. This to latency test order, document, state from, agent service are they response because as on it record a in.\\n11. Or value commit model and already request.\\n\\n# That\\n\"},{\"role\":\"user\",\"content\":\"What is the status of my metrics dashboard?\"}],\"model\":\"gpt-4.1\"}"
+                  }
+                },
+                {
+                  "key": "input.mime_type",
+                  "value": {
+                    "stringValue": "application/json"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.0.message.role",
+                  "value": {
+                    "stringValue": "system"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.0.message.content",
+                  "value": {
+                    "stringValue": "You are triage, a helpful assistant. Follow the rules below.\n\n# Rules\n1. Message value issue retry and the and in just order will system goal.\n2. For slow have in to cluster data commit stream other with request string a large.\n3. Event large on in would and on.\n4. Receive the from type on for not not.\n5. About event as they system at and, the one version should, are during a.\n6. Storage these fast start some in file your a result stop.\n7. In storage check that tool status again a client in.\n8. Save also list until it local time shipping and which page into, you if, use schema.\n9. Message the during each order in same and body an.\n10. This to latency test order, document, state from, agent service are they response because as on it record a in.\n11. Or value commit model and already request.\n\n# That\n"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.1.message.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.1.message.content",
+                  "value": {
+                    "stringValue": "What is the status of my metrics dashboard?"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.tool_calls.0.tool_call.id",
+                  "value": {
+                    "stringValue": "call_KDVbuBcuUClI4F7eil9o3feg"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.tool_calls.0.tool_call.function.name",
+                  "value": {
+                    "stringValue": "transfer_to_researcher"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments",
+                  "value": {
+                    "stringValue": "{}"
+                  }
+                },
+                {
+                  "key": "output.value",
+                  "value": {
+                    "stringValue": "{\"id\":\"chatcmpl-M5WumLfqv8byCtdjTDK8vPE8CeHUa\",\"object\":\"chat.completion\",\"model\":\"gpt-4.1\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":null,\"tool_calls\":[{\"id\":\"call_KDVbuBcuUClI4F7eil9o3feg\",\"type\":\"function\",\"function\":{\"name\":\"transfer_to_researcher\",\"arguments\":\"{}\"}}]},\"finish_reason\":\"tool_calls\"}],\"usage\":{\"prompt_tokens\":222,\"completion_tokens\":12,\"total_tokens\":234,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens_details\":{\"reasoning_tokens\":0}}}"
+                  }
+                },
+                {
+                  "key": "output.mime_type",
+                  "value": {
+                    "stringValue": "application/json"
+                  }
+                },
+                {
+                  "key": "llm.finish_reason",
+                  "value": {
+                    "stringValue": "tool_calls"
+                  }
+                },
+                {
+                  "key": "llm.token_count.prompt",
+                  "value": {
+                    "intValue": "222"
+                  }
+                },
+                {
+                  "key": "llm.token_count.completion",
+                  "value": {
+                    "intValue": "12"
+                  }
+                },
+                {
+                  "key": "llm.token_count.total",
+                  "value": {
+                    "intValue": "234"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "11a62f44-5da3-47a0-985e-85a06dc3c763"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_N0QmlUl5"
+                  }
+                },
+                {
+                  "key": "metadata",
+                  "value": {
+                    "stringValue": "{\"tenant\":\"acme\"}"
+                  }
+                },
+                {
+                  "key": "tag.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "production"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ],
+              "status": {
+                "code": 1
+              }
+            },
+            {
+              "traceId": "2ad85a04f411c1291a21cfc448b3cf50",
+              "spanId": "c48857628e3e0a95",
+              "parentSpanId": "4e6c3094150d60af",
+              "flags": 257,
+              "name": "triage",
+              "kind": 1,
+              "startTimeUnixNano": "1796266800040000000",
+              "endTimeUnixNano": "1796266801175000000",
+              "attributes": [
+                {
+                  "key": "openinference.span.kind",
+                  "value": {
+                    "stringValue": "AGENT"
+                  }
+                },
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "triage"
+                  }
+                },
+                {
+                  "key": "graph.node.id",
+                  "value": {
+                    "stringValue": "triage"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1
+              }
+            },
+            {
+              "traceId": "2ad85a04f411c1291a21cfc448b3cf50",
+              "spanId": "009813a3cb1fbf14",
+              "parentSpanId": "c48857628e3e0a95",
+              "flags": 257,
+              "name": "handoff to researcher",
+              "kind": 1,
+              "startTimeUnixNano": "1796266801175000000",
+              "endTimeUnixNano": "1796266801176000000",
+              "attributes": [
+                {
+                  "key": "openinference.span.kind",
+                  "value": {
+                    "stringValue": "TOOL"
+                  }
+                },
+                {
+                  "key": "input.value",
+                  "value": {
+                    "stringValue": "triage"
+                  }
+                },
+                {
+                  "key": "output.value",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1
+              }
+            },
+            {
+              "traceId": "2ad85a04f411c1291a21cfc448b3cf50",
+              "spanId": "9ea27a33a7662a04",
+              "parentSpanId": "cb11733d4d82431a",
+              "flags": 257,
+              "name": "response",
+              "kind": 1,
+              "startTimeUnixNano": "1796266801175000000",
+              "endTimeUnixNano": "1796266802816000000",
+              "attributes": [
+                {
+                  "key": "openinference.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "llm.system",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "llm.provider",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "llm.model_name",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "llm.invocation_parameters",
+                  "value": {
+                    "stringValue": "{\"model\":\"gpt-4.1\",\"temperature\":1.0,\"max_tokens\":4096}"
+                  }
+                },
+                {
+                  "key": "input.value",
+                  "value": {
+                    "stringValue": "{\"messages\":[{\"role\":\"system\",\"content\":\"You are researcher, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Price config, pending or user update close same result after, to are pending from input chunk to.\\n2. Of on version cache one, would file event slow what a data and for is a on by a make.\\n3. Ensure you can they are change still at from just number for.\\n\"},{\"role\":\"user\",\"content\":\"What is the status of my metrics dashboard?\"}],\"model\":\"gpt-4.1\"}"
+                  }
+                },
+                {
+                  "key": "input.mime_type",
+                  "value": {
+                    "stringValue": "application/json"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.0.message.role",
+                  "value": {
+                    "stringValue": "system"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.0.message.content",
+                  "value": {
+                    "stringValue": "You are researcher, a helpful assistant. Follow the rules below.\n\n# Rules\n1. Price config, pending or user update close same result after, to are pending from input chunk to.\n2. Of on version cache one, would file event slow what a data and for is a on by a make.\n3. Ensure you can they are change still at from just number for.\n"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.1.message.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.1.message.content",
+                  "value": {
+                    "stringValue": "What is the status of my metrics dashboard?"
+                  }
+                },
+                {
+                  "key": "llm.tools.0.tool.name",
+                  "value": {
+                    "stringValue": "get_weather"
+                  }
+                },
+                {
+                  "key": "llm.tools.0.tool.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"function\",\"function\":{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}}}"
+                  }
+                },
+                {
+                  "key": "llm.tools.1.tool.name",
+                  "value": {
+                    "stringValue": "lookup_order"
+                  }
+                },
+                {
+                  "key": "llm.tools.1.tool.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"function\",\"function\":{\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}}}"
+                  }
+                },
+                {
+                  "key": "llm.tools.2.tool.name",
+                  "value": {
+                    "stringValue": "search_docs"
+                  }
+                },
+                {
+                  "key": "llm.tools.2.tool.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"function\",\"function\":{\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}}}"
+                  }
+                },
+                {
+                  "key": "llm.tools.3.tool.name",
+                  "value": {
+                    "stringValue": "create_ticket"
+                  }
+                },
+                {
+                  "key": "llm.tools.3.tool.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"function\",\"function\":{\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}}"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.content",
+                  "value": {
+                    "stringValue": "Is data server and until you test user change."
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.tool_calls.0.tool_call.id",
+                  "value": {
+                    "stringValue": "call_U1ujUDS9hH35YZWOhZbiCUc4"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.tool_calls.0.tool_call.function.name",
+                  "value": {
+                    "stringValue": "create_ticket"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments",
+                  "value": {
+                    "stringValue": "{\"title\":\"One with, data, to again all we file are limit about need or, it same maybe right.\",\"priority\":\"normal\"}"
+                  }
+                },
+                {
+                  "key": "output.value",
+                  "value": {
+                    "stringValue": "{\"id\":\"chatcmpl-sytNnsmrfumVKj5hIGCOE8d5BnGOy\",\"object\":\"chat.completion\",\"model\":\"gpt-4.1\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"Is data server and until you test user change.\",\"tool_calls\":[{\"id\":\"call_U1ujUDS9hH35YZWOhZbiCUc4\",\"type\":\"function\",\"function\":{\"name\":\"create_ticket\",\"arguments\":\"{\\\"title\\\":\\\"One with, data, to again all we file are limit about need or, it same maybe right.\\\",\\\"priority\\\":\\\"normal\\\"}\"}}]},\"finish_reason\":\"tool_calls\"}],\"usage\":{\"prompt_tokens\":253,\"completion_tokens\":50,\"total_tokens\":303,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens_details\":{\"reasoning_tokens\":0}}}"
+                  }
+                },
+                {
+                  "key": "output.mime_type",
+                  "value": {
+                    "stringValue": "application/json"
+                  }
+                },
+                {
+                  "key": "llm.finish_reason",
+                  "value": {
+                    "stringValue": "tool_calls"
+                  }
+                },
+                {
+                  "key": "llm.token_count.prompt",
+                  "value": {
+                    "intValue": "253"
+                  }
+                },
+                {
+                  "key": "llm.token_count.completion",
+                  "value": {
+                    "intValue": "50"
+                  }
+                },
+                {
+                  "key": "llm.token_count.total",
+                  "value": {
+                    "intValue": "303"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "11a62f44-5da3-47a0-985e-85a06dc3c763"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_N0QmlUl5"
+                  }
+                },
+                {
+                  "key": "metadata",
+                  "value": {
+                    "stringValue": "{\"tenant\":\"acme\"}"
+                  }
+                },
+                {
+                  "key": "tag.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "production"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ],
+              "status": {
+                "code": 1
+              }
+            },
+            {
+              "traceId": "2ad85a04f411c1291a21cfc448b3cf50",
+              "spanId": "4f9acb499914d3a0",
+              "parentSpanId": "cb11733d4d82431a",
+              "flags": 257,
+              "name": "create_ticket",
+              "kind": 1,
+              "startTimeUnixNano": "1796266802837000000",
+              "endTimeUnixNano": "1796266804395000000",
+              "attributes": [
+                {
+                  "key": "openinference.span.kind",
+                  "value": {
+                    "stringValue": "TOOL"
+                  }
+                },
+                {
+                  "key": "tool.name",
+                  "value": {
+                    "stringValue": "create_ticket"
+                  }
+                },
+                {
+                  "key": "tool.id",
+                  "value": {
+                    "stringValue": "call_U1ujUDS9hH35YZWOhZbiCUc4"
+                  }
+                },
+                {
+                  "key": "tool.description",
+                  "value": {
+                    "stringValue": "Create a support ticket."
+                  }
+                },
+                {
+                  "key": "input.value",
+                  "value": {
+                    "stringValue": "{\"title\":\"One with, data, to again all we file are limit about need or, it same maybe right.\",\"priority\":\"normal\"}"
+                  }
+                },
+                {
+                  "key": "input.mime_type",
+                  "value": {
+                    "stringValue": "application/json"
+                  }
+                },
+                {
+                  "key": "output.value",
+                  "value": {
+                    "stringValue": "{\"ticket_id\":\"T-87363\",\"created\":true}"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "11a62f44-5da3-47a0-985e-85a06dc3c763"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1
+              }
+            },
+            {
+              "traceId": "2ad85a04f411c1291a21cfc448b3cf50",
+              "spanId": "91e63d7235500298",
+              "parentSpanId": "cb11733d4d82431a",
+              "flags": 257,
+              "name": "response",
+              "kind": 1,
+              "startTimeUnixNano": "1796266804396000000",
+              "endTimeUnixNano": "1796266806565000000",
+              "attributes": [
+                {
+                  "key": "openinference.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "llm.system",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "llm.provider",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "llm.model_name",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "llm.invocation_parameters",
+                  "value": {
+                    "stringValue": "{\"model\":\"gpt-4.1\",\"temperature\":0.7,\"max_tokens\":32000}"
+                  }
+                },
+                {
+                  "key": "input.value",
+                  "value": {
+                    "stringValue": "{\"messages\":[{\"role\":\"system\",\"content\":\"You are researcher, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Price config, pending or user update close same result after, to are pending from input chunk to.\\n2. Of on version cache one, would file event slow what a data and for is a on by a make.\\n3. Ensure you can they are change still at from just number for.\\n\"},{\"role\":\"user\",\"content\":\"What is the status of my metrics dashboard?\"},{\"role\":\"assistant\",\"content\":\"Is data server and until you test user change.\",\"tool_calls\":[{\"id\":\"call_U1ujUDS9hH35YZWOhZbiCUc4\",\"type\":\"function\",\"function\":{\"name\":\"create_ticket\",\"arguments\":\"{\\\"title\\\":\\\"One with, data, to again all we file are limit about need or, it same maybe right.\\\",\\\"priority\\\":\\\"normal\\\"}\"}}]},{\"role\":\"tool\",\"tool_call_id\":\"call_U1ujUDS9hH35YZWOhZbiCUc4\",\"content\":\"{\\\"ticket_id\\\":\\\"T-87363\\\",\\\"created\\\":true}\"}],\"model\":\"gpt-4.1\"}"
+                  }
+                },
+                {
+                  "key": "input.mime_type",
+                  "value": {
+                    "stringValue": "application/json"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.0.message.role",
+                  "value": {
+                    "stringValue": "system"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.0.message.content",
+                  "value": {
+                    "stringValue": "You are researcher, a helpful assistant. Follow the rules below.\n\n# Rules\n1. Price config, pending or user update close same result after, to are pending from input chunk to.\n2. Of on version cache one, would file event slow what a data and for is a on by a make.\n3. Ensure you can they are change still at from just number for.\n"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.1.message.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.1.message.content",
+                  "value": {
+                    "stringValue": "What is the status of my metrics dashboard?"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.2.message.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.2.message.content",
+                  "value": {
+                    "stringValue": "Is data server and until you test user change."
+                  }
+                },
+                {
+                  "key": "llm.input_messages.2.message.tool_calls.0.tool_call.id",
+                  "value": {
+                    "stringValue": "call_U1ujUDS9hH35YZWOhZbiCUc4"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.2.message.tool_calls.0.tool_call.function.name",
+                  "value": {
+                    "stringValue": "create_ticket"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments",
+                  "value": {
+                    "stringValue": "{\"title\":\"One with, data, to again all we file are limit about need or, it same maybe right.\",\"priority\":\"normal\"}"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.3.message.role",
+                  "value": {
+                    "stringValue": "tool"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.3.message.content",
+                  "value": {
+                    "stringValue": "{\"ticket_id\":\"T-87363\",\"created\":true}"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.3.message.tool_call_id",
+                  "value": {
+                    "stringValue": "call_U1ujUDS9hH35YZWOhZbiCUc4"
+                  }
+                },
+                {
+                  "key": "llm.tools.0.tool.name",
+                  "value": {
+                    "stringValue": "get_weather"
+                  }
+                },
+                {
+                  "key": "llm.tools.0.tool.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"function\",\"function\":{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}}}"
+                  }
+                },
+                {
+                  "key": "llm.tools.1.tool.name",
+                  "value": {
+                    "stringValue": "lookup_order"
+                  }
+                },
+                {
+                  "key": "llm.tools.1.tool.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"function\",\"function\":{\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}}}"
+                  }
+                },
+                {
+                  "key": "llm.tools.2.tool.name",
+                  "value": {
+                    "stringValue": "search_docs"
+                  }
+                },
+                {
+                  "key": "llm.tools.2.tool.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"function\",\"function\":{\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}}}"
+                  }
+                },
+                {
+                  "key": "llm.tools.3.tool.name",
+                  "value": {
+                    "stringValue": "create_ticket"
+                  }
+                },
+                {
+                  "key": "llm.tools.3.tool.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"function\",\"function\":{\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}}"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.content",
+                  "value": {
+                    "stringValue": "That other what of because agent compare however a or have the. And at price use account type please convert of they thread use it, server convert result you invoice into user that. During in if you test add of. Your into safe to index likely return event, storage here of local but when you default if. Can agent can which the you other region that server is this we it all model large. Call is and so from data in with document version at is, and a you summary that at should. Load be the value region we in review about version memory that, is as which. From plan report have for an would are file user field, string or."
+                  }
+                },
+                {
+                  "key": "output.value",
+                  "value": {
+                    "stringValue": "{\"id\":\"chatcmpl-TbHahQpftO94fU6tRueM1XfT286EZ\",\"object\":\"chat.completion\",\"model\":\"gpt-4.1\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"That other what of because agent compare however a or have the. And at price use account type please convert of they thread use it, server convert result you invoice into user that. During in if you test add of. Your into safe to index likely return event, storage here of local but when you default if. Can agent can which the you other region that server is this we it all model large. Call is and so from data in with document version at is, and a you summary that at should. Load be the value region we in review about version memory that, is as which. From plan report have for an would are file user field, string or.\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":327,\"completion_tokens\":156,\"total_tokens\":483,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens_details\":{\"reasoning_tokens\":0}}}"
+                  }
+                },
+                {
+                  "key": "output.mime_type",
+                  "value": {
+                    "stringValue": "application/json"
+                  }
+                },
+                {
+                  "key": "llm.finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "llm.token_count.prompt",
+                  "value": {
+                    "intValue": "327"
+                  }
+                },
+                {
+                  "key": "llm.token_count.completion",
+                  "value": {
+                    "intValue": "156"
+                  }
+                },
+                {
+                  "key": "llm.token_count.total",
+                  "value": {
+                    "intValue": "483"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "11a62f44-5da3-47a0-985e-85a06dc3c763"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_N0QmlUl5"
+                  }
+                },
+                {
+                  "key": "metadata",
+                  "value": {
+                    "stringValue": "{\"tenant\":\"acme\"}"
+                  }
+                },
+                {
+                  "key": "tag.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "production"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ],
+              "status": {
+                "code": 1
+              }
+            },
+            {
+              "traceId": "2ad85a04f411c1291a21cfc448b3cf50",
+              "spanId": "4e6c3094150d60af",
+              "flags": 257,
+              "name": "Customer service",
+              "kind": 1,
+              "startTimeUnixNano": "1796266800000000000",
+              "endTimeUnixNano": "1796266806585000000",
+              "attributes": [
+                {
+                  "key": "openinference.span.kind",
+                  "value": {
+                    "stringValue": "AGENT"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "11a62f44-5da3-47a0-985e-85a06dc3c763"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1
+              }
+            },
+            {
+              "traceId": "2ad85a04f411c1291a21cfc448b3cf50",
+              "spanId": "cb11733d4d82431a",
+              "parentSpanId": "4e6c3094150d60af",
+              "flags": 257,
+              "name": "researcher",
+              "kind": 1,
+              "startTimeUnixNano": "1796266801175000000",
+              "endTimeUnixNano": "1796266806585000000",
+              "attributes": [
+                {
+                  "key": "openinference.span.kind",
+                  "value": {
+                    "stringValue": "AGENT"
+                  }
+                },
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                },
+                {
+                  "key": "graph.node.id",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                },
+                {
+                  "key": "graph.node.parent_id",
+                  "value": {
+                    "stringValue": "triage"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

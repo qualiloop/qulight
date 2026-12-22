@@ -1,0 +1,42 @@
+# Build output
+/target/
+/bench/storage/target/
+/crates/qulight-tls/interop/target/
+/bench/footprint/driver/target/
+
+# Downloaded by bench/compare/run.sh (AGPL-3.0, not ours to keep here)
+/bench/compare/tempo/upstream/
+
+# Project-local toolchain homes (RUSTUP_HOME / CARGO_HOME), if used
+/.toolchain/
+
+# Local data written by qulight during development
+/data/
+*.wal
+*.db
+*.db-shm
+*.db-wal
+
+# Release outputs: SBOMs from `cargo cyclonedx`, packaged archives
+*.cdx.json
+/dist/
+
+# Secrets and local overrides
+.env
+.env.*
+!.env.example
+
+# Editors and OS files
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Python SDK and local checks
+__pycache__/
+*.py[cod]
+*.egg-info/
+/sdk/python/build/
+/sdk/python/dist/

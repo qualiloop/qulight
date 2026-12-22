@@ -1,0 +1,15 @@
+== qulight: start
+{"step":"start","stack":"qulight","ready_secs":6.2,"containers":1}
+== qulight: settle 120 s, idle 60 s
+{"step":"idle","stack":"qulight","memory":{"samples": 24, "total": {"mean_mib": 3.1, "peak_mib": 3.3}, "total_cpu_pct": {"mean": 0.1, "peak": 0.1}, "containers": {"plcmp-qulight": {"mean_mib": 3.1, "peak_mib": 3.3, "cpu_mean_pct": 0.1}}}}
+== qulight: send 100000 spans at 500/s
+{"step":"load","stack":"qulight","send":{"step":"send","label":"qulight","proto":"http","conns":4,"rate_target_spans_per_s":500.0,"requests_ok":21577,"requests_retried_429_503":0,"requests_failed":0,"first_failure":null,"span_equivalents":100003,"bytes":408468156,"secs":199.96,"spans_per_s":500.0,"mb_per_s":2.04,"latency":{"n":21577,"p50_ms":11.49,"p95_ms":38.91,"p99_ms":80.51,"max_ms":912.52906},"memory":null,"feed":{"source":"generated","stopped_early":true}},"stored_count":98467,"drain_secs":11.2,"memory":{"samples": 97, "total": {"mean_mib": 18.0, "peak_mib": 31.2}, "total_cpu_pct": {"mean": 26.8, "peak": 88.4}, "containers": {"plcmp-qulight": {"mean_mib": 18.0, "peak_mib": 31.2, "cpu_mean_pct": 26.8}}}}
+== qulight: idle after load
+{"step":"after","stack":"qulight","memory":{"samples": 24, "total": {"mean_mib": 16.4, "peak_mib": 16.8}, "total_cpu_pct": {"mean": 0.1, "peak": 0.1}, "containers": {"plcmp-qulight": {"mean_mib": 16.4, "peak_mib": 16.8, "cpu_mean_pct": 0.1}}}}
+== qulight: disk
+{"step":"disk_after_drain","stack":"qulight","volumes":{"plcmp-qulight-data":41667833},"count":98467}
+== qulight: wait 900 s, then disk again
+{"step":"late","stack":"qulight","waited_secs":908,"seal_log_lines":0,"memory":{"samples": 332, "total": {"mean_mib": 11.1, "peak_mib": 31.1}, "total_cpu_pct": {"mean": 1.8, "peak": 105.5}, "containers": {"plcmp-qulight": {"mean_mib": 11.1, "peak_mib": 31.1, "cpu_mean_pct": 1.8}}}}
+{"step":"disk","count":98467,"stack":"qulight","volumes":{"plcmp-qulight-data":38116367},"clickhouse_tables":null}
+== qulight: done, /c/dev/qulight/.claude/worktrees/queue-comparison-pages/bench/compare/results/qulight.json
+touch: cannot touch '/tmp/tmp.MZDY4OcKlj/stop': No such file or directory

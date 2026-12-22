@@ -1,0 +1,23 @@
+# Changes to Grafana Tempo's single-binary example for the comparison run. run.sh downloads
+# the example (AGPL-3.0, so not kept in this repository) into tempo/upstream/ at a pinned
+# commit and puts this file on top:
+# - only Tempo, Prometheus (span metrics and the service graph) and Grafana (the UI) run.
+#   Left out: the demo load (k6-tracing), the Alloy pipeline in front of Tempo and the test
+#   client (vulture); the load driver sends to Tempo directly;
+# - no host ports, no traces of Tempo itself (they went to Alloy), no example dashboards.
+services:
+  tempo:
+    image: grafana/tempo:3.0.0
+    ports: !reset []
+    environment: !reset []
+  k6-tracing: !reset null
+  alloy: !reset null
+  vulture: !reset null
+  prometheus:
+    image: prom/prometheus:latest
+    ports: !reset []
+  grafana:
+    image: grafana/grafana:13.3.2
+    ports: !reset []
+    volumes: !override
+      - ./grafana-datasources.yaml:/etc/grafana/provisioning/datasources/datasources.yaml

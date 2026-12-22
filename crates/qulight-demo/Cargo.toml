@@ -1,0 +1,37 @@
+[package]
+name = "qulight-demo"
+description = "Qulight Observability: a server filled with made-up data, for development and screenshots (not shipped)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+# Development tool only: never published and never part of a release.
+publish = false
+
+[[bin]]
+name = "qulight-demo"
+path = "src/main.rs"
+
+[dependencies]
+qulight-catalog.workspace = true
+# Only the four small sources' rendering code; protobuf only, so the `fixtures` serde_json
+# features stay off.
+qulight-corpus = { workspace = true, default-features = false }
+qulight-ingest = { workspace = true, default-features = false, features = ["ui"] }
+qulight-store.workspace = true
+qulight-wal.workspace = true
+prost.workspace = true
+tokio = { workspace = true, features = ["rt", "time", "signal", "macros", "sync"] }
+
+[dev-dependencies]
+bytes.workspace = true
+http.workspace = true
+http-body-util.workspace = true
+hyper-util = { workspace = true, features = ["client", "client-legacy", "tokio", "http1"] }
+serde_json.workspace = true
+tempfile.workspace = true
+tokio = { workspace = true, features = ["rt-multi-thread"] }
+
+[lints]
+workspace = true

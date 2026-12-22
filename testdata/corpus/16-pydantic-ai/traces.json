@@ -1,0 +1,973 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "research-agent"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "pydantic-ai",
+            "version": "2.78.0"
+          },
+          "spans": [
+            {
+              "traceId": "3fe17e3ff7264e9e097043d2bbedf35e",
+              "spanId": "b147b5841d742223",
+              "parentSpanId": "eb87fa52975f5298",
+              "flags": 257,
+              "name": "chat gpt-4.1",
+              "kind": 3,
+              "startTimeUnixNano": "1796256000000000000",
+              "endTimeUnixNano": "1796256001217000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "4096"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.openai.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "model_request_parameters",
+                  "value": {
+                    "stringValue": "{\"function_tools\":[\"research_agent\",\"writer_agent\"],\"allow_text_output\":true}"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"research_agent\",\"description\":\"Delegate research to the research agent.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"task\":{\"type\":\"string\"}},\"required\":[\"task\"]}},{\"type\":\"function\",\"name\":\"writer_agent\",\"description\":\"Delegate writing to the writer agent.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"task\":{\"type\":\"string\"}},\"required\":[\"task\"]}}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Help me explain the test suite. Nearly clear is have render about, without system. Your input simple index it first from done of history result be config we number. File can, are same change query with between?\\n\\nA the like will request one some at a just, the that in will message and but build and on of agent. Need as retry an client batch the?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_u2KAFSImkO1tjFBlPXd7aq5E\",\"name\":\"research_agent\",\"arguments\":{\"task\":\"Into a if they the with as branch simple is instead be done field that a config commit safe forecast storage of?\"}}],\"finish_reason\":\"tool_calls\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are orchestrator, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Of for, default limit history simple as check and what, against of, you your can what also you.\\n2. To return on a result this.\\n3. Be when a this remote at without record memory forecast can.\\n4. Event use we system value if for or simple to an review stream.\\n5. As call same to usually model to type in, at by latency, for or until and tool client.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "chatcmpl-YXwz7VGEd4WCZPPVHpycFyov03I4C"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_calls"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "267"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "41"
+                  }
+                },
+                {
+                  "key": "operation.cost",
+                  "value": {
+                    "doubleValue": 0.00074375
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "orchestrator"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.call.id",
+                  "value": {
+                    "stringValue": "run_eb87fa52975f5298"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "08dd05c4-7edd-453b-b480-f46187bfe888"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "3fe17e3ff7264e9e097043d2bbedf35e",
+              "spanId": "e2f42ba8c542d7ce",
+              "parentSpanId": "84dc59649b88a766",
+              "flags": 257,
+              "name": "chat gpt-4.1",
+              "kind": 3,
+              "startTimeUnixNano": "1796256001231000000",
+              "endTimeUnixNano": "1796256002670000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.openai.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "model_request_parameters",
+                  "value": {
+                    "stringValue": "{\"function_tools\":[\"get_weather\",\"lookup_order\",\"search_docs\",\"create_ticket\"],\"allow_text_output\":true}"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"type\":\"function\",\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"type\":\"function\",\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"type\":\"function\",\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Into a if they the with as branch simple is instead be done field that a config commit safe forecast storage of?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Other can this to the this other that not make as.\"},{\"type\":\"tool_call\",\"id\":\"call_PS1MKbTZ3jhlXLIJJGSvT4vV\",\"name\":\"search_docs\",\"arguments\":{\"query\":\"Can if the is to safe the, data, the with service stop new by model estimate address at payment deploy during how.\",\"top_k\":3}}],\"finish_reason\":\"tool_calls\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are researcher, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Price config, pending or user update close same result after, to are pending from input chunk to.\\n2. Of on version cache one, would file event slow what a data and for is a on by a make.\\n3. Ensure you can they are change still at from just number for.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "chatcmpl-l1IEb3VWOfDTNtWQkLmqXyvS8s8i3"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_calls"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "270"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "56"
+                  }
+                },
+                {
+                  "key": "operation.cost",
+                  "value": {
+                    "doubleValue": 0.0008975
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.call.id",
+                  "value": {
+                    "stringValue": "run_84dc59649b88a766"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "08dd05c4-7edd-453b-b480-f46187bfe888-researcher"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "3fe17e3ff7264e9e097043d2bbedf35e",
+              "spanId": "b4af0f89242217af",
+              "parentSpanId": "84dc59649b88a766",
+              "flags": 257,
+              "name": "execute_tool search_docs",
+              "kind": 1,
+              "startTimeUnixNano": "1796256002673000000",
+              "endTimeUnixNano": "1796256002752000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_tool"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.name",
+                  "value": {
+                    "stringValue": "search_docs"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "call_PS1MKbTZ3jhlXLIJJGSvT4vV"
+                  }
+                },
+                {
+                  "key": "logfire.msg",
+                  "value": {
+                    "stringValue": "running tool: search_docs"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.arguments",
+                  "value": {
+                    "stringValue": "{\"query\":\"Can if the is to safe the, data, the with service stop new by model estimate address at payment deploy during how.\",\"top_k\":3}"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.result",
+                  "value": {
+                    "stringValue": "[{\"id\":\"doc-6662\",\"score\":0.9,\"text\":\"Which a receive, record schema at output can response can invoice. Body remote it for config, tool output a like of city again would file window customer in new it field.\"},{\"id\":\"doc-9992\",\"score\":0.83,\"text\":\"On a if about your first a convert you to it under by as. From one would file for sure the user while private, branch other your this value make to what will you maybe.\"},{\"id\":\"doc-7255\",\"score\":0.76,\"text\":\"A the at issue, the client this in they number table of and test as of status other there more of. Is or agent at create from message more not index of event like with. That on by or only this all in event review can the at, other fast. Or the more to input slow and and simple, store storage that a the local global which. Schema with explain return the by nearly need schema city in check an.\\n\\nAnd with for be, client or on thanks which?\\n\\nThis late is pending deploy same is in by account the is of then have the. More time at be state on then cluster release some suggest convert use? They when other which by customer forecast explain your it. New current compare would you with which between just with, often for that.\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.call.id",
+                  "value": {
+                    "stringValue": "run_84dc59649b88a766"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "08dd05c4-7edd-453b-b480-f46187bfe888-researcher"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "3fe17e3ff7264e9e097043d2bbedf35e",
+              "spanId": "657bf60850e2669a",
+              "parentSpanId": "84dc59649b88a766",
+              "flags": 257,
+              "name": "chat gpt-4.1",
+              "kind": 3,
+              "startTimeUnixNano": "1796256002753000000",
+              "endTimeUnixNano": "1796256003679000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "1024"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.2
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.openai.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "model_request_parameters",
+                  "value": {
+                    "stringValue": "{\"function_tools\":[\"get_weather\",\"lookup_order\",\"search_docs\",\"create_ticket\"],\"allow_text_output\":true}"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"type\":\"function\",\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"type\":\"function\",\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"type\":\"function\",\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Into a if they the with as branch simple is instead be done field that a config commit safe forecast storage of?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Other can this to the this other that not make as.\"},{\"type\":\"tool_call\",\"id\":\"call_PS1MKbTZ3jhlXLIJJGSvT4vV\",\"name\":\"search_docs\",\"arguments\":{\"query\":\"Can if the is to safe the, data, the with service stop new by model estimate address at payment deploy during how.\",\"top_k\":3}}]},{\"role\":\"user\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"call_PS1MKbTZ3jhlXLIJJGSvT4vV\",\"name\":\"search_docs\",\"response\":[{\"id\":\"doc-6662\",\"score\":0.9,\"text\":\"Which a receive, record schema at output can response can invoice. Body remote it for config, tool output a like of city again would file window customer in new it field.\"},{\"id\":\"doc-9992\",\"score\":0.83,\"text\":\"On a if about your first a convert you to it under by as. From one would file for sure the user while private, branch other your this value make to what will you maybe.\"},{\"id\":\"doc-7255\",\"score\":0.76,\"text\":\"A the at issue, the client this in they number table of and test as of status other there more of. Is or agent at create from message more not index of event like with. That on by or only this all in event review can the at, other fast. Or the more to input slow and and simple, store storage that a the local global which. Schema with explain return the by nearly need schema city in check an.\\n\\nAnd with for be, client or on thanks which?\\n\\nThis late is pending deploy same is in by account the is of then have the. More time at be state on then cluster release some suggest convert use? They when other which by customer forecast explain your it. New current compare would you with which between just with, often for that.\"}]}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Client to from in they are with more. Check for right for an first how there if the make input return a?\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are researcher, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Price config, pending or user update close same result after, to are pending from input chunk to.\\n2. Of on version cache one, would file event slow what a data and for is a on by a make.\\n3. Ensure you can they are change still at from just number for.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "chatcmpl-zAdT6ZATB2YgrXbhPCYm4XY5OoDmN"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "637"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "26"
+                  }
+                },
+                {
+                  "key": "operation.cost",
+                  "value": {
+                    "doubleValue": 0.00105625
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.call.id",
+                  "value": {
+                    "stringValue": "run_84dc59649b88a766"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "08dd05c4-7edd-453b-b480-f46187bfe888-researcher"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "3fe17e3ff7264e9e097043d2bbedf35e",
+              "spanId": "84dc59649b88a766",
+              "parentSpanId": "cb9776fbbee535e4",
+              "flags": 257,
+              "name": "invoke_agent researcher",
+              "kind": 1,
+              "startTimeUnixNano": "1796256001231000000",
+              "endTimeUnixNano": "1796256003682000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                },
+                {
+                  "key": "agent_name",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                },
+                {
+                  "key": "model_name",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.call.id",
+                  "value": {
+                    "stringValue": "run_84dc59649b88a766"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "08dd05c4-7edd-453b-b480-f46187bfe888-researcher"
+                  }
+                },
+                {
+                  "key": "pydantic_ai.root_conversation_id",
+                  "value": {
+                    "stringValue": "08dd05c4-7edd-453b-b480-f46187bfe888"
+                  }
+                },
+                {
+                  "key": "logfire.msg",
+                  "value": {
+                    "stringValue": "researcher run"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are researcher, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Price config, pending or user update close same result after, to are pending from input chunk to.\\n2. Of on version cache one, would file event slow what a data and for is a on by a make.\\n3. Ensure you can they are change still at from just number for.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "pydantic_ai.all_messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Into a if they the with as branch simple is instead be done field that a config commit safe forecast storage of?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Other can this to the this other that not make as.\"},{\"type\":\"tool_call\",\"id\":\"call_PS1MKbTZ3jhlXLIJJGSvT4vV\",\"name\":\"search_docs\",\"arguments\":{\"query\":\"Can if the is to safe the, data, the with service stop new by model estimate address at payment deploy during how.\",\"top_k\":3}}]},{\"role\":\"user\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"call_PS1MKbTZ3jhlXLIJJGSvT4vV\",\"name\":\"search_docs\",\"response\":[{\"id\":\"doc-6662\",\"score\":0.9,\"text\":\"Which a receive, record schema at output can response can invoice. Body remote it for config, tool output a like of city again would file window customer in new it field.\"},{\"id\":\"doc-9992\",\"score\":0.83,\"text\":\"On a if about your first a convert you to it under by as. From one would file for sure the user while private, branch other your this value make to what will you maybe.\"},{\"id\":\"doc-7255\",\"score\":0.76,\"text\":\"A the at issue, the client this in they number table of and test as of status other there more of. Is or agent at create from message more not index of event like with. That on by or only this all in event review can the at, other fast. Or the more to input slow and and simple, store storage that a the local global which. Schema with explain return the by nearly need schema city in check an.\\n\\nAnd with for be, client or on thanks which?\\n\\nThis late is pending deploy same is in by account the is of then have the. More time at be state on then cluster release some suggest convert use? They when other which by customer forecast explain your it. New current compare would you with which between just with, often for that.\"}]}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Client to from in they are with more. Check for right for an first how there if the make input return a?\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                },
+                {
+                  "key": "pydantic_ai.new_message_index",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "final_result",
+                  "value": {
+                    "stringValue": "Client to from in they are with more. Check for right for an first how there if the make input return a?"
+                  }
+                },
+                {
+                  "key": "gen_ai.aggregated_usage.input_tokens",
+                  "value": {
+                    "intValue": "907"
+                  }
+                },
+                {
+                  "key": "gen_ai.aggregated_usage.output_tokens",
+                  "value": {
+                    "intValue": "82"
+                  }
+                },
+                {
+                  "key": "logfire.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"object\",\"properties\":{\"pydantic_ai.all_messages\":{\"type\":\"array\"},\"gen_ai.system_instructions\":{\"type\":\"array\"},\"final_result\":{\"type\":\"object\"}}}"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "3fe17e3ff7264e9e097043d2bbedf35e",
+              "spanId": "cb9776fbbee535e4",
+              "parentSpanId": "eb87fa52975f5298",
+              "flags": 257,
+              "name": "execute_tool research_agent",
+              "kind": 1,
+              "startTimeUnixNano": "1796256001228000000",
+              "endTimeUnixNano": "1796256004881000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_tool"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.name",
+                  "value": {
+                    "stringValue": "research_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "call_u2KAFSImkO1tjFBlPXd7aq5E"
+                  }
+                },
+                {
+                  "key": "logfire.msg",
+                  "value": {
+                    "stringValue": "running tool: research_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.arguments",
+                  "value": {
+                    "stringValue": "{\"task\":\"Into a if they the with as branch simple is instead be done field that a config commit safe forecast storage of?\"}"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.result",
+                  "value": {
+                    "stringValue": "\"Client to from in they are with more. Check for right for an first how there if the make input return a?\""
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "orchestrator"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.call.id",
+                  "value": {
+                    "stringValue": "run_eb87fa52975f5298"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "08dd05c4-7edd-453b-b480-f46187bfe888"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "3fe17e3ff7264e9e097043d2bbedf35e",
+              "spanId": "17db5d9cce7366a0",
+              "parentSpanId": "eb87fa52975f5298",
+              "flags": 257,
+              "name": "chat gpt-4.1",
+              "kind": 3,
+              "startTimeUnixNano": "1796256004889000000",
+              "endTimeUnixNano": "1796256005986000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "4096"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.7
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.openai.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "model_request_parameters",
+                  "value": {
+                    "stringValue": "{\"function_tools\":[\"research_agent\",\"writer_agent\"],\"allow_text_output\":true}"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"research_agent\",\"description\":\"Delegate research to the research agent.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"task\":{\"type\":\"string\"}},\"required\":[\"task\"]}},{\"type\":\"function\",\"name\":\"writer_agent\",\"description\":\"Delegate writing to the writer agent.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"task\":{\"type\":\"string\"}},\"required\":[\"task\"]}}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Help me explain the test suite. Nearly clear is have render about, without system. Your input simple index it first from done of history result be config we number. File can, are same change query with between?\\n\\nA the like will request one some at a just, the that in will message and but build and on of agent. Need as retry an client batch the?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_u2KAFSImkO1tjFBlPXd7aq5E\",\"name\":\"research_agent\",\"arguments\":{\"task\":\"Into a if they the with as branch simple is instead be done field that a config commit safe forecast storage of?\"}}]},{\"role\":\"user\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"call_u2KAFSImkO1tjFBlPXd7aq5E\",\"name\":\"research_agent\",\"response\":\"Client to from in they are with more. Check for right for an first how there if the make input return a?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Need goal use like right private for customer this a until there make which you your?\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are orchestrator, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Of for, default limit history simple as check and what, against of, you your can what also you.\\n2. To return on a result this.\\n3. Be when a this remote at without record memory forecast can.\\n4. Event use we system value if for or simple to an review stream.\\n5. As call same to usually model to type in, at by latency, for or until and tool client.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "chatcmpl-8PdiMWM4COaRmaNaZAib7JOdQFPC8"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "348"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "22"
+                  }
+                },
+                {
+                  "key": "operation.cost",
+                  "value": {
+                    "doubleValue": 0.000655
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.call.id",
+                  "value": {
+                    "stringValue": "run_84dc59649b88a766"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "08dd05c4-7edd-453b-b480-f46187bfe888-researcher"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "3fe17e3ff7264e9e097043d2bbedf35e",
+              "spanId": "eb87fa52975f5298",
+              "flags": 257,
+              "name": "invoke_agent orchestrator",
+              "kind": 1,
+              "startTimeUnixNano": "1796256000000000000",
+              "endTimeUnixNano": "1796256005989000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "orchestrator"
+                  }
+                },
+                {
+                  "key": "agent_name",
+                  "value": {
+                    "stringValue": "orchestrator"
+                  }
+                },
+                {
+                  "key": "model_name",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.call.id",
+                  "value": {
+                    "stringValue": "run_eb87fa52975f5298"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "08dd05c4-7edd-453b-b480-f46187bfe888"
+                  }
+                },
+                {
+                  "key": "logfire.msg",
+                  "value": {
+                    "stringValue": "orchestrator run"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are orchestrator, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Of for, default limit history simple as check and what, against of, you your can what also you.\\n2. To return on a result this.\\n3. Be when a this remote at without record memory forecast can.\\n4. Event use we system value if for or simple to an review stream.\\n5. As call same to usually model to type in, at by latency, for or until and tool client.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "pydantic_ai.all_messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Help me explain the test suite. Nearly clear is have render about, without system. Your input simple index it first from done of history result be config we number. File can, are same change query with between?\\n\\nA the like will request one some at a just, the that in will message and but build and on of agent. Need as retry an client batch the?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_u2KAFSImkO1tjFBlPXd7aq5E\",\"name\":\"research_agent\",\"arguments\":{\"task\":\"Into a if they the with as branch simple is instead be done field that a config commit safe forecast storage of?\"}}]},{\"role\":\"user\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"call_u2KAFSImkO1tjFBlPXd7aq5E\",\"name\":\"research_agent\",\"response\":\"Client to from in they are with more. Check for right for an first how there if the make input return a?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Need goal use like right private for customer this a until there make which you your?\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                },
+                {
+                  "key": "pydantic_ai.new_message_index",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "final_result",
+                  "value": {
+                    "stringValue": "Need goal use like right private for customer this a until there make which you your?"
+                  }
+                },
+                {
+                  "key": "gen_ai.aggregated_usage.input_tokens",
+                  "value": {
+                    "intValue": "615"
+                  }
+                },
+                {
+                  "key": "gen_ai.aggregated_usage.output_tokens",
+                  "value": {
+                    "intValue": "63"
+                  }
+                },
+                {
+                  "key": "logfire.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"object\",\"properties\":{\"pydantic_ai.all_messages\":{\"type\":\"array\"},\"gen_ai.system_instructions\":{\"type\":\"array\"},\"final_result\":{\"type\":\"object\"}}}"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

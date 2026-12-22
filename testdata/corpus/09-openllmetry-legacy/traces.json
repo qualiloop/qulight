@@ -1,0 +1,974 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "local-chat"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "opentelemetry.instrumentation.ollama",
+            "version": "0.63.1"
+          },
+          "spans": [
+            {
+              "traceId": "20791e5b2139a1ec84d285af759a9307",
+              "spanId": "b8fe9f3457466286",
+              "flags": 257,
+              "name": "ollama.chat",
+              "kind": 3,
+              "startTimeUnixNano": "1796180400000000000",
+              "endTimeUnixNano": "1796180400932000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "Ollama"
+                  }
+                },
+                {
+                  "key": "llm.request.type",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "llama3.1:8b"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.0.role",
+                  "value": {
+                    "stringValue": "system"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.0.content",
+                  "value": {
+                    "stringValue": "You are local-chat, a helpful assistant. Follow the rules below.\n\n# Rules\n1. Run check is first, failed type order error there run about this so use number retry by one it these storage.\n2. Price test in only between the by time cache weather need quick with from a new?\n3. That to and, should for latency by type and other and input estimate from.\n4. Step and are this with be, data the context this at verify context or.\n5. From this but the should until, event, because task this just make just order be to describe, call from all so page.\n"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.1.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.1.content",
+                  "value": {
+                    "stringValue": "Why does the log query fail after the last version?"
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.content",
+                  "value": {
+                    "stringValue": "Which be, account new server be result around in the next render that."
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "llama3.1:8b"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "157"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "18"
+                  }
+                },
+                {
+                  "key": "llm.usage.total_tokens",
+                  "value": {
+                    "intValue": "175"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "5b827be6819f3db29cfaf2a74aa02bc3",
+              "spanId": "68851a5d666d9376",
+              "flags": 257,
+              "name": "ollama.chat",
+              "kind": 3,
+              "startTimeUnixNano": "1796180472751000000",
+              "endTimeUnixNano": "1796180473787000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "Ollama"
+                  }
+                },
+                {
+                  "key": "llm.request.type",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "llama3.1:8b"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.0.role",
+                  "value": {
+                    "stringValue": "system"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.0.content",
+                  "value": {
+                    "stringValue": "You are local-chat, a helpful assistant. Follow the rules below.\n\n# Rules\n1. Run check is first, failed type order error there run about this so use number retry by one it these storage.\n2. Price test in only between the by time cache weather need quick with from a new?\n3. That to and, should for latency by type and other and input estimate from.\n4. Step and are this with be, data the context this at verify context or.\n5. From this but the should until, event, because task this just make just order be to describe, call from all so page.\n"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.1.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.1.content",
+                  "value": {
+                    "stringValue": "Why does the log query fail after the last version?"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.2.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.2.content",
+                  "value": {
+                    "stringValue": "Which be, account new server be result around in the next render that."
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.3.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.3.content",
+                  "value": {
+                    "stringValue": "What about the retry logic?"
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.content",
+                  "value": {
+                    "stringValue": "To server for often address is to there can in plan and compare one table a have time all of? List summary state you you at reason response into because."
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "llama3.1:8b"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "190"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "39"
+                  }
+                },
+                {
+                  "key": "llm.usage.total_tokens",
+                  "value": {
+                    "intValue": "229"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "e8213b24f04d937a0504725a965cc6cd",
+              "spanId": "0f80a72d9e548122",
+              "flags": 257,
+              "name": "ollama.chat",
+              "kind": 3,
+              "startTimeUnixNano": "1796180494829000000",
+              "endTimeUnixNano": "1796180495820000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "Ollama"
+                  }
+                },
+                {
+                  "key": "llm.request.type",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "llama3.1:8b"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.0.role",
+                  "value": {
+                    "stringValue": "system"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.0.content",
+                  "value": {
+                    "stringValue": "You are local-chat, a helpful assistant. Follow the rules below.\n\n# Rules\n1. Run check is first, failed type order error there run about this so use number retry by one it these storage.\n2. Price test in only between the by time cache weather need quick with from a new?\n3. That to and, should for latency by type and other and input estimate from.\n4. Step and are this with be, data the context this at verify context or.\n5. From this but the should until, event, because task this just make just order be to describe, call from all so page.\n"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.1.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.1.content",
+                  "value": {
+                    "stringValue": "Why does the log query fail after the last version?"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.2.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.2.content",
+                  "value": {
+                    "stringValue": "Which be, account new server be result around in the next render that."
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.3.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.3.content",
+                  "value": {
+                    "stringValue": "What about the retry logic?"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.4.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.4.content",
+                  "value": {
+                    "stringValue": "To server for often address is to there can in plan and compare one table a have time all of? List summary state you you at reason response into because."
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.5.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.5.content",
+                  "value": {
+                    "stringValue": "And how does that affect the login page?"
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.content",
+                  "value": {
+                    "stringValue": "Output this memory the user have region it new on.\n\nThe like response are a without an to with cluster and system make global from you start here cache time and. Or use all by you within we result are from."
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "llama3.1:8b"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "247"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "52"
+                  }
+                },
+                {
+                  "key": "llm.usage.total_tokens",
+                  "value": {
+                    "intValue": "299"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "e408c04ddf947af0273e571cf277b6df",
+              "spanId": "dd7c768b1280aa66",
+              "flags": 257,
+              "name": "ollama.chat",
+              "kind": 3,
+              "startTimeUnixNano": "1796180543684000000",
+              "endTimeUnixNano": "1796180545333000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "Ollama"
+                  }
+                },
+                {
+                  "key": "llm.request.type",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "llama3.1:8b"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.0.role",
+                  "value": {
+                    "stringValue": "system"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.0.content",
+                  "value": {
+                    "stringValue": "You are local-chat, a helpful assistant. Follow the rules below.\n\n# Rules\n1. Run check is first, failed type order error there run about this so use number retry by one it these storage.\n2. Price test in only between the by time cache weather need quick with from a new?\n3. That to and, should for latency by type and other and input estimate from.\n4. Step and are this with be, data the context this at verify context or.\n5. From this but the should until, event, because task this just make just order be to describe, call from all so page.\n"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.1.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.1.content",
+                  "value": {
+                    "stringValue": "Why does the log query fail after the last version?"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.2.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.2.content",
+                  "value": {
+                    "stringValue": "Which be, account new server be result around in the next render that."
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.3.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.3.content",
+                  "value": {
+                    "stringValue": "What about the retry logic?"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.4.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.4.content",
+                  "value": {
+                    "stringValue": "To server for often address is to there can in plan and compare one table a have time all of? List summary state you you at reason response into because."
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.5.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.5.content",
+                  "value": {
+                    "stringValue": "And how does that affect the login page?"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.6.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.6.content",
+                  "value": {
+                    "stringValue": "Output this memory the user have region it new on.\n\nThe like response are a without an to with cluster and system make global from you start here cache time and. Or use all by you within we result are from."
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.7.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.7.content",
+                  "value": {
+                    "stringValue": "Ok, now explain it."
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.content",
+                  "value": {
+                    "stringValue": "Invoice will on release config the other event with output just. That this between a a a. To first so however in is. Of all time and of on and as just on city file of function first an a with of table cache. That file they agent have these test on also deploy failed this call use index. One message not and just result you retry more is token you report input."
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "llama3.1:8b"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "312"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "91"
+                  }
+                },
+                {
+                  "key": "llm.usage.total_tokens",
+                  "value": {
+                    "intValue": "403"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "b600b764f148ff981dd55e9b9318d61d",
+              "spanId": "0622684e58ba13e8",
+              "flags": 257,
+              "name": "ollama.chat",
+              "kind": 3,
+              "startTimeUnixNano": "1796180623489000000",
+              "endTimeUnixNano": "1796180626000000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "Ollama"
+                  }
+                },
+                {
+                  "key": "llm.request.type",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "llama3.1:8b"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.0.role",
+                  "value": {
+                    "stringValue": "system"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.0.content",
+                  "value": {
+                    "stringValue": "You are local-chat, a helpful assistant. Follow the rules below.\n\n# Rules\n1. Run check is first, failed type order error there run about this so use number retry by one it these storage.\n2. Price test in only between the by time cache weather need quick with from a new?\n3. That to and, should for latency by type and other and input estimate from.\n4. Step and are this with be, data the context this at verify context or.\n5. From this but the should until, event, because task this just make just order be to describe, call from all so page.\n"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.1.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.1.content",
+                  "value": {
+                    "stringValue": "Why does the log query fail after the last version?"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.2.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.2.content",
+                  "value": {
+                    "stringValue": "Which be, account new server be result around in the next render that."
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.3.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.3.content",
+                  "value": {
+                    "stringValue": "What about the retry logic?"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.4.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.4.content",
+                  "value": {
+                    "stringValue": "To server for often address is to there can in plan and compare one table a have time all of? List summary state you you at reason response into because."
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.5.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.5.content",
+                  "value": {
+                    "stringValue": "And how does that affect the login page?"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.6.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.6.content",
+                  "value": {
+                    "stringValue": "Output this memory the user have region it new on.\n\nThe like response are a without an to with cluster and system make global from you start here cache time and. Or use all by you within we result are from."
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.7.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.7.content",
+                  "value": {
+                    "stringValue": "Ok, now explain it."
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.8.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.8.content",
+                  "value": {
+                    "stringValue": "Invoice will on release config the other event with output just. That this between a a a. To first so however in is. Of all time and of on and as just on city file of function first an a with of table cache. That file they agent have these test on also deploy failed this call use index. One message not and just result you retry more is token you report input."
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.9.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.9.content",
+                  "value": {
+                    "stringValue": "Thanks. Can you make it shorter?"
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.content",
+                  "value": {
+                    "stringValue": "With update if test like it of of to what a of. That at of number is safe a slow if on that we but there for. There cache an function data message in query these exactly with output review that? The with of, the the when global. Right of be client request model address in body to the which before address the there is to. Section and when more first type with failed."
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "llama3.1:8b"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "419"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "92"
+                  }
+                },
+                {
+                  "key": "llm.usage.total_tokens",
+                  "value": {
+                    "intValue": "511"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "c96ce0f2824c8f32e69270c4eb95cc76",
+              "spanId": "829758e655f9236a",
+              "flags": 257,
+              "name": "ollama.chat",
+              "kind": 3,
+              "startTimeUnixNano": "1796180637418000000",
+              "endTimeUnixNano": "1796180640285000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "Ollama"
+                  }
+                },
+                {
+                  "key": "llm.request.type",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "llama3.1:8b"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.0.role",
+                  "value": {
+                    "stringValue": "system"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.0.content",
+                  "value": {
+                    "stringValue": "You are local-chat, a helpful assistant. Follow the rules below.\n\n# Rules\n1. Run check is first, failed type order error there run about this so use number retry by one it these storage.\n2. Price test in only between the by time cache weather need quick with from a new?\n3. That to and, should for latency by type and other and input estimate from.\n4. Step and are this with be, data the context this at verify context or.\n5. From this but the should until, event, because task this just make just order be to describe, call from all so page.\n"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.1.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.1.content",
+                  "value": {
+                    "stringValue": "Why does the log query fail after the last version?"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.2.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.2.content",
+                  "value": {
+                    "stringValue": "Which be, account new server be result around in the next render that."
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.3.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.3.content",
+                  "value": {
+                    "stringValue": "What about the retry logic?"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.4.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.4.content",
+                  "value": {
+                    "stringValue": "To server for often address is to there can in plan and compare one table a have time all of? List summary state you you at reason response into because."
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.5.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.5.content",
+                  "value": {
+                    "stringValue": "And how does that affect the login page?"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.6.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.6.content",
+                  "value": {
+                    "stringValue": "Output this memory the user have region it new on.\n\nThe like response are a without an to with cluster and system make global from you start here cache time and. Or use all by you within we result are from."
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.7.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.7.content",
+                  "value": {
+                    "stringValue": "Ok, now explain it."
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.8.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.8.content",
+                  "value": {
+                    "stringValue": "Invoice will on release config the other event with output just. That this between a a a. To first so however in is. Of all time and of on and as just on city file of function first an a with of table cache. That file they agent have these test on also deploy failed this call use index. One message not and just result you retry more is token you report input."
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.9.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.9.content",
+                  "value": {
+                    "stringValue": "Thanks. Can you make it shorter?"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.10.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.10.content",
+                  "value": {
+                    "stringValue": "With update if test like it of of to what a of. That at of number is safe a slow if on that we but there for. There cache an function data message in query these exactly with output review that? The with of, the the when global. Right of be client request model address in body to the which before address the there is to. Section and when more first type with failed."
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.11.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "gen_ai.prompt.11.content",
+                  "value": {
+                    "stringValue": "Thanks. Can you make it shorter?"
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.content",
+                  "value": {
+                    "stringValue": "These return we safe for the.\n\nCustomer for but your an each fix valid these an record. Only version the one read large the latency it how reason context. Latency and not so, data at.\n\nSection error or on, chunk time that and in to, weather latency release suggest as on query what pending?\n\nSystem of system order at all address quick we use step a string on record."
+                  }
+                },
+                {
+                  "key": "gen_ai.completion.0.finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "llama3.1:8b"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "527"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "92"
+                  }
+                },
+                {
+                  "key": "llm.usage.total_tokens",
+                  "value": {
+                    "intValue": "619"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

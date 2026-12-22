@@ -1,0 +1,750 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "agent_framework"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "agent_framework",
+            "version": "1.0.3"
+          },
+          "spans": [
+            {
+              "traceId": "4dce4403f7de61854e5e7f430a182546",
+              "spanId": "1a020af511b9c77c",
+              "flags": 257,
+              "name": "workflow.build",
+              "kind": 1,
+              "startTimeUnixNano": "1796310000000000000",
+              "endTimeUnixNano": "1796310000002000000",
+              "attributes": [
+                {
+                  "key": "workflow.id",
+                  "value": {
+                    "stringValue": "wf-9fc25b3d"
+                  }
+                },
+                {
+                  "key": "gen_ai.workflow.name",
+                  "value": {
+                    "stringValue": "triage_workflow"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "4dce4403f7de61854e5e7f430a182546",
+              "spanId": "73d49128832b2509",
+              "parentSpanId": "2d5d9a77eb075c73",
+              "flags": 257,
+              "name": "chat gpt-4.1",
+              "kind": 3,
+              "startTimeUnixNano": "1796310000206000000",
+              "endTimeUnixNano": "1796310000898000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.0
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "4096"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "76c00460-8a25-47eb-870d-5722598b5b9f"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "chatcmpl-O1pnNdRqdSEG1hzDLiNKipONFpxGx"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_calls"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "290"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "12"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are triage, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Message value issue retry and the and in just order will system goal.\\n2. For slow have in to cluster data commit stream other with request string a large.\\n3. Event large on in would and on.\\n4. Receive the from type on for not not.\\n5. About event as they system at and, the one version should, are during a.\\n6. Storage these fast start some in file your a result stop.\\n7. In storage check that tool status again a client in.\\n8. Save also list until it local time shipping and which page into, you if, use schema.\\n9. Message the during each order in same and body an.\\n10. This to latency test order, document, state from, agent service are they response because as on it record a in.\\n11. Or value commit model and already request.\\n\\n# That\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Please clean up the weather widget and tell me what changed. Type then user on in be confirm need an is. System safe region as and by user order input the branch number what an you also summary also same. Where explain these also value it value function request should query type type be or string a is test an in.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_eISQ7BRMMUDjeAmGsDQdENTQ\",\"name\":\"transfer_to_researcher\",\"arguments\":{}}],\"finish_reason\":\"tool_calls\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "4dce4403f7de61854e5e7f430a182546",
+              "spanId": "b8da637605a29eb2",
+              "parentSpanId": "9fc25b3d42c73b90",
+              "flags": 257,
+              "name": "executor.process",
+              "kind": 1,
+              "startTimeUnixNano": "1796310000206000000",
+              "endTimeUnixNano": "1796310000903000000",
+              "attributes": [
+                {
+                  "key": "executor.id",
+                  "value": {
+                    "stringValue": "triage"
+                  }
+                },
+                {
+                  "key": "executor.type",
+                  "value": {
+                    "stringValue": "AgentExecutor"
+                  }
+                },
+                {
+                  "key": "workflow.id",
+                  "value": {
+                    "stringValue": "wf-9fc25b3d"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "4dce4403f7de61854e5e7f430a182546",
+              "spanId": "2d5d9a77eb075c73",
+              "parentSpanId": "b8da637605a29eb2",
+              "flags": 257,
+              "name": "invoke_agent triage",
+              "kind": 3,
+              "startTimeUnixNano": "1796310000206000000",
+              "endTimeUnixNano": "1796310000903000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "microsoft.agent_framework"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.id",
+                  "value": {
+                    "stringValue": "agent_766b9eb90ec5"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "triage"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.description",
+                  "value": {
+                    "stringValue": "Handles triage requests"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "76c00460-8a25-47eb-870d-5722598b5b9f"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "290"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "12"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Please clean up the weather widget and tell me what changed. Type then user on in be confirm need an is. System safe region as and by user order input the branch number what an you also summary also same. Where explain these also value it value function request should query type type be or string a is test an in.\"}]}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "4dce4403f7de61854e5e7f430a182546",
+              "spanId": "b454d8e4e86d0603",
+              "parentSpanId": "9fc25b3d42c73b90",
+              "flags": 257,
+              "name": "message.send",
+              "kind": 4,
+              "startTimeUnixNano": "1796310000903000000",
+              "endTimeUnixNano": "1796310000904000000",
+              "attributes": [
+                {
+                  "key": "message.source_id",
+                  "value": {
+                    "stringValue": "triage"
+                  }
+                },
+                {
+                  "key": "message.target_id",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                },
+                {
+                  "key": "message.type",
+                  "value": {
+                    "stringValue": "AgentRunResponse"
+                  }
+                },
+                {
+                  "key": "message.payload_type",
+                  "value": {
+                    "stringValue": "agent_framework.AgentExecutorResponse"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "4dce4403f7de61854e5e7f430a182546",
+              "spanId": "908d89b5379b286f",
+              "parentSpanId": "9fc25b3d42c73b90",
+              "flags": 257,
+              "name": "edge_group.process",
+              "kind": 1,
+              "startTimeUnixNano": "1796310000903000000",
+              "endTimeUnixNano": "1796310000904000000",
+              "attributes": [
+                {
+                  "key": "edge_group.type",
+                  "value": {
+                    "stringValue": "SingleEdgeGroup"
+                  }
+                },
+                {
+                  "key": "edge_group.id",
+                  "value": {
+                    "stringValue": "triage->researcher"
+                  }
+                },
+                {
+                  "key": "edge_group.delivered",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "edge_group.delivery_status",
+                  "value": {
+                    "stringValue": "delivered"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "4dce4403f7de61854e5e7f430a182546",
+              "spanId": "c115948de9cf0ea7",
+              "parentSpanId": "490f736f5fb66e47",
+              "flags": 257,
+              "name": "chat gpt-4.1",
+              "kind": 3,
+              "startTimeUnixNano": "1796310000903000000",
+              "endTimeUnixNano": "1796310001995000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.0
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "8192"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "76c00460-8a25-47eb-870d-5722598b5b9f"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "chatcmpl-dOEg1QyCzVHfKzoIylsO6M8U425OO"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_calls"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "321"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "32"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are researcher, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Price config, pending or user update close same result after, to are pending from input chunk to.\\n2. Of on version cache one, would file event slow what a data and for is a on by a make.\\n3. Ensure you can they are change still at from just number for.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Please clean up the weather widget and tell me what changed. Type then user on in be confirm need an is. System safe region as and by user order input the branch number what an you also summary also same. Where explain these also value it value function request should query type type be or string a is test an in.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_nztiR6DXcGhhutAfesDUpW0f\",\"name\":\"search_docs\",\"arguments\":{\"query\":\"Will likely measure it, to document or, would, verify is are at slow.\",\"top_k\":3}}],\"finish_reason\":\"tool_calls\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"type\":\"function\",\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"type\":\"function\",\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"type\":\"function\",\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "4dce4403f7de61854e5e7f430a182546",
+              "spanId": "1e10dce500b717f8",
+              "parentSpanId": "490f736f5fb66e47",
+              "flags": 257,
+              "name": "execute_tool search_docs",
+              "kind": 1,
+              "startTimeUnixNano": "1796310002013000000",
+              "endTimeUnixNano": "1796310002776000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_tool"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.name",
+                  "value": {
+                    "stringValue": "search_docs"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.description",
+                  "value": {
+                    "stringValue": "Search the knowledge base."
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.type",
+                  "value": {
+                    "stringValue": "function"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "call_nztiR6DXcGhhutAfesDUpW0f"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.arguments",
+                  "value": {
+                    "stringValue": "{\"query\":\"Will likely measure it, to document or, would, verify is are at slow.\",\"top_k\":3}"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.result",
+                  "value": {
+                    "stringValue": "[{\"id\":\"doc-2555\",\"score\":0.9,\"text\":\"Index have a are a all. Pending other question have issue at by that with by can in, question event city service we a on document your this.\"},{\"id\":\"doc-3741\",\"score\":0.83,\"text\":\"Client each render deploy often client be a, you to use. Step forecast of cache build of should while are plan the at build that for, that more these store to. In in and will through with however. Timeout that payment test to under they the, it it return function new. But only against forecast also review, of is have value it error thread by list new is render.\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "4dce4403f7de61854e5e7f430a182546",
+              "spanId": "12522e1be404769b",
+              "parentSpanId": "490f736f5fb66e47",
+              "flags": 257,
+              "name": "chat gpt-4.1",
+              "kind": 3,
+              "startTimeUnixNano": "1796310002782000000",
+              "endTimeUnixNano": "1796310004468000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "76c00460-8a25-47eb-870d-5722598b5b9f"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "chatcmpl-zmzdjGK79g7Chf0rj88EDENK28pCp"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "514"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "138"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are researcher, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Price config, pending or user update close same result after, to are pending from input chunk to.\\n2. Of on version cache one, would file event slow what a data and for is a on by a make.\\n3. Ensure you can they are change still at from just number for.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Please clean up the weather widget and tell me what changed. Type then user on in be confirm need an is. System safe region as and by user order input the branch number what an you also summary also same. Where explain these also value it value function request should query type type be or string a is test an in.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_nztiR6DXcGhhutAfesDUpW0f\",\"name\":\"search_docs\",\"arguments\":{\"query\":\"Will likely measure it, to document or, would, verify is are at slow.\",\"top_k\":3}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"call_nztiR6DXcGhhutAfesDUpW0f\",\"response\":[{\"id\":\"doc-2555\",\"score\":0.9,\"text\":\"Index have a are a all. Pending other question have issue at by that with by can in, question event city service we a on document your this.\"},{\"id\":\"doc-3741\",\"score\":0.83,\"text\":\"Client each render deploy often client be a, you to use. Step forecast of cache build of should while are plan the at build that for, that more these store to. In in and will through with however. Timeout that payment test to under they the, it it return function new. But only against forecast also review, of is have value it error thread by list new is render.\"}]}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"As question write or is around is if batch will by a a field if event account? Timeout but compare the as at an check a. Is to order service file customer that there when update issue.\\n\\nOpen of as file, issue token again late agent server forecast user if user it and branch. On so so answer in with failed to order an client data the measure, this and string some not to.\\n\\nHow will test, before by in user an chunk current in context function event it. Schema it remote as and update cache file it that about you your with we as call agent event you.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"type\":\"function\",\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"type\":\"function\",\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"type\":\"function\",\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "4dce4403f7de61854e5e7f430a182546",
+              "spanId": "9fc25b3d42c73b90",
+              "flags": 257,
+              "name": "invoke_workflow",
+              "kind": 1,
+              "startTimeUnixNano": "1796310000000000000",
+              "endTimeUnixNano": "1796310004473000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_workflow"
+                  }
+                },
+                {
+                  "key": "workflow.id",
+                  "value": {
+                    "stringValue": "wf-9fc25b3d"
+                  }
+                },
+                {
+                  "key": "gen_ai.workflow.name",
+                  "value": {
+                    "stringValue": "triage_workflow"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "76c00460-8a25-47eb-870d-5722598b5b9f"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "4dce4403f7de61854e5e7f430a182546",
+              "spanId": "221d9eea813741bf",
+              "parentSpanId": "9fc25b3d42c73b90",
+              "flags": 257,
+              "name": "executor.process",
+              "kind": 1,
+              "startTimeUnixNano": "1796310000903000000",
+              "endTimeUnixNano": "1796310004473000000",
+              "attributes": [
+                {
+                  "key": "executor.id",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                },
+                {
+                  "key": "executor.type",
+                  "value": {
+                    "stringValue": "AgentExecutor"
+                  }
+                },
+                {
+                  "key": "workflow.id",
+                  "value": {
+                    "stringValue": "wf-9fc25b3d"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "4dce4403f7de61854e5e7f430a182546",
+              "spanId": "490f736f5fb66e47",
+              "parentSpanId": "221d9eea813741bf",
+              "flags": 257,
+              "name": "invoke_agent researcher",
+              "kind": 3,
+              "startTimeUnixNano": "1796310000903000000",
+              "endTimeUnixNano": "1796310004473000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "microsoft.agent_framework"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.id",
+                  "value": {
+                    "stringValue": "agent_d0564155e760"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.description",
+                  "value": {
+                    "stringValue": "Handles researcher requests"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "76c00460-8a25-47eb-870d-5722598b5b9f"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "835"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "170"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Please clean up the weather widget and tell me what changed. Type then user on in be confirm need an is. System safe region as and by user order input the branch number what an you also summary also same. Where explain these also value it value function request should query type type be or string a is test an in.\"}]}]"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

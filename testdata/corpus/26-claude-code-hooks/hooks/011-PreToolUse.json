@@ -1,0 +1,15 @@
+{
+  "session_id": "de31c96f-907b-4bae-82f2-aa026d24529b",
+  "transcript_path": "/home/dev/.claude/projects/-work-app/de31c96f-907b-4bae-82f2-aa026d24529b.jsonl",
+  "cwd": "/work/app",
+  "permission_mode": "default",
+  "hook_event_name": "PreToolUse",
+  "prompt_id": "c2decdcf-5e1e-4554-8acd-869fa3a7d34a",
+  "tool_name": "Task",
+  "tool_input": {
+    "description": "Explore the code",
+    "prompt": "Find where the Cluster it on user at number check same other on at, reason, you when to or all retry however. is handled",
+    "subagent_type": "Explore"
+  },
+  "tool_use_id": "toolu_0154cNgqNs9cetuP8PEfxd9v"
+}

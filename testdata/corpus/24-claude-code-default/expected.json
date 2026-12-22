@@ -1,0 +1,50 @@
+{
+  "source": "claude-code",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": false,
+    "cache_read": true,
+    "cache_write": true,
+    "reasoning": false,
+    "cost": true,
+    "conversation_id": true,
+    "tools": true,
+    "failed_calls": true,
+    "tokens": true
+  },
+  "records": {
+    "spans": 0,
+    "log_records": 38,
+    "metric_points": 20,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": "df3a20a5-7369-404f-8087-e57e1a0925b3",
+      "traces": 2,
+      "llm_calls": 12,
+      "failed_llm_calls": 0,
+      "tool_calls": 11,
+      "failed_tool_calls": 0,
+      "agent_runs": 3,
+      "tokens": {
+        "input": 39494,
+        "output": 716,
+        "cache_read": 31378,
+        "cache_write": 7939,
+        "reasoning": null
+      },
+      "cost_usd": 0.05045565,
+      "models": [
+        "claude-sonnet-4-5"
+      ],
+      "unique_messages": null,
+      "message_sends": null
+    }
+  ],
+  "notes": [
+    "Claude Code defaults with telemetry on: logs and delta metrics, all content flags off (no prompt, response, tool parameters or bodies).",
+    "api_request input_tokens EXCLUDE cache (Anthropic style): input = input_tokens + cache_read_tokens + cache_creation_tokens. Cost from cost_usd (illustrative prices).",
+    "Metrics are DELTA temporality (the Claude Code default): sum the points, never take the last value. Value types of log attributes are UNVERIFIED; ints are used here."
+  ]
+}

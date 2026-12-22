@@ -1,0 +1,14 @@
+{
+  "conversation_id": "d26d42a8-6aa8-48c5-820a-e80781b5e05a",
+  "generation_id": "",
+  "model": "claude-sonnet-4-5-thinking",
+  "model_id": "claude-sonnet-4-5",
+  "hook_event_name": "sessionEnd",
+  "cursor_version": "3.1.0",
+  "workspace_roots": [
+    "/work/app"
+  ],
+  "user_email": "user_3yEEHlzR@example.com",
+  "transcript_path": "/home/dev/.cursor/projects/work-app/agent-transcripts/d26d42a8-6aa8-48c5-820a-e80781b5e05a.txt",
+  "reason": "user_closed"
+}

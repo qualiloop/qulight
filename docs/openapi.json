@@ -1,0 +1,3359 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Qulight Observability query and export API",
+    "version": "0.1.0",
+    "description": "Read traces, sessions, usage and cost from a Qulight Observability server, and export spans as JSON Lines, OTLP/JSON or Parquet. Served on the same port as OTLP ingest. Keys: `qulight key create <project> --scope read` (or `full`); ingest-only keys cannot read. On a server that takes data without a key from this machine, reads without a key from this machine work the same way.",
+    "license": {
+      "name": "Apache-2.0",
+      "identifier": "Apache-2.0"
+    }
+  },
+  "servers": [
+    {
+      "url": "http://localhost:4318"
+    }
+  ],
+  "security": [
+    {
+      "bearer": []
+    },
+    {
+      "apiKey": []
+    },
+    {
+      "basic": []
+    }
+  ],
+  "tags": [
+    {
+      "name": "traces"
+    },
+    {
+      "name": "sessions"
+    },
+    {
+      "name": "usage"
+    },
+    {
+      "name": "export"
+    },
+    {
+      "name": "langfuse",
+      "description": "A read subset of the Langfuse public API, so tools built for it can read Qulight Observability."
+    },
+    {
+      "name": "meta"
+    },
+    {
+      "name": "delete",
+      "description": "Delete stored data. Needs a key with scope `admin` (`qulight key create <project> --scope admin`); see docs/delete.md."
+    }
+  ],
+  "paths": {
+    "/api/v1/traces": {
+      "get": {
+        "operationId": "listTraces",
+        "summary": "List traces",
+        "description": "Traces whose earliest span is in the range and that have a span matching the filter, newest first. Totals cover the whole trace.",
+        "tags": [
+          "traces"
+        ],
+        "parameters": [
+          {
+            "name": "from",
+            "in": "query",
+            "required": false,
+            "description": "Start of the range (inclusive), on span start time: RFC 3339, a date (YYYY-MM-DD, UTC midnight) or Unix milliseconds. Default: `to` minus 7 days.",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "required": false,
+            "description": "End of the range (exclusive). Default: one day from now.",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "model",
+            "in": "query",
+            "required": false,
+            "description": "Model name; repeat or comma-separate for several. Case-insensitive.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "provider",
+            "in": "query",
+            "required": false,
+            "description": "Provider (`openai`, `anthropic`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "service",
+            "in": "query",
+            "required": false,
+            "description": "`service.name` of the sender.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "source",
+            "in": "query",
+            "required": false,
+            "description": "Detected source (`claude-code`, `openinference`, `openllmetry`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "kind",
+            "in": "query",
+            "required": false,
+            "description": "Span kind (`llm`, `tool`, `agent`, `chain`, `retrieval`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "required": false,
+            "description": "Span name (exact).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "agent",
+            "in": "query",
+            "required": false,
+            "description": "Agent name (`gen_ai.agent.name` and equivalents).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "user",
+            "in": "query",
+            "required": false,
+            "description": "User id.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "session_id",
+            "in": "query",
+            "required": false,
+            "description": "Session id.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "description": "In lists: traces or sessions with (error) or without (ok) an error span. In usage and export: error or non-error spans.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "error",
+                "ok"
+              ]
+            }
+          },
+          {
+            "name": "min_cost",
+            "in": "query",
+            "required": false,
+            "description": "Lowest cost in USD (inclusive). Whole trace or session in lists, single span in usage and export.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "max_cost",
+            "in": "query",
+            "required": false,
+            "description": "Highest cost in USD (inclusive).",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "min_tokens",
+            "in": "query",
+            "required": false,
+            "description": "Fewest tokens (input plus output, inclusive).",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "max_tokens",
+            "in": "query",
+            "required": false,
+            "description": "Most tokens (input plus output, inclusive).",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Text that must appear in the content (messages, tool calls, inputs, outputs). ASCII letters match in any case. How it matches: `q_match`.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q_match",
+            "in": "query",
+            "required": false,
+            "description": "How `q` matches. `contains` (default): anywhere, also inside a word (`err` finds `TypeError`); reads content, so it is slower: narrow the range. `word`: whole words in this order, punctuation between them ignored (`error` finds `error:` but not `errors`); trace lists use the word index of sealed days, so even a word in no trace answers fast. The answer's `search_path` says which way a list went.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "contains",
+                "word"
+              ]
+            }
+          },
+          {
+            "name": "q_all",
+            "in": "query",
+            "required": false,
+            "description": "More texts that must all appear in the content, besides `q`; repeat or comma-separate (`\\,` for a comma in a text), at most 8. In lists each may be in any span of the trace or session; in export, in the span. Not for usage.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q_not",
+            "in": "query",
+            "required": false,
+            "description": "Texts that must not appear in the content; repeat or comma-separate, at most 8. In lists: in no span of the trace or session; in export: not in the span. Not for usage.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q_regex",
+            "in": "query",
+            "required": false,
+            "description": "Regular expressions that must each match a content item, as its stored JSON text (a line break is `\\n`; `(?i)` ignores case); repeat or comma-separate (`\\,` for a comma), at most 8, 1000 bytes each. Reads content like `q`, without the text index. Not for usage.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Rows per page, 1 to 500. Default 50.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "`next_cursor` of the previous page. Cursors name a time and an id, so pages stay stable while new data arrives.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "Include a short captured user prompt for up to 50 traces. Omit to avoid reading content.",
+            "in": "query",
+            "name": "preview",
+            "required": false,
+            "schema": {
+              "enum": [
+                "prompt"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TraceList"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad parameter",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "The answer would be too large: narrow the request or use the export",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The key may not read (an ingest-only key)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "The store is catching up on new data, building a digest or serving another multi-day row read. Retry after the number of seconds in `Retry-After`.",
+            "headers": {
+              "Retry-After": {
+                "schema": {
+                  "type": "integer"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "operationId": "deleteTraces",
+        "summary": "Delete traces",
+        "description": "Deletes whole traces of the project: by `trace_id`, by the list filters (every trace `GET /api/v1/traces` would list for them, over all time unless `from` or `to` is given), or all of the project's data with `all=true`. At least one of these is needed. Deleted traces disappear from every list, view, search, usage total and export when the answer comes; their spans are removed from disk when their day is next written again, within `purge_after` (default 1 hour), or at once with `purge=true`. Spans of a deleted trace sent later are kept. Needs a key with scope `admin`; without a key, only from this machine where the server takes keyless requests (`auth = \"auto\"`). Each delete writes one line to the server's audit log (`audit.log` in the data folder): who, what, when and how many, never the content.",
+        "tags": [
+          "delete"
+        ],
+        "parameters": [
+          {
+            "name": "from",
+            "in": "query",
+            "required": false,
+            "description": "Start of the range (inclusive), on span start time: RFC 3339, a date (YYYY-MM-DD, UTC midnight) or Unix milliseconds. Default: `to` minus 7 days.",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "required": false,
+            "description": "End of the range (exclusive). Default: one day from now.",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "model",
+            "in": "query",
+            "required": false,
+            "description": "Model name; repeat or comma-separate for several. Case-insensitive.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "provider",
+            "in": "query",
+            "required": false,
+            "description": "Provider (`openai`, `anthropic`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "service",
+            "in": "query",
+            "required": false,
+            "description": "`service.name` of the sender.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "source",
+            "in": "query",
+            "required": false,
+            "description": "Detected source (`claude-code`, `openinference`, `openllmetry`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "kind",
+            "in": "query",
+            "required": false,
+            "description": "Span kind (`llm`, `tool`, `agent`, `chain`, `retrieval`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "required": false,
+            "description": "Span name (exact).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "agent",
+            "in": "query",
+            "required": false,
+            "description": "Agent name (`gen_ai.agent.name` and equivalents).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "user",
+            "in": "query",
+            "required": false,
+            "description": "User id.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "session_id",
+            "in": "query",
+            "required": false,
+            "description": "Session id.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "description": "In lists: traces or sessions with (error) or without (ok) an error span. In usage and export: error or non-error spans.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "error",
+                "ok"
+              ]
+            }
+          },
+          {
+            "name": "min_cost",
+            "in": "query",
+            "required": false,
+            "description": "Lowest cost in USD (inclusive). Whole trace or session in lists, single span in usage and export.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "max_cost",
+            "in": "query",
+            "required": false,
+            "description": "Highest cost in USD (inclusive).",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "min_tokens",
+            "in": "query",
+            "required": false,
+            "description": "Fewest tokens (input plus output, inclusive).",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "max_tokens",
+            "in": "query",
+            "required": false,
+            "description": "Most tokens (input plus output, inclusive).",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Text that must appear in the content (messages, tool calls, inputs, outputs). ASCII letters match in any case. How it matches: `q_match`.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q_match",
+            "in": "query",
+            "required": false,
+            "description": "How `q` matches. `contains` (default): anywhere, also inside a word (`err` finds `TypeError`); reads content, so it is slower: narrow the range. `word`: whole words in this order, punctuation between them ignored (`error` finds `error:` but not `errors`); trace lists use the word index of sealed days, so even a word in no trace answers fast. The answer's `search_path` says which way a list went.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "contains",
+                "word"
+              ]
+            }
+          },
+          {
+            "name": "q_all",
+            "in": "query",
+            "required": false,
+            "description": "More texts that must all appear in the content, besides `q`; repeat or comma-separate (`\\,` for a comma in a text), at most 8. In lists each may be in any span of the trace or session; in export, in the span. Not for usage.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q_not",
+            "in": "query",
+            "required": false,
+            "description": "Texts that must not appear in the content; repeat or comma-separate, at most 8. In lists: in no span of the trace or session; in export: not in the span. Not for usage.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q_regex",
+            "in": "query",
+            "required": false,
+            "description": "Regular expressions that must each match a content item, as its stored JSON text (a line break is `\\n`; `(?i)` ignores case); repeat or comma-separate (`\\,` for a comma), at most 8, 1000 bytes each. Reads content like `q`, without the text index. Not for usage.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "trace_id",
+            "in": "query",
+            "required": false,
+            "description": "Delete these traces (32 hex characters); repeat or comma-separate, at most 500. Not with the filters.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "all",
+            "in": "query",
+            "required": false,
+            "description": "`true`: delete all of the project's data, every day (also its compression dictionaries). Not with the filters or `trace_id`.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "true"
+              ]
+            }
+          },
+          {
+            "name": "dry_run",
+            "in": "query",
+            "required": false,
+            "description": "`true`: only count what would be deleted; nothing changes.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "true",
+                "false"
+              ]
+            }
+          },
+          {
+            "name": "purge",
+            "in": "query",
+            "required": false,
+            "description": "`true`: also write the days holding the traces again now, so the data is gone from disk when the answer comes (slower). Default: within `purge_after` (1 hour).",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "true",
+                "false"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DeleteResult"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad parameter",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "The answer would be too large: narrow the request or use the export",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The key may not delete (only keys with scope admin may), or a keyless request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Some days were busy (being moved to object storage): try again",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/traces/{trace_id}": {
+      "get": {
+        "operationId": "getTrace",
+        "summary": "Get a trace",
+        "description": "Every span of the trace, its content stored once (`content`, spans refer to it by index), and the conversation rebuilt in order (`threads`).",
+        "tags": [
+          "traces"
+        ],
+        "parameters": [
+          {
+            "name": "trace_id",
+            "in": "path",
+            "required": true,
+            "description": "Trace id, 32 hex characters.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "description": "`json` (default) or `markdown`, a readable transcript.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TraceView"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad parameter",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "The answer would be too large: narrow the request or use the export",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The key may not read (an ingest-only key)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/sessions": {
+      "get": {
+        "operationId": "listSessions",
+        "summary": "List sessions",
+        "description": "Sessions with spans in the range that match the filter, ordered by their first span in the range, newest first. Totals cover the range.",
+        "tags": [
+          "sessions"
+        ],
+        "parameters": [
+          {
+            "name": "from",
+            "in": "query",
+            "required": false,
+            "description": "Start of the range (inclusive), on span start time: RFC 3339, a date (YYYY-MM-DD, UTC midnight) or Unix milliseconds. Default: `to` minus 7 days.",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "required": false,
+            "description": "End of the range (exclusive). Default: one day from now.",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "model",
+            "in": "query",
+            "required": false,
+            "description": "Model name; repeat or comma-separate for several. Case-insensitive.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "provider",
+            "in": "query",
+            "required": false,
+            "description": "Provider (`openai`, `anthropic`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "service",
+            "in": "query",
+            "required": false,
+            "description": "`service.name` of the sender.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "source",
+            "in": "query",
+            "required": false,
+            "description": "Detected source (`claude-code`, `openinference`, `openllmetry`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "kind",
+            "in": "query",
+            "required": false,
+            "description": "Span kind (`llm`, `tool`, `agent`, `chain`, `retrieval`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "required": false,
+            "description": "Span name (exact).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "agent",
+            "in": "query",
+            "required": false,
+            "description": "Agent name (`gen_ai.agent.name` and equivalents).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "user",
+            "in": "query",
+            "required": false,
+            "description": "User id.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "session_id",
+            "in": "query",
+            "required": false,
+            "description": "Session id.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "description": "In lists: traces or sessions with (error) or without (ok) an error span. In usage and export: error or non-error spans.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "error",
+                "ok"
+              ]
+            }
+          },
+          {
+            "name": "min_cost",
+            "in": "query",
+            "required": false,
+            "description": "Lowest cost in USD (inclusive). Whole trace or session in lists, single span in usage and export.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "max_cost",
+            "in": "query",
+            "required": false,
+            "description": "Highest cost in USD (inclusive).",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "min_tokens",
+            "in": "query",
+            "required": false,
+            "description": "Fewest tokens (input plus output, inclusive).",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "max_tokens",
+            "in": "query",
+            "required": false,
+            "description": "Most tokens (input plus output, inclusive).",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Text that must appear in the content (messages, tool calls, inputs, outputs). ASCII letters match in any case. How it matches: `q_match`.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q_match",
+            "in": "query",
+            "required": false,
+            "description": "How `q` matches. `contains` (default): anywhere, also inside a word (`err` finds `TypeError`); reads content, so it is slower: narrow the range. `word`: whole words in this order, punctuation between them ignored (`error` finds `error:` but not `errors`); trace lists use the word index of sealed days, so even a word in no trace answers fast. The answer's `search_path` says which way a list went.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "contains",
+                "word"
+              ]
+            }
+          },
+          {
+            "name": "q_all",
+            "in": "query",
+            "required": false,
+            "description": "More texts that must all appear in the content, besides `q`; repeat or comma-separate (`\\,` for a comma in a text), at most 8. In lists each may be in any span of the trace or session; in export, in the span. Not for usage.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q_not",
+            "in": "query",
+            "required": false,
+            "description": "Texts that must not appear in the content; repeat or comma-separate, at most 8. In lists: in no span of the trace or session; in export: not in the span. Not for usage.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q_regex",
+            "in": "query",
+            "required": false,
+            "description": "Regular expressions that must each match a content item, as its stored JSON text (a line break is `\\n`; `(?i)` ignores case); repeat or comma-separate (`\\,` for a comma), at most 8, 1000 bytes each. Reads content like `q`, without the text index. Not for usage.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Rows per page, 1 to 500. Default 50.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "`next_cursor` of the previous page. Cursors name a time and an id, so pages stay stable while new data arrives.",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessionList"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad parameter",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "The answer would be too large: narrow the request or use the export",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The key may not read (an ingest-only key)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "The store is catching up on new data, building a digest or serving another multi-day row read. Retry after the number of seconds in `Retry-After`.",
+            "headers": {
+              "Retry-After": {
+                "schema": {
+                  "type": "integer"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/sessions/{session_id}": {
+      "get": {
+        "operationId": "getSession",
+        "summary": "Get a session",
+        "description": "Every span of the session with its traces, content stored once, and the full message history rebuilt from the stored message hashes (`threads`). With `limit` or `cursor`, one page of it, so a session too large for one answer can still be read.",
+        "tags": [
+          "sessions"
+        ],
+        "parameters": [
+          {
+            "name": "session_id",
+            "in": "path",
+            "required": true,
+            "description": "Session id (URL-encoded).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "description": "`json` (default) or `markdown`, a readable transcript.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Read the session in pages (JSON only): most traces per page, 1 to 10,000. A page also ends before its content passes 8 MiB. Each page has the totals, traces and threads of the whole session, and the spans and content of its own traces; `next_cursor` names the next page.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "description": "`next_cursor` of the previous page (pages without `limit` hold up to 10,000 traces).",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessionView"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad parameter",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "The answer would be too large: narrow the request or use the export",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The key may not read (an ingest-only key)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/usage": {
+      "get": {
+        "operationId": "usage",
+        "summary": "Usage and cost",
+        "description": "Token and cost totals of the spans the filter selects, optionally grouped. Tokens and cost count billable spans only, so usage reported twice (by a span and its parent) is not double counted.",
+        "tags": [
+          "usage"
+        ],
+        "parameters": [
+          {
+            "name": "from",
+            "in": "query",
+            "required": false,
+            "description": "Start of the range (inclusive), on span start time: RFC 3339, a date (YYYY-MM-DD, UTC midnight) or Unix milliseconds. Default: `to` minus 7 days.",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "required": false,
+            "description": "End of the range (exclusive). Default: one day from now.",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "model",
+            "in": "query",
+            "required": false,
+            "description": "Model name; repeat or comma-separate for several. Case-insensitive.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "provider",
+            "in": "query",
+            "required": false,
+            "description": "Provider (`openai`, `anthropic`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "service",
+            "in": "query",
+            "required": false,
+            "description": "`service.name` of the sender.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "source",
+            "in": "query",
+            "required": false,
+            "description": "Detected source (`claude-code`, `openinference`, `openllmetry`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "kind",
+            "in": "query",
+            "required": false,
+            "description": "Span kind (`llm`, `tool`, `agent`, `chain`, `retrieval`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "required": false,
+            "description": "Span name (exact).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "agent",
+            "in": "query",
+            "required": false,
+            "description": "Agent name (`gen_ai.agent.name` and equivalents).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "user",
+            "in": "query",
+            "required": false,
+            "description": "User id.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "session_id",
+            "in": "query",
+            "required": false,
+            "description": "Session id.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "description": "In lists: traces or sessions with (error) or without (ok) an error span. In usage and export: error or non-error spans.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "error",
+                "ok"
+              ]
+            }
+          },
+          {
+            "name": "min_cost",
+            "in": "query",
+            "required": false,
+            "description": "Lowest cost in USD (inclusive). Whole trace or session in lists, single span in usage and export.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "max_cost",
+            "in": "query",
+            "required": false,
+            "description": "Highest cost in USD (inclusive).",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "min_tokens",
+            "in": "query",
+            "required": false,
+            "description": "Fewest tokens (input plus output, inclusive).",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "max_tokens",
+            "in": "query",
+            "required": false,
+            "description": "Most tokens (input plus output, inclusive).",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Text that must appear in the content (messages, tool calls, inputs, outputs). ASCII letters match in any case. How it matches: `q_match`.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q_match",
+            "in": "query",
+            "required": false,
+            "description": "How `q` matches. `contains` (default): anywhere, also inside a word (`err` finds `TypeError`); reads content, so it is slower: narrow the range. `word`: whole words in this order, punctuation between them ignored (`error` finds `error:` but not `errors`); trace lists use the word index of sealed days, so even a word in no trace answers fast. The answer's `search_path` says which way a list went.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "contains",
+                "word"
+              ]
+            }
+          },
+          {
+            "name": "q_all",
+            "in": "query",
+            "required": false,
+            "description": "More texts that must all appear in the content, besides `q`; repeat or comma-separate (`\\,` for a comma in a text), at most 8. In lists each may be in any span of the trace or session; in export, in the span. Not for usage.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q_not",
+            "in": "query",
+            "required": false,
+            "description": "Texts that must not appear in the content; repeat or comma-separate, at most 8. In lists: in no span of the trace or session; in export: not in the span. Not for usage.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q_regex",
+            "in": "query",
+            "required": false,
+            "description": "Regular expressions that must each match a content item, as its stored JSON text (a line break is `\\n`; `(?i)` ignores case); repeat or comma-separate (`\\,` for a comma), at most 8, 1000 bytes each. Reads content like `q`, without the text index. Not for usage.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "group_by",
+            "in": "query",
+            "required": false,
+            "description": "Group totals by one of none, model, provider, service, source, kind, agent, user, session, day, hour; or by two separated by a comma (`day,model`), when each group also has `key2`. Default: one total, which then also has `trace_count`.",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Usage"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad parameter",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "The answer would be too large: narrow the request or use the export",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The key may not read (an ingest-only key)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "The store is catching up on new data, building a digest or serving another multi-day row read. Retry after the number of seconds in `Retry-After`.",
+            "headers": {
+              "Retry-After": {
+                "schema": {
+                  "type": "integer"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/export": {
+      "get": {
+        "operationId": "export",
+        "summary": "Export spans",
+        "description": "Streams every span the filter selects with its content, oldest day first (spans within a day are not sorted). Memory stays bounded for any range. With `trace_id` or `session_id` and no time range, the whole traces or sessions (several ids: one after the other, in the order given).",
+        "tags": [
+          "export"
+        ],
+        "parameters": [
+          {
+            "name": "from",
+            "in": "query",
+            "required": false,
+            "description": "Start of the range (inclusive), on span start time: RFC 3339, a date (YYYY-MM-DD, UTC midnight) or Unix milliseconds. Default: `to` minus 7 days.",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "required": false,
+            "description": "End of the range (exclusive). Default: one day from now.",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "model",
+            "in": "query",
+            "required": false,
+            "description": "Model name; repeat or comma-separate for several. Case-insensitive.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "provider",
+            "in": "query",
+            "required": false,
+            "description": "Provider (`openai`, `anthropic`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "service",
+            "in": "query",
+            "required": false,
+            "description": "`service.name` of the sender.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "source",
+            "in": "query",
+            "required": false,
+            "description": "Detected source (`claude-code`, `openinference`, `openllmetry`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "kind",
+            "in": "query",
+            "required": false,
+            "description": "Span kind (`llm`, `tool`, `agent`, `chain`, `retrieval`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "required": false,
+            "description": "Span name (exact).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "agent",
+            "in": "query",
+            "required": false,
+            "description": "Agent name (`gen_ai.agent.name` and equivalents).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "user",
+            "in": "query",
+            "required": false,
+            "description": "User id.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "session_id",
+            "in": "query",
+            "required": false,
+            "description": "Session id.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "description": "In lists: traces or sessions with (error) or without (ok) an error span. In usage and export: error or non-error spans.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "error",
+                "ok"
+              ]
+            }
+          },
+          {
+            "name": "min_cost",
+            "in": "query",
+            "required": false,
+            "description": "Lowest cost in USD (inclusive). Whole trace or session in lists, single span in usage and export.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "max_cost",
+            "in": "query",
+            "required": false,
+            "description": "Highest cost in USD (inclusive).",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "min_tokens",
+            "in": "query",
+            "required": false,
+            "description": "Fewest tokens (input plus output, inclusive).",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "max_tokens",
+            "in": "query",
+            "required": false,
+            "description": "Most tokens (input plus output, inclusive).",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Text that must appear in the content (messages, tool calls, inputs, outputs). ASCII letters match in any case. How it matches: `q_match`.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q_match",
+            "in": "query",
+            "required": false,
+            "description": "How `q` matches. `contains` (default): anywhere, also inside a word (`err` finds `TypeError`); reads content, so it is slower: narrow the range. `word`: whole words in this order, punctuation between them ignored (`error` finds `error:` but not `errors`); trace lists use the word index of sealed days, so even a word in no trace answers fast. The answer's `search_path` says which way a list went.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "contains",
+                "word"
+              ]
+            }
+          },
+          {
+            "name": "q_all",
+            "in": "query",
+            "required": false,
+            "description": "More texts that must all appear in the content, besides `q`; repeat or comma-separate (`\\,` for a comma in a text), at most 8. In lists each may be in any span of the trace or session; in export, in the span. Not for usage.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q_not",
+            "in": "query",
+            "required": false,
+            "description": "Texts that must not appear in the content; repeat or comma-separate, at most 8. In lists: in no span of the trace or session; in export: not in the span. Not for usage.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q_regex",
+            "in": "query",
+            "required": false,
+            "description": "Regular expressions that must each match a content item, as its stored JSON text (a line break is `\\n`; `(?i)` ignores case); repeat or comma-separate (`\\,` for a comma), at most 8, 1000 bytes each. Reads content like `q`, without the text index. Not for usage.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "description": "`jsonl` (default): one span with its content per line. `otlp`: OTLP/JSON ExportTraceServiceRequest with content as OTel GenAI attributes. `parquet`: one row per span.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "jsonl",
+                "otlp",
+                "parquet"
+              ]
+            }
+          },
+          {
+            "name": "trace_id",
+            "in": "query",
+            "required": false,
+            "description": "Export traces by id (32 hex characters); repeat or comma-separate for several, at most 500. Without from and to, all their spans. `session_id` takes several ids here too.",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/x-ndjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExportSpan"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExportSpan"
+                }
+              },
+              "application/vnd.apache.parquet": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad parameter",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "The answer would be too large: narrow the request or use the export",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The key may not read (an ingest-only key)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/tail": {
+      "get": {
+        "operationId": "tail",
+        "summary": "Live tail of new spans",
+        "description": "Server-Sent Events: new spans of the project as they are stored, filtered like a list (span fields only). Each `spans` event holds a JSON array of up to 500 spans (no content); events come at most every 250 ms. A `lost` event says how many spans were dropped because the client read too slowly. A comment is sent every 15 s; the stream ends after 10 minutes, and clients reconnect. At most 32 tails at a time (503 when full).",
+        "tags": [
+          "traces"
+        ],
+        "parameters": [
+          {
+            "name": "model",
+            "in": "query",
+            "required": false,
+            "description": "Model name; repeat or comma-separate for several. Case-insensitive.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "provider",
+            "in": "query",
+            "required": false,
+            "description": "Provider (`openai`, `anthropic`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "service",
+            "in": "query",
+            "required": false,
+            "description": "`service.name` of the sender.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "source",
+            "in": "query",
+            "required": false,
+            "description": "Detected source (`claude-code`, `openinference`, `openllmetry`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "kind",
+            "in": "query",
+            "required": false,
+            "description": "Span kind (`llm`, `tool`, `agent`, `chain`, `retrieval`, ...).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "required": false,
+            "description": "Span name (exact).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "agent",
+            "in": "query",
+            "required": false,
+            "description": "Agent name (`gen_ai.agent.name` and equivalents).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "user",
+            "in": "query",
+            "required": false,
+            "description": "User id.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "session_id",
+            "in": "query",
+            "required": false,
+            "description": "Session id.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "description": "In lists: traces or sessions with (error) or without (ok) an error span. In usage and export: error or non-error spans.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "error",
+                "ok"
+              ]
+            }
+          },
+          {
+            "name": "min_cost",
+            "in": "query",
+            "required": false,
+            "description": "Lowest cost in USD (inclusive). Whole trace or session in lists, single span in usage and export.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "max_cost",
+            "in": "query",
+            "required": false,
+            "description": "Highest cost in USD (inclusive).",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "min_tokens",
+            "in": "query",
+            "required": false,
+            "description": "Fewest tokens (input plus output, inclusive).",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "max_tokens",
+            "in": "query",
+            "required": false,
+            "description": "Most tokens (input plus output, inclusive).",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/event-stream": {
+                "schema": {
+                  "$ref": "#/components/schemas/TailSpan"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad parameter",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "The answer would be too large: narrow the request or use the export",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The key may not read (an ingest-only key)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me": {
+      "get": {
+        "operationId": "me",
+        "summary": "The caller's project",
+        "description": "The project the key (or a keyless request from this machine) reads, and the server version. The web UI shows it.",
+        "tags": [
+          "meta"
+        ],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Me"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad parameter",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "The answer would be too large: narrow the request or use the export",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The key may not read (an ingest-only key)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/openapi.json": {
+      "get": {
+        "operationId": "openApi",
+        "summary": "This API as OpenAPI 3.1",
+        "description": "The OpenAPI document, generated from the route table the server dispatches from. No key needed.",
+        "tags": [
+          "meta"
+        ],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OpenApi"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad parameter",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "The answer would be too large: narrow the request or use the export",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/api/public/health": {
+      "get": {
+        "operationId": "langfuseHealth",
+        "summary": "Langfuse-compatible health",
+        "description": "Answers like the Langfuse health endpoint. No key needed.",
+        "tags": [
+          "langfuse"
+        ],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LangfuseHealth"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad parameter",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "The answer would be too large: narrow the request or use the export",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/api/public/traces/{traceId}": {
+      "get": {
+        "operationId": "langfuseTrace",
+        "summary": "Langfuse-compatible trace",
+        "description": "A trace with its observations in the Langfuse public API shape. Keys work as Bearer, x-api-key, or HTTP Basic (the key as user name or password).",
+        "tags": [
+          "langfuse"
+        ],
+        "parameters": [
+          {
+            "name": "traceId",
+            "in": "path",
+            "required": true,
+            "description": "Trace id, 32 hex characters.",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LangfuseTrace"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad parameter",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "The answer would be too large: narrow the request or use the export",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The key may not read (an ingest-only key)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/public/sessions/{sessionId}": {
+      "get": {
+        "operationId": "langfuseSession",
+        "summary": "Langfuse-compatible session",
+        "description": "A session with its traces in the Langfuse public API shape.",
+        "tags": [
+          "langfuse"
+        ],
+        "parameters": [
+          {
+            "name": "sessionId",
+            "in": "path",
+            "required": true,
+            "description": "Session id (URL-encoded).",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LangfuseSession"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad parameter",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "The answer would be too large: narrow the request or use the export",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The key may not read (an ingest-only key)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/purge": {
+      "post": {
+        "operationId": "purge",
+        "summary": "Remove deleted data from disk now",
+        "description": "Writes a day of the project again now without its deleted traces (for a leaked secret), instead of waiting for `purge_after`. Needs the same key as a delete; audited the same way.",
+        "tags": [
+          "delete"
+        ],
+        "parameters": [
+          {
+            "name": "day",
+            "in": "query",
+            "required": false,
+            "description": "The day to write again now (YYYY-MM-DD, UTC). Default: every day of the project with deleted traces still on disk.",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PurgeResult"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad parameter",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "The answer would be too large: narrow the request or use the export",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The key may not delete (only keys with scope admin may), or a keyless request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Some days were busy (being moved to object storage): try again",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "bearer": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "Authorization: Bearer ql_..."
+      },
+      "apiKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-api-key"
+      },
+      "basic": {
+        "type": "http",
+        "scheme": "basic",
+        "description": "The key as user name or password (Langfuse clients)."
+      }
+    },
+    "schemas": {
+      "Error": {
+        "type": "object",
+        "properties": {
+          "error": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string"
+              },
+              "message": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "Usage_Tokens": {
+        "type": "object",
+        "properties": {
+          "input_tokens": {
+            "type": "integer"
+          },
+          "output_tokens": {
+            "type": "integer"
+          },
+          "cache_read_tokens": {
+            "type": "integer"
+          },
+          "cache_write_tokens": {
+            "type": "integer"
+          },
+          "reasoning_tokens": {
+            "type": "integer"
+          },
+          "total_tokens": {
+            "type": "integer"
+          }
+        }
+      },
+      "TraceSummary": {
+        "type": "object",
+        "properties": {
+          "trace_id": {
+            "type": "string"
+          },
+          "session_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "start_time": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "end_time": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "duration_ms": {
+            "type": "number"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "ok",
+              "error"
+            ]
+          },
+          "span_count": {
+            "type": "integer"
+          },
+          "llm_call_count": {
+            "type": "integer"
+          },
+          "cost_call_count": {
+            "type": "integer"
+          },
+          "unpriced_count": {
+            "type": "integer"
+          },
+          "pricing_incomplete": {
+            "type": "boolean"
+          },
+          "error_count": {
+            "type": "integer"
+          },
+          "usage": {
+            "$ref": "#/components/schemas/Usage_Tokens"
+          },
+          "cost_usd": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "models": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "services": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "agents": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "user_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "prompt_preview": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "recovered": {
+            "type": "boolean"
+          }
+        }
+      },
+      "SessionSummary": {
+        "type": "object",
+        "properties": {
+          "session_id": {
+            "type": "string"
+          },
+          "trace_count": {
+            "type": "integer"
+          },
+          "start_time": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "end_time": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "duration_ms": {
+            "type": "number"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "ok",
+              "error"
+            ]
+          },
+          "span_count": {
+            "type": "integer"
+          },
+          "llm_call_count": {
+            "type": "integer"
+          },
+          "cost_call_count": {
+            "type": "integer"
+          },
+          "unpriced_count": {
+            "type": "integer"
+          },
+          "pricing_incomplete": {
+            "type": "boolean"
+          },
+          "error_count": {
+            "type": "integer"
+          },
+          "usage": {
+            "$ref": "#/components/schemas/Usage_Tokens"
+          },
+          "cost_usd": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "models": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "services": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "agents": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "user_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "TraceList": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TraceSummary"
+            }
+          },
+          "next_cursor": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "partial": {
+            "type": "boolean",
+            "description": "A text search (`q`) ran out of time before the page was full: fewer rows may come back, and `next_cursor` goes on from where it stopped."
+          },
+          "search_path": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "word_index",
+              "read",
+              null
+            ],
+            "description": "How a text search (`q`) found its rows. `word_index`: a word search (`q_match=word`) of a trace list; days sealed with a word index are read only where the words may be, so a rare word answers fast. `read`: a contains search, a word search with no letters or digits in it, or a session list: content is read, which is slower on a long range. `null` without `q`."
+          }
+        }
+      },
+      "SessionList": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SessionSummary"
+            }
+          },
+          "next_cursor": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "partial": {
+            "type": "boolean",
+            "description": "A text search (`q`) ran out of time before the page was full: fewer rows may come back, and `next_cursor` goes on from where it stopped."
+          },
+          "search_path": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "word_index",
+              "read",
+              null
+            ],
+            "description": "How a text search (`q`) found its rows. `word_index`: a word search (`q_match=word`) of a trace list; days sealed with a word index are read only where the words may be, so a rare word answers fast. `read`: a contains search, a word search with no letters or digits in it, or a session list: content is read, which is slower on a long range. `null` without `q`."
+          }
+        }
+      },
+      "Span": {
+        "type": "object",
+        "properties": {
+          "trace_id": {
+            "type": "string"
+          },
+          "span_id": {
+            "type": "string"
+          },
+          "parent_span_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "session_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "model": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "provider": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "operation": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "service": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source": {
+            "type": "string"
+          },
+          "span_kind": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "unset",
+              "ok",
+              "error"
+            ]
+          },
+          "start_time": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "end_time": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "start_unix_nano": {
+            "type": "string"
+          },
+          "end_unix_nano": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "duration_ms": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "usage": {
+            "$ref": "#/components/schemas/Usage_Tokens"
+          },
+          "cost_usd": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "flags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "metadata": {
+            "type": "object",
+            "description": "Attributes, resource, events, links, agent, user and everything else without a field of its own."
+          },
+          "system": {
+            "type": "integer",
+            "description": "Index into `content`."
+          },
+          "tool_definitions": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "description": "Index into `content`."
+            }
+          },
+          "input": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "description": "Index into `content`."
+            }
+          },
+          "output": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "description": "Index into `content`."
+            }
+          },
+          "tool_call": {
+            "type": "integer",
+            "description": "Index into `content`."
+          },
+          "input_value": {
+            "type": "integer",
+            "description": "Index into `content`."
+          },
+          "output_value": {
+            "type": "integer",
+            "description": "Index into `content`."
+          }
+        }
+      },
+      "Content": {
+        "type": "object",
+        "description": "A content item, stored once. `type` is message, system, tool_definition, tool_call, input_value or output_value; `id` is its content hash (BLAKE3, 128 bits).",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "parts": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "additionalProperties": true
+      },
+      "Thread": {
+        "type": "object",
+        "properties": {
+          "messages": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "description": "Indexes into `content`, in conversation order."
+          }
+        }
+      },
+      "TraceView": {
+        "type": "object",
+        "properties": {
+          "trace": {
+            "$ref": "#/components/schemas/TraceSummary"
+          },
+          "spans": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Span"
+            }
+          },
+          "content": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Content"
+            }
+          },
+          "threads": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Thread"
+            }
+          }
+        }
+      },
+      "SessionView": {
+        "type": "object",
+        "properties": {
+          "session": {
+            "$ref": "#/components/schemas/SessionSummary"
+          },
+          "traces": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TraceSummary"
+            }
+          },
+          "spans": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Span"
+            }
+          },
+          "content": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Content"
+            }
+          },
+          "threads": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Thread"
+            }
+          },
+          "next_cursor": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "UsageGroup": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "key2": {
+            "type": "string"
+          },
+          "span_count": {
+            "type": "integer"
+          },
+          "trace_count": {
+            "type": "integer"
+          },
+          "llm_call_count": {
+            "type": "integer"
+          },
+          "cost_call_count": {
+            "type": "integer"
+          },
+          "unpriced_count": {
+            "type": "integer"
+          },
+          "pricing_incomplete": {
+            "type": "boolean"
+          },
+          "error_count": {
+            "type": "integer"
+          },
+          "usage": {
+            "$ref": "#/components/schemas/Usage_Tokens"
+          },
+          "cost_usd": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        }
+      },
+      "Usage": {
+        "type": "object",
+        "properties": {
+          "from": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "to": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "group_by": {
+            "type": "string"
+          },
+          "total": {
+            "type": "object",
+            "properties": {
+              "span_count": {
+                "type": "integer"
+              },
+              "trace_count": {
+                "type": "integer"
+              },
+              "llm_call_count": {
+                "type": "integer"
+              },
+              "cost_call_count": {
+                "type": "integer"
+              },
+              "unpriced_count": {
+                "type": "integer"
+              },
+              "pricing_incomplete": {
+                "type": "boolean"
+              },
+              "error_count": {
+                "type": "integer"
+              },
+              "usage": {
+                "$ref": "#/components/schemas/Usage_Tokens"
+              },
+              "cost_usd": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              }
+            }
+          },
+          "groups": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/UsageGroup"
+            }
+          }
+        }
+      },
+      "ExportSpan": {
+        "description": "JSON Lines: one Span per line with content inline (`system`, `input`, `output`, ... hold the items instead of indexes). OTLP: an ExportTraceServiceRequest. Parquet: one row per span.",
+        "type": "object"
+      },
+      "OpenApi": {
+        "type": "object"
+      },
+      "TailSpan": {
+        "description": "The stream is text/event-stream. Event `spans`: `data` is a JSON array of these objects. Event `lost`: `data` is `{\"spans\": n}`, spans dropped because the client read too slowly.",
+        "type": "object",
+        "properties": {
+          "trace_id": {
+            "type": "string"
+          },
+          "span_id": {
+            "type": "string"
+          },
+          "parent_span_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "session_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "model": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "provider": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "service": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "unset",
+              "ok",
+              "error"
+            ]
+          },
+          "start_time": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "duration_ms": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "input_tokens": {
+            "type": "integer"
+          },
+          "output_tokens": {
+            "type": "integer"
+          },
+          "cost_usd": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        }
+      },
+      "Me": {
+        "type": "object",
+        "properties": {
+          "project": {
+            "type": "string"
+          },
+          "project_id": {
+            "type": "integer"
+          },
+          "version": {
+            "type": "string"
+          },
+          "update": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "mode": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string"
+              },
+              "latest": {
+                "type": "string"
+              },
+              "repo": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "service": {
+                "type": "boolean"
+              },
+              "container": {
+                "type": "boolean"
+              },
+              "automatic": {
+                "type": "boolean"
+              }
+            }
+          },
+          "revision": {
+            "type": "string"
+          }
+        }
+      },
+      "DeleteResult": {
+        "type": "object",
+        "properties": {
+          "trace_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "project": {
+            "type": "string"
+          },
+          "dry_run": {
+            "type": "boolean"
+          },
+          "traces": {
+            "type": "integer"
+          },
+          "days": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "date"
+            }
+          },
+          "purged": {
+            "type": "boolean"
+          },
+          "removed_from_disk_by": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          }
+        }
+      },
+      "PurgeResult": {
+        "type": "object",
+        "properties": {
+          "days": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "date"
+            }
+          }
+        }
+      },
+      "LangfuseHealth": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          }
+        }
+      },
+      "LangfuseObservation": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "traceId": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "GENERATION",
+              "SPAN",
+              "EVENT"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "startTime": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "endTime": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "model": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "input": {},
+          "output": {},
+          "parentObservationId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "level": {
+            "type": "string"
+          },
+          "usage": {
+            "type": "object"
+          },
+          "totalCost": {
+            "type": "number"
+          }
+        }
+      },
+      "LangfuseTrace": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "timestamp": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "name": {
+            "type": "string"
+          },
+          "input": {},
+          "output": {},
+          "sessionId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "userId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "latency": {
+            "type": "number"
+          },
+          "totalCost": {
+            "type": "number"
+          },
+          "observations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/LangfuseObservation"
+            }
+          }
+        }
+      },
+      "LangfuseSession": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "projectId": {
+            "type": "string"
+          },
+          "traces": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    }
+  }
+}

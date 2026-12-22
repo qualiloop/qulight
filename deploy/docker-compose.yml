@@ -1,0 +1,38 @@
+# Qulight Observability with Docker Compose.
+#
+#   docker compose -f deploy/docker-compose.yml up -d
+#   docker compose -f deploy/docker-compose.yml exec qulight /qulight key create my-app
+#
+# Then send OTLP to http://<host>:4318 (HTTP) or <host>:4317 (gRPC) with the key in an
+# `x-api-key` or `Authorization: Bearer` header. Inside the container qulight listens on all
+# interfaces, so every request needs a key.
+# To build the image from this checkout instead, replace `image:` with `build: ..`.
+
+services:
+  qulight:
+    image: ghcr.io/qualiloop/qulight:latest
+    restart: unless-stopped
+    ports:
+      # Drop the 127.0.0.1: prefix to accept data from other machines.
+      - "127.0.0.1:4318:4318"   # OTLP/HTTP
+      - "127.0.0.1:4317:4317"   # OTLP/gRPC
+    volumes:
+      - qulight-data:/data
+    environment:
+      # Any `qulight serve` setting works here as QULIGHT_<NAME>; see `qulight serve --help`.
+      QULIGHT_MAX_CONNECTIONS: "256"
+    # The image holds one static binary and nothing else; nothing needs to be written outside /data.
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    stop_grace_period: 30s
+    # Same check as the image's HEALTHCHECK, repeated so it shows up here.
+    healthcheck:
+      test: ["CMD", "/qulight", "health"]
+      interval: 30s
+      timeout: 3s
+      start_period: 5s
+      retries: 3
+
+volumes:
+  qulight-data:

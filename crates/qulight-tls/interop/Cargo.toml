@@ -1,0 +1,17 @@
+# Interop check of qulight-tls against rustls with the aws-lc-rs provider (AWS-LC's own
+# ML-KEM). Kept out of the main workspace so contributors and the release build never
+# compile AWS-LC. Run with: cargo test --manifest-path crates/qulight-tls/interop/Cargo.toml
+[package]
+name = "qulight-tls-interop"
+version = "0.0.0"
+edition = "2024"
+license = "Apache-2.0"
+publish = false
+
+[workspace]
+
+[dependencies]
+
+[dev-dependencies]
+qulight-tls = { path = ".." }
+rustls = { version = "0.23", default-features = false, features = ["aws_lc_rs", "prefer-post-quantum", "std", "tls12"] }

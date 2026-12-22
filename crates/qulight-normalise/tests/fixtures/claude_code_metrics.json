@@ -1,0 +1,27 @@
+{"resourceMetrics":[{"resource":{"attributes":[
+  {"key":"service.name","value":{"stringValue":"claude-code"}}]},
+ "scopeMetrics":[{"scope":{"name":"com.anthropic.claude_code","version":"2.1.330"},
+  "metrics":[
+   {"name":"claude_code.token.usage","unit":"tokens","sum":{"aggregationTemporality":1,"isMonotonic":true,"dataPoints":[
+     {"startTimeUnixNano":"1764849540000000000","timeUnixNano":"1764849600000000000","asDouble":12,"attributes":[
+       {"key":"type","value":{"stringValue":"input"}},{"key":"model","value":{"stringValue":"claude-sonnet-4-5"}},
+       {"key":"session.id","value":{"stringValue":"00893aaf-19fa-41d2-8238-13269b9b3ca0"}},
+       {"key":"user.account_uuid","value":{"stringValue":"acct-1"}}]},
+     {"startTimeUnixNano":"1764849540000000000","timeUnixNano":"1764849600000000000","asDouble":480,"attributes":[
+       {"key":"type","value":{"stringValue":"output"}},{"key":"model","value":{"stringValue":"claude-sonnet-4-5"}}]},
+     {"startTimeUnixNano":"1764849540000000000","timeUnixNano":"1764849600000000000","asDouble":18000,"attributes":[
+       {"key":"type","value":{"stringValue":"cacheRead"}},{"key":"model","value":{"stringValue":"claude-sonnet-4-5"}}]},
+     {"startTimeUnixNano":"1764849540000000000","timeUnixNano":"1764849600000000000","asDouble":2200,"attributes":[
+       {"key":"type","value":{"stringValue":"cacheCreation"}},{"key":"model","value":{"stringValue":"claude-sonnet-4-5"}}]}]}},
+   {"name":"claude_code.cost.usage","unit":"USD","sum":{"aggregationTemporality":"AGGREGATION_TEMPORALITY_DELTA","isMonotonic":true,"dataPoints":[
+     {"startTimeUnixNano":"1764849540000000000","timeUnixNano":"1764849600000000000","asDouble":0.0123,"attributes":[
+       {"key":"model","value":{"stringValue":"claude-sonnet-4-5"}},{"key":"query_source","value":{"stringValue":"main"}}]}]}},
+   {"name":"claude_code.session.count","sum":{"aggregationTemporality":1,"isMonotonic":true,"dataPoints":[
+     {"timeUnixNano":"1764849600000000000","asInt":"1","attributes":[{"key":"start_type","value":{"stringValue":"fresh"}}]}]}},
+   {"name":"claude_code.lines_of_code.count","sum":{"aggregationTemporality":1,"isMonotonic":true,"dataPoints":[
+     {"timeUnixNano":"1764849600000000000","asInt":"42","attributes":[{"key":"type","value":{"stringValue":"added"}}]}]}},
+   {"name":"claude_code.active_time.total","unit":"s","sum":{"aggregationTemporality":1,"isMonotonic":true,"dataPoints":[
+     {"timeUnixNano":"1764849600000000000","asDouble":31.5,"attributes":[{"key":"type","value":{"stringValue":"user"}}]}]}},
+   {"name":"claude_code.code_edit_tool.decision","sum":{"aggregationTemporality":1,"isMonotonic":true,"dataPoints":[
+     {"timeUnixNano":"1764849600000000000","asInt":"1","attributes":[]}]}}
+  ]}]}]}

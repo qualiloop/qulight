@@ -1,0 +1,15 @@
+{
+  "session_id": "de31c96f-907b-4bae-82f2-aa026d24529b",
+  "transcript_path": "/home/dev/.claude/projects/-work-app/de31c96f-907b-4bae-82f2-aa026d24529b.jsonl",
+  "cwd": "/work/app",
+  "permission_mode": "default",
+  "hook_event_name": "PreToolUse",
+  "prompt_id": "a5c05a34-7088-4f12-8255-233b5893be97",
+  "tool_name": "Edit",
+  "tool_input": {
+    "file_path": "/work/app/src/core/cache_handler.ts",
+    "old_string": "let buffer_state = State::new(2513, \"buffer\");\nfn reader_error(&self, error: &Error) -> Result<Reader> {\n    return Ok(token_payload(payload));\n}\n",
+    "new_string": "self.payload += request.len();\nreturn Ok(count_reader(reader));\ntoken.push(builder.clone());\nif builder.count.is_empty() {\n    state.push(entry.clone());\n    let request_record = Record::new(3668, \"request\");\n}\n"
+  },
+  "tool_use_id": "toolu_01hZuOkDtPNtyQ1QNqG10hu5"
+}

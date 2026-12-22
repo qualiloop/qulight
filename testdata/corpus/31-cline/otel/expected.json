@@ -1,0 +1,49 @@
+{
+  "source": "cline-otel",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": false,
+    "cache_read": true,
+    "cache_write": false,
+    "reasoning": false,
+    "cost": true,
+    "conversation_id": true,
+    "tools": true,
+    "failed_calls": false,
+    "tokens": true
+  },
+  "records": {
+    "spans": 0,
+    "log_records": 55,
+    "metric_points": 0,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": "1796418000000",
+      "traces": 2,
+      "llm_calls": 17,
+      "failed_llm_calls": null,
+      "tool_calls": 19,
+      "failed_tool_calls": 0,
+      "agent_runs": 2,
+      "tokens": {
+        "input": 82823,
+        "output": 1149,
+        "cache_read": 73810,
+        "cache_write": null,
+        "reasoning": null
+      },
+      "cost_usd": 0.07288425,
+      "models": [
+        "claude-sonnet-4-5"
+      ],
+      "unique_messages": null,
+      "message_sends": null
+    }
+  ],
+  "notes": [
+    "Cline OTel logs (no traces, no content). Session key task_id. task.tokens tokens_in EXCLUDES cache (Anthropic style, UNVERIFIED); cached_tokens are cache reads; no cache-write key, so input = tokens_in + cached_tokens and cache writes are lost.",
+    "Count tokens from task.tokens only: task.conversation_turn repeats them. Event placement (body vs attribute) is UNVERIFIED; this fixture sets both. This fixture omits metrics because their names are unverified."
+  ]
+}

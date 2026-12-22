@@ -1,0 +1,300 @@
+{
+  "resourceMetrics": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "cursor"
+            }
+          },
+          {
+            "key": "service.version",
+            "value": {
+              "stringValue": "3.1.0"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "nodejs"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "cursor.team.id",
+            "value": {
+              "stringValue": "team_4821"
+            }
+          },
+          {
+            "key": "cursor.surface",
+            "value": {
+              "stringValue": "ide"
+            }
+          },
+          {
+            "key": "cursor.entrypoint",
+            "value": {
+              "stringValue": "agent"
+            }
+          },
+          {
+            "key": "cursor.project.id",
+            "value": {
+              "stringValue": "prj_7f3a"
+            }
+          },
+          {
+            "key": "cursor.user.id",
+            "value": {
+              "stringValue": "user_3yEEHlzR"
+            }
+          },
+          {
+            "key": "cursor.user.email",
+            "value": {
+              "stringValue": "user_3yEEHlzR@example.com"
+            }
+          }
+        ]
+      },
+      "scopeMetrics": [
+        {
+          "scope": {
+            "name": "cursor.telemetry",
+            "version": "0.1.0"
+          },
+          "metrics": [
+            {
+              "name": "cursor.token.usage",
+              "unit": "{token}",
+              "sum": {
+                "dataPoints": [
+                  {
+                    "attributes": [
+                      {
+                        "key": "cursor.token.type",
+                        "value": {
+                          "stringValue": "cache_creation"
+                        }
+                      },
+                      {
+                        "key": "cursor.model.name",
+                        "value": {
+                          "stringValue": "claude-sonnet-4-5"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796396440959000000",
+                    "timeUnixNano": "1796396559072000000",
+                    "asInt": "2515"
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "cursor.token.type",
+                        "value": {
+                          "stringValue": "cache_read"
+                        }
+                      },
+                      {
+                        "key": "cursor.model.name",
+                        "value": {
+                          "stringValue": "claude-sonnet-4-5"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796396440959000000",
+                    "timeUnixNano": "1796396559072000000",
+                    "asInt": "28600"
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "cursor.token.type",
+                        "value": {
+                          "stringValue": "input"
+                        }
+                      },
+                      {
+                        "key": "cursor.model.name",
+                        "value": {
+                          "stringValue": "claude-sonnet-4-5"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796396440959000000",
+                    "timeUnixNano": "1796396559072000000",
+                    "asInt": "140"
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "cursor.token.type",
+                        "value": {
+                          "stringValue": "output"
+                        }
+                      },
+                      {
+                        "key": "cursor.model.name",
+                        "value": {
+                          "stringValue": "claude-sonnet-4-5"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796396440959000000",
+                    "timeUnixNano": "1796396559072000000",
+                    "asInt": "291"
+                  }
+                ],
+                "aggregationTemporality": 1,
+                "isMonotonic": true
+              }
+            },
+            {
+              "name": "cursor.tool.calls",
+              "unit": "{call}",
+              "sum": {
+                "dataPoints": [
+                  {
+                    "attributes": [
+                      {
+                        "key": "cursor.tool.kind",
+                        "value": {
+                          "stringValue": "builtin"
+                        }
+                      },
+                      {
+                        "key": "cursor.tool.name",
+                        "value": {
+                          "stringValue": "Glob"
+                        }
+                      },
+                      {
+                        "key": "cursor.tool.status",
+                        "value": {
+                          "stringValue": "success"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796396440959000000",
+                    "timeUnixNano": "1796396559072000000",
+                    "asInt": "2"
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "cursor.tool.kind",
+                        "value": {
+                          "stringValue": "builtin"
+                        }
+                      },
+                      {
+                        "key": "cursor.tool.name",
+                        "value": {
+                          "stringValue": "Grep"
+                        }
+                      },
+                      {
+                        "key": "cursor.tool.status",
+                        "value": {
+                          "stringValue": "success"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796396440959000000",
+                    "timeUnixNano": "1796396559072000000",
+                    "asInt": "1"
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "cursor.tool.kind",
+                        "value": {
+                          "stringValue": "builtin"
+                        }
+                      },
+                      {
+                        "key": "cursor.tool.name",
+                        "value": {
+                          "stringValue": "Read"
+                        }
+                      },
+                      {
+                        "key": "cursor.tool.status",
+                        "value": {
+                          "stringValue": "success"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796396440959000000",
+                    "timeUnixNano": "1796396559072000000",
+                    "asInt": "2"
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "cursor.tool.kind",
+                        "value": {
+                          "stringValue": "builtin"
+                        }
+                      },
+                      {
+                        "key": "cursor.tool.name",
+                        "value": {
+                          "stringValue": "Write"
+                        }
+                      },
+                      {
+                        "key": "cursor.tool.status",
+                        "value": {
+                          "stringValue": "success"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796396440959000000",
+                    "timeUnixNano": "1796396559072000000",
+                    "asInt": "1"
+                  }
+                ],
+                "aggregationTemporality": 1,
+                "isMonotonic": true
+              }
+            },
+            {
+              "name": "cursor.cost.usage",
+              "description": "Estimated cost",
+              "unit": "USD",
+              "sum": {
+                "dataPoints": [
+                  {
+                    "attributes": [
+                      {
+                        "key": "cursor.model.name",
+                        "value": {
+                          "stringValue": "claude-sonnet-4-5"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796396440959000000",
+                    "timeUnixNano": "1796396559072000000",
+                    "asDouble": 0.02279625
+                  }
+                ],
+                "aggregationTemporality": 1,
+                "isMonotonic": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

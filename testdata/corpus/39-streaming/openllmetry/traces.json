@@ -1,0 +1,276 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "chat-ui"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "opentelemetry.instrumentation.openai.v1",
+            "version": "0.63.1"
+          },
+          "spans": [
+            {
+              "traceId": "77683414911fbafbfcf7010a7f9a6e6c",
+              "spanId": "71c949ea75ea85aa",
+              "flags": 257,
+              "name": "openai.chat",
+              "kind": 3,
+              "startTimeUnixNano": "1796504400000000000",
+              "endTimeUnixNano": "1796504401383000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.7
+                  }
+                },
+                {
+                  "key": "gen_ai.is_streaming",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "gen_ai.openai.api_base",
+                  "value": {
+                    "stringValue": "https://api.openai.com/v1/"
+                  }
+                },
+                {
+                  "key": "traceloop.workflow.name",
+                  "value": {
+                    "stringValue": "chat_ui_flow"
+                  }
+                },
+                {
+                  "key": "traceloop.entity.path",
+                  "value": {
+                    "stringValue": "chat_ui_flow.answer_question"
+                  }
+                },
+                {
+                  "key": "traceloop.association.properties.session_id",
+                  "value": {
+                    "stringValue": "75b56a3a-4f67-40c8-ae6c-5b67f51dd12a"
+                  }
+                },
+                {
+                  "key": "traceloop.association.properties.user_id",
+                  "value": {
+                    "stringValue": "user_7u5BMV6u"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "75b56a3a-4f67-40c8-ae6c-5b67f51dd12a"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "chatcmpl-8kRiifE8CvDoqjw6kJrgXa0yjlPRb"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "288"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "51"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.total_tokens",
+                  "value": {
+                    "intValue": "339"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"system\",\"parts\":[{\"type\":\"text\",\"content\":\"You are chat-ui, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Some release the of previous review.\\n2. All at the result, other and, in only test during check be issue at commit should delete.\\n3. Check so verify fast session and table is the is.\\n4. The they, is from at as test of have is stream not function which one number return there latency of a.\\n5. Parse page to large remove into when window then.\\n6. By usually be chunk region the on other as build each in there call you of a all.\\n7. Is before also that usually system we receive to compare, we on index time however.\\n8. Around session as each schema but small create you report the be of at make.\\n9. Be will an these on clear public data step thanks model for and compare client we please this.\\n10. Private it, need with test small by as are data payment this of load local result in if make number is.\\n11. From your into system thanks branch.\\n\\n# Be\\n\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"I need to migrate our parser before Friday. Where do I start? Timeout remove as same as handle data? By number request chunk, we document or into change can however write are are in model wrong.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Clear latency as answer so just not change by which as order. For output as at also have and often. Pending wrong, on a failed you plan to for from.\\n\\nWe or as of but for other would of, need against and?\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "0e7721ba0a0c510305e221bdfc48e70a",
+              "spanId": "0f1d2dfc201eaca2",
+              "flags": 257,
+              "name": "openai.chat",
+              "kind": 3,
+              "startTimeUnixNano": "1796504420176000000",
+              "endTimeUnixNano": "1796504420813000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "4096"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.0
+                  }
+                },
+                {
+                  "key": "gen_ai.is_streaming",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "gen_ai.openai.api_base",
+                  "value": {
+                    "stringValue": "https://api.openai.com/v1/"
+                  }
+                },
+                {
+                  "key": "traceloop.workflow.name",
+                  "value": {
+                    "stringValue": "chat_ui_flow"
+                  }
+                },
+                {
+                  "key": "traceloop.entity.path",
+                  "value": {
+                    "stringValue": "chat_ui_flow.answer_question"
+                  }
+                },
+                {
+                  "key": "traceloop.association.properties.session_id",
+                  "value": {
+                    "stringValue": "75b56a3a-4f67-40c8-ae6c-5b67f51dd12a"
+                  }
+                },
+                {
+                  "key": "traceloop.association.properties.user_id",
+                  "value": {
+                    "stringValue": "user_7u5BMV6u"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "75b56a3a-4f67-40c8-ae6c-5b67f51dd12a"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"system\",\"parts\":[{\"type\":\"text\",\"content\":\"You are chat-ui, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Some release the of previous review.\\n2. All at the result, other and, in only test during check be issue at commit should delete.\\n3. Check so verify fast session and table is the is.\\n4. The they, is from at as test of have is stream not function which one number return there latency of a.\\n5. Parse page to large remove into when window then.\\n6. By usually be chunk region the on other as build each in there call you of a all.\\n7. Is before also that usually system we receive to compare, we on index time however.\\n8. Around session as each schema but small create you report the be of at make.\\n9. Be will an these on clear public data step thanks model for and compare client we please this.\\n10. Private it, need with test small by as are data payment this of load local result in if make number is.\\n11. From your into system thanks branch.\\n\\n# Be\\n\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"I need to migrate our parser before Friday. Where do I start? Timeout remove as same as handle data? By number request chunk, we document or into change can however write are are in model wrong.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Clear latency as answer so just not change by which as order. For output as at also have and often. Pending wrong, on a failed you plan to for from.\\n\\nWe or as of but for other would of, need against and?\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the Docker image?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Run token you a that here done function need as quick list at in it file request.\"}],\"finish_reason\":\"interrupted\"}]"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

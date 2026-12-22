@@ -1,0 +1,303 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: "0"
+  RUSTFLAGS: "-D warnings"
+  RUSTDOCFLAGS: "-D warnings"
+  # Hard limit from the project targets: the release binary must stay under 12 MB.
+  MAX_BINARY_BYTES: "12582912"
+
+jobs:
+  dco:
+    name: Sign-off (DCO)
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Check that every commit has a Signed-off-by line
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          missing=0
+          for c in $(git rev-list --no-merges "$BASE..$HEAD"); do
+            if ! git log -1 --format=%B "$c" | grep -qE '^Signed-off-by: .+ <.+>$'; then
+              echo "::error::Commit $(git log -1 --format='%h %s' "$c") has no Signed-off-by line. See CONTRIBUTING.md (git commit -s)."
+              missing=1
+            fi
+          done
+          exit "$missing"
+
+  fmt:
+    name: Format
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # rustup reads rust-toolchain.toml and installs the pinned toolchain.
+      - run: rustup show active-toolchain
+      - run: cargo fmt --all --check
+
+  clippy:
+    name: Clippy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup show active-toolchain
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+      - run: cargo clippy --workspace --all-targets --all-features --locked -- -D warnings
+
+  deny:
+    name: Dependencies (cargo-deny)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5
+        with:
+          command: check advisories licenses bans sources
+
+  test:
+    name: Test and build (${{ matrix.os }})
+    needs: [fmt]
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup show active-toolchain
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+      - name: Test
+        run: cargo test --workspace --all-features --locked
+      - name: Docs
+        run: cargo doc --workspace --no-deps --locked
+      - name: Release build
+        run: cargo build --release --locked -p qulight
+      - name: Smoke test
+        shell: bash
+        run: |
+          bin=target/release/qulight
+          [ -f "$bin.exe" ] && bin="$bin.exe"
+          "$bin" --version
+      - name: Install script (Windows), against a local copy of a release
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $target = 'x86_64-pc-windows-msvc'
+          $rel = Join-Path $env:RUNNER_TEMP 'release'
+          New-Item -ItemType Directory -Force "$rel\qulight-$target" | Out-Null
+          Copy-Item target\release\qulight.exe "$rel\qulight-$target\"
+          Compress-Archive -Path "$rel\qulight-$target" -DestinationPath "$rel\qulight-$target.zip"
+          $hash = (Get-FileHash -Algorithm SHA256 "$rel\qulight-$target.zip").Hash.ToLower()
+          Set-Content -Path "$rel\SHA256SUMS" -Value "$hash  qulight-$target.zip" -NoNewline
+          $server = Start-Process python -ArgumentList '-m', 'http.server', '8765', '--bind', '127.0.0.1', '--directory', $rel -PassThru -WindowStyle Hidden
+          try {
+            Start-Sleep -Seconds 2
+            $env:QULIGHT_DOWNLOAD_URL = 'http://127.0.0.1:8765'
+            $dir = Join-Path $env:RUNNER_TEMP 'bin'
+            & .\install\install.ps1 -Dir $dir -NoModifyPath
+            # A wrong checksum must stop the install.
+            Set-Content -Path "$rel\SHA256SUMS" -Value ("0" * 64 + "  qulight-$target.zip") -NoNewline
+            $failed = $false
+            try {
+              & .\install\install.ps1 -Dir "$dir-bad" -NoModifyPath
+            } catch {
+              if ($_.Exception.Message -notlike 'SHA-256 mismatch for *') { throw }
+              $failed = $true
+            }
+            if (-not $failed -or (Test-Path "$dir-bad\qulight.exe")) { throw 'install.ps1 accepted a wrong checksum' }
+            # End with the installed binary's status. The failed install can
+            # leave the optional gh auth probe's exit code in LASTEXITCODE.
+            & "$dir\qulight.exe" --version
+            if ($LASTEXITCODE -ne 0) { throw 'installed qulight.exe does not run' }
+          } finally {
+            Stop-Process -Id $server.Id -Force
+          }
+      - name: Binary size report
+        shell: bash
+        run: |
+          bin=target/release/qulight
+          [ -f "$bin.exe" ] && bin="$bin.exe"
+          bytes=$(wc -c < "$bin" | tr -d ' ')
+          kib=$(( (bytes + 1023) / 1024 ))
+          limit_kib=$(( MAX_BINARY_BYTES / 1024 ))
+          {
+            echo "### Binary size: ${{ matrix.os }}"
+            echo ""
+            echo "| File | Bytes | KiB | Limit (KiB) |"
+            echo "|---|---:|---:|---:|"
+            echo "| \`$(basename "$bin")\` | $bytes | $kib | $limit_kib |"
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "qulight release binary: $bytes bytes ($kib KiB)"
+          if [ "$bytes" -gt "$MAX_BINARY_BYTES" ]; then
+            echo "::error::release binary is $bytes bytes, over the limit of $MAX_BINARY_BYTES"
+            exit 1
+          fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: qulight-${{ matrix.os }}
+          path: |
+            target/release/qulight
+            target/release/qulight.exe
+          if-no-files-found: error
+          retention-days: 7
+
+  packaging:
+    name: Container image, install script, systemd unit
+    needs: [fmt]
+    runs-on: ubuntu-latest
+    env:
+      # Hard limit from the project targets: the image must stay under 15 MB.
+      MAX_IMAGE_BYTES: "15728640"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Lint the install script
+        run: shellcheck install/install.sh
+      - name: Build the image from source
+        run: docker build -t qulight:ci .
+      - name: Image size check
+        run: |
+          bytes=$(docker image inspect -f '{{.Size}}' qulight:ci)
+          {
+            echo "### Container image size"
+            echo ""
+            echo "| Image | Bytes | KiB | Limit (KiB) |"
+            echo "|---|---:|---:|---:|"
+            echo "| linux/amd64 | $bytes | $(( (bytes + 1023) / 1024 )) | $(( MAX_IMAGE_BYTES / 1024 )) |"
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "qulight image: $bytes bytes"
+          if [ "$bytes" -gt "$MAX_IMAGE_BYTES" ]; then
+            echo "::error::image is $bytes bytes, over the limit of $MAX_IMAGE_BYTES"
+            exit 1
+          fi
+      - name: Run the image and take OTLP with a key
+        run: |
+          docker run -d --name qulight -p 127.0.0.1:4318:4318 qulight:ci
+          for _ in $(seq 1 50); do curl -fsS http://127.0.0.1:4318/health && break; sleep 0.2; done
+          key=$(docker exec qulight /qulight key create ci | grep -o 'ql_[A-Za-z0-9_-]*' | head -n 1)
+          [ -n "$key" ] || { echo "::error::no key printed"; exit 1; }
+          code=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H 'content-type: application/json' \
+            --data '{"resourceSpans":[]}' http://127.0.0.1:4318/v1/traces)
+          [ "$code" = 401 ] || { echo "::error::without a key got $code, want 401"; exit 1; }
+          curl -fsS -X POST -H 'content-type: application/json' -H "x-api-key: $key" \
+            --data '{"resourceSpans":[]}' http://127.0.0.1:4318/v1/traces
+          docker stop qulight
+          docker logs qulight
+      - name: Take the static binary out of the image
+        run: |
+          docker cp qulight:/qulight "$RUNNER_TEMP/qulight"
+          if readelf -l "$RUNNER_TEMP/qulight" | grep -q INTERP; then
+            echo "::error::binary in the image is not static"; exit 1
+          fi
+      # Footprint regression gate on the static binary from the image: cold start, idle
+      # memory, memory during a short ingest run, disk per span, session export time
+      # (bench/footprint/ci.sh; the full suite and its numbers are in docs/benchmarks.md).
+      - run: rustup show active-toolchain
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: bench/footprint/driver
+      - name: Build the benchmark driver
+        run: cargo build --release --locked --manifest-path bench/footprint/driver/Cargo.toml
+      - name: Footprint gate
+        run: |
+          bash bench/footprint/ci.sh "$RUNNER_TEMP/qulight" \
+            bench/footprint/driver/target/release/plbench "$RUNNER_TEMP/footprint-ci.json"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: footprint-ci
+          path: ${{ runner.temp }}/footprint-ci.json
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Check the systemd unit
+        run: |
+          sudo install -m 0755 "$RUNNER_TEMP/qulight" /usr/local/bin/qulight
+          sudo useradd --system --no-create-home --shell /usr/sbin/nologin qulight
+          systemd-analyze verify deploy/systemd/qulight.service
+          sudo install -m 0644 deploy/systemd/qulight.service /etc/systemd/system/qulight.service
+          sudo systemctl daemon-reload
+          sudo systemctl start qulight
+          for _ in $(seq 1 50); do curl -fsS http://127.0.0.1:4318/health && break; sleep 0.2; done
+          sudo -u qulight qulight key create ci --data-dir /var/lib/qulight
+          sudo systemctl stop qulight
+          sudo journalctl -u qulight --no-pager
+      - name: Install script, against a local copy of a release
+        run: |
+          target=x86_64-unknown-linux-musl
+          rel="$RUNNER_TEMP/release"
+          mkdir -p "$rel/qulight-$target"
+          cp "$RUNNER_TEMP/qulight" LICENSE README.md "$rel/qulight-$target/"
+          tar -C "$rel" -czf "$rel/qulight-$target.tar.gz" "qulight-$target"
+          (cd "$rel" && sha256sum "qulight-$target.tar.gz" > SHA256SUMS)
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory "$rel" &
+          sleep 1
+          export QULIGHT_DOWNLOAD_URL=http://127.0.0.1:8765
+          sh install/install.sh --dir "$RUNNER_TEMP/bin"
+          "$RUNNER_TEMP/bin/qulight" --version
+          # A wrong checksum must stop the install.
+          echo "$(printf '0%.0s' $(seq 1 64))  qulight-$target.tar.gz" > "$rel/SHA256SUMS"
+          if sh install/install.sh --dir "$RUNNER_TEMP/bad"; then
+            echo "::error::install.sh accepted a wrong checksum"; exit 1
+          fi
+          [ ! -e "$RUNNER_TEMP/bad/qulight" ]
+
+  tls-interop:
+    name: TLS interop (OpenSSL 3.5, AWS-LC)
+    needs: [fmt]
+    runs-on: ubuntu-latest
+    # Debian 13 (trixie) ships OpenSSL 3.5, which has its own ML-KEM. The image is pinned
+    # by digest; the job fails if `openssl s_server` is older than 3.5.
+    container:
+      image: debian@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
+    steps:
+      - name: Install build tools, rustup and OpenSSL
+        env:
+          DEBIAN_FRONTEND: noninteractive
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends ca-certificates git build-essential cmake rustup openssl
+          openssl version
+          openssl version | grep -Eq '^OpenSSL (3\.([5-9]|[1-9][0-9])|[4-9])\.' \
+            || { echo "::error::need OpenSSL 3.5 or newer"; exit 1; }
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup show active-toolchain
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: |
+            .
+            crates/qulight-tls/interop
+      # The ignored test in crates/qulight-tls/tests/handshake.rs, against openssl s_server.
+      - name: Interop with OpenSSL
+        run: cargo test -p qulight-tls --locked -- --ignored
+      # Separate workspace: rustls with the aws-lc-rs provider (AWS-LC's ML-KEM).
+      - name: Interop with AWS-LC
+        run: cargo test --manifest-path crates/qulight-tls/interop/Cargo.toml --locked

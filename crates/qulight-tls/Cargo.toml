@@ -1,0 +1,27 @@
+[package]
+name = "qulight-tls"
+description = "Qulight Observability: the TLS crypto provider for clients and the server, with hybrid post-quantum key exchange (X25519MLKEM768)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[dependencies]
+# rustls with the ring provider: pure Rust plus a little C and assembly that builds with
+# the C compiler every Rust toolchain already needs (no CMake, NASM or Go).
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+# ML-KEM-768 (FIPS 203) in pure Rust, for the post-quantum half of X25519MLKEM768.
+# `zeroize` wipes decapsulation keys when they are dropped.
+ml-kem = { version = "0.3", default-features = false, features = ["zeroize"] }
+# `alloc` for the buffer a server key file is read into.
+zeroize = { version = "1", default-features = false, features = ["alloc"] }
+# SHA-256 to notice a changed certificate or key file. rustls already links ring.
+ring = { version = "0.17", default-features = false }
+
+[dev-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true

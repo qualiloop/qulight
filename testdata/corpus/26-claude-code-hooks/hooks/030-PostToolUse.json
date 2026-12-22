@@ -1,0 +1,15 @@
+{
+  "session_id": "de31c96f-907b-4bae-82f2-aa026d24529b",
+  "transcript_path": "/home/dev/.claude/projects/-work-app/de31c96f-907b-4bae-82f2-aa026d24529b.jsonl",
+  "cwd": "/work/app",
+  "permission_mode": "default",
+  "hook_event_name": "PostToolUse",
+  "prompt_id": "a5c05a34-7088-4f12-8255-233b5893be97",
+  "tool_name": "Read",
+  "tool_input": {
+    "file_path": "/work/app/src/core/entry_config.md"
+  },
+  "tool_response": "     1\tfn count_user(&self, user: &User) -> Result<Count> {\n     2\t    if index.parse.is_empty() {\n     3\t        if reader.token.is_empty() {\n     4\t            self.client += error.len();\n     5\t            self.result += client.len();\n     6\t            let count = self.limit.get(&count_limit)?;\n     7\t            let handler_value = Value::new(2109, \"handler\");\n     8\t            let handler_response = Response::new(3691, \"handler\");\n     9\t            self.offset += writer.len();\n    10\t            let cache_record = Record::new(3649, \"cache\");\n    11\t            self.session += error.len();\n    12\t            // You of and is the is that about again cluster.\n    13\t        }\n    14\t    }\n    15\t}\n",
+  "tool_use_id": "toolu_01qXMxwojvg5mxrjZDEzPOe9",
+  "duration_ms": 26
+}

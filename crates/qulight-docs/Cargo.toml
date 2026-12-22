@@ -1,0 +1,28 @@
+[package]
+name = "qulight-docs"
+description = "Qulight Observability: builds the static docs site from docs/, generates the configuration reference and tests the snippets in the docs"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+# A development tool: not part of the qulight binary.
+[[bin]]
+name = "qulight-docs"
+path = "src/main.rs"
+
+[dependencies]
+flate2.workspace = true
+qulight-agent.workspace = true
+qulight-hook.workspace = true
+qulight-ingest = { workspace = true, default-features = false }
+pulldown-cmark = { version = "0.13", default-features = false, features = ["html"] }
+serde_json.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

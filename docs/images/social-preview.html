@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!--
+  Source of docs/images/social-preview.png (1280 x 640, the size GitHub asks for).
+  Render it with a headless browser at that window size, for example:
+    chrome --headless=new --window-size=1280,640 --screenshot=social-preview.png social-preview.html
+  Every number on it is from docs/compare.md (AWS c7i.xlarge, 15 and 16 December 2026).
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Qulight social preview</title>
+<style>
+  html, body { margin: 0; width: 1280px; height: 640px; overflow: hidden; }
+  body {
+    background: #fff; color: #1d2127;
+    font: 28px/1.35 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    font-variant-numeric: tabular-nums;
+    display: flex; flex-direction: column; justify-content: space-between;
+    box-sizing: border-box; padding: 64px 80px 56px;
+    border-top: 14px solid #1f5eff;
+  }
+  .name { display: flex; align-items: center; gap: 24px; font-size: 76px; font-weight: 700; letter-spacing: -1px; }
+  .name svg { width: 76px; height: 76px; }
+  .pitch { margin-top: 20px; max-width: 1080px; color: #3a414b; }
+  .bars { display: grid; grid-template-columns: 170px 1fr; gap: 10px 20px; align-items: center; font-size: 22px; }
+  .bars .who { color: #5f6772; text-align: right; }
+  .bars .bar { height: 26px; background: #c9ced6; display: flex; align-items: center; }
+  .bars .bar span { margin-left: calc(100% + 12px); white-space: nowrap; color: #5f6772; }
+  .bars .me .bar { background: #1f5eff; }
+  .bars .me .who, .bars .me .bar span { color: #1d2127; font-weight: 700; }
+  .row { display: contents; }
+  .foot { display: flex; justify-content: space-between; color: #5f6772; font-size: 22px; }
+</style>
+</head>
+<body>
+  <div>
+    <div class="name">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" stroke="#1f5eff" stroke-width="4" d="M4 7h24v18H4z"/><path fill="#1f5eff" stroke="#fff" stroke-width="2" d="M23 20h8v8h-8z"/></svg>
+      Qulight
+    </div>
+    <div class="pitch">An open-source Rust app that traces LLM calls, agents, RAG and any other AI call your team makes. Secure, fast and cheap to run by design.</div>
+  </div>
+  <div class="bars">
+    <!-- Widths are proportional to peak RAM, 4,375 MiB = 820 px. -->
+    <div class="row me"><div class="who">Qulight</div><div class="bar" style="width:3px"><span>15.1 MiB</span></div></div>
+    <div class="row"><div class="who">Jaeger</div><div class="bar" style="width:155px"><span>825 MiB</span></div></div>
+    <div class="row"><div class="who">Tempo</div><div class="bar" style="width:170px"><span>909 MiB</span></div></div>
+    <div class="row"><div class="who">Phoenix</div><div class="bar" style="width:184px"><span>981 MiB</span></div></div>
+    <div class="row"><div class="who">Langfuse</div><div class="bar" style="width:820px"><span>4,375 MiB</span></div></div>
+  </div>
+  <div class="foot">
+    <span>Peak RAM under the same load, measured on one AWS server (c7i.xlarge)</span>
+    <span>github.com/qualiloop/qulight</span>
+  </div>
+</body>
+</html>

@@ -1,0 +1,1065 @@
+{
+  "generator": "qulight-corpus",
+  "corpus_version": 1,
+  "seed": 20261201,
+  "synthetic": true,
+  "prices": "illustrative, not vendor prices",
+  "fixtures": [
+    {
+      "scenario": 1,
+      "dir": "01-otel-v0.1.0-chat",
+      "title": "OTel GenAI v0.1.0: structured messages, cache read and write, reasoning",
+      "source": "otel-genai-v0.1.0",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 7,
+        "log_records": 0,
+        "metric_points": 8,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 2,
+      "dir": "02-otel-1.37-chat",
+      "title": "OTel GenAI 1.37 to 1.41: JSON string messages, cache_creation, token metric",
+      "source": "otel-genai-1.37",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 7,
+        "log_records": 0,
+        "metric_points": 3,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 3,
+      "dir": "03-otel-1.28-events",
+      "title": "OTel GenAI 1.28 to 1.36: span without content plus per-message log events",
+      "source": "otel-genai-1.28",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "logs.json",
+        "logs.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 7,
+        "log_records": 16,
+        "metric_points": 3,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 4,
+      "dir": "04-otel-1.26-span-events",
+      "title": "OTel GenAI 1.26: gen_ai.prompt / gen_ai.completion span events",
+      "source": "otel-genai-1.26",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 3,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 5,
+      "dir": "05-otel-event-only",
+      "title": "Content only in the operation.details log event (EVENT_ONLY)",
+      "source": "otel-genai-event-only",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "logs.json",
+        "logs.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 7,
+        "log_records": 3,
+        "metric_points": 8,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 6,
+      "dir": "06-otel-content-off",
+      "title": "Content capture off: tokens only",
+      "source": "otel-genai-1.37",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 7,
+        "log_records": 0,
+        "metric_points": 3,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 7,
+      "dir": "07-event-name-forms/event-name-field",
+      "title": "Event name in the OTLP eventName field and in the event.name attribute",
+      "source": "otel-genai-1.28",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "logs.json",
+        "logs.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 7,
+        "log_records": 16,
+        "metric_points": 3,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 7,
+      "dir": "07-event-name-forms/event-name-attribute",
+      "title": "Event name in the OTLP eventName field and in the event.name attribute",
+      "source": "otel-genai-1.28",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "logs.json",
+        "logs.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 7,
+        "log_records": 16,
+        "metric_points": 3,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 8,
+      "dir": "08-openllmetry",
+      "title": "OpenLLMetry migrated OpenAI package with traceloop workflow and task spans",
+      "source": "openllmetry",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 5,
+        "log_records": 0,
+        "metric_points": 3,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 9,
+      "dir": "09-openllmetry-legacy",
+      "title": "OpenLLMetry legacy package with flattened gen_ai.prompt.{i}.* keys",
+      "source": "openllmetry-legacy",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 6,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 10,
+      "dir": "10-openinference",
+      "title": "OpenInference LLM span with tools, cache inside prompt, llm.cost.*, session.id",
+      "source": "openinference",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 5,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 11,
+      "dir": "11-openinference-genai",
+      "title": "OpenInference with GenAI semconv on: both dialects on one span",
+      "source": "openinference-genai",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 5,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 12,
+      "dir": "12-vercel-v7",
+      "title": "Vercel AI SDK v7 invoke_agent / step / chat / execute_tool plus duration metric",
+      "source": "vercel-ai-v7",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 9,
+        "log_records": 0,
+        "metric_points": 1,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 13,
+      "dir": "13-vercel-legacy/v5-generate-text",
+      "title": "Vercel AI SDK v5 generateText and v6 streamText legacy ai.* spans",
+      "source": "vercel-ai-v5",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 5,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 13,
+      "dir": "13-vercel-legacy/v6-stream-text",
+      "title": "Vercel AI SDK v5 generateText and v6 streamText legacy ai.* spans",
+      "source": "vercel-ai-v6",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 4,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 14,
+      "dir": "14-langfuse",
+      "title": "Langfuse SDK v5 generation with usage_details and cost_details",
+      "source": "langfuse-py-v5",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 12,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 15,
+      "dir": "15-logfire/v1",
+      "title": "Logfire instrument_anthropic v1 and v2",
+      "source": "logfire-anthropic-v1",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 3,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 15,
+      "dir": "15-logfire/v2",
+      "title": "Logfire instrument_anthropic v1 and v2",
+      "source": "logfire-anthropic-v2",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 3,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 16,
+      "dir": "16-pydantic-ai",
+      "title": "Pydantic AI agent run with nested chat spans and aggregated usage",
+      "source": "pydantic-ai",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 8,
+        "log_records": 0,
+        "metric_points": 3,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 17,
+      "dir": "17-openai-agents/native",
+      "title": "OpenAI Agents SDK native JSON batch and the OpenInference-bridged OTLP run",
+      "source": "openai-agents-native",
+      "files": [
+        "ingest-000.json",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 0,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 1
+      }
+    },
+    {
+      "scenario": 17,
+      "dir": "17-openai-agents/openinference",
+      "title": "OpenAI Agents SDK native JSON batch and the OpenInference-bridged OTLP run",
+      "source": "openai-agents-openinference",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 9,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 18,
+      "dir": "18-langsmith",
+      "title": "LangGraph via LangSmith OTel with thread_id and str(dict) token details",
+      "source": "langsmith-langgraph",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 11,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 19,
+      "dir": "19-crewai",
+      "title": "CrewAI via OpenLLMetry: crew, task, agent and LLM spans",
+      "source": "crewai-openllmetry",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 8,
+        "log_records": 0,
+        "metric_points": 3,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 20,
+      "dir": "20-adk/v2",
+      "title": "Google ADK schema v2 multi-agent and legacy v1",
+      "source": "google-adk-v2",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 8,
+        "log_records": 0,
+        "metric_points": 4,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 20,
+      "dir": "20-adk/v1",
+      "title": "Google ADK schema v2 multi-agent and legacy v1",
+      "source": "google-adk-v1",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 11,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 21,
+      "dir": "21-agent-framework",
+      "title": "Microsoft Agent Framework workflow with executor spans",
+      "source": "ms-agent-framework",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 12,
+        "log_records": 0,
+        "metric_points": 4,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 22,
+      "dir": "22-strands/legacy-span-events",
+      "title": "Strands swarm, content in span events (legacy) and attributes (opt-in)",
+      "source": "strands-legacy",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 12,
+        "log_records": 0,
+        "metric_points": 8,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 22,
+      "dir": "22-strands/latest-attributes",
+      "title": "Strands swarm, content in span events (legacy) and attributes (opt-in)",
+      "source": "strands-latest",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 12,
+        "log_records": 0,
+        "metric_points": 8,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 23,
+      "dir": "23-mastra",
+      "title": "Mastra agent plus workflow with threadId",
+      "source": "mastra",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 9,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 24,
+      "dir": "24-claude-code-default",
+      "title": "Claude Code: delta metrics plus log events, content off",
+      "source": "claude-code",
+      "files": [
+        "logs.json",
+        "logs.pb",
+        "metrics-000.json",
+        "metrics-000.pb",
+        "metrics-001.json",
+        "metrics-001.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 0,
+        "log_records": 38,
+        "metric_points": 20,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 25,
+      "dir": "25-claude-code-full",
+      "title": "Claude Code: all content flags on, sub-agent, beta traces",
+      "source": "claude-code-full",
+      "files": [
+        "logs.json",
+        "logs.pb",
+        "traces.json",
+        "traces.pb",
+        "metrics-000.json",
+        "metrics-000.pb",
+        "metrics-001.json",
+        "metrics-001.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 52,
+        "log_records": 91,
+        "metric_points": 22,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 26,
+      "dir": "26-claude-code-hooks",
+      "title": "Claude Code hooks only plus transcript JSONL",
+      "source": "claude-code-hooks",
+      "files": [
+        "hooks/001-SessionStart.json",
+        "hooks/002-UserPromptSubmit.json",
+        "hooks/003-SubagentStart.json",
+        "hooks/004-PreToolUse.json",
+        "hooks/005-PostToolUse.json",
+        "hooks/006-PreToolUse.json",
+        "hooks/007-PostToolUse.json",
+        "hooks/008-PreToolUse.json",
+        "hooks/009-PostToolUse.json",
+        "hooks/010-SubagentStop.json",
+        "hooks/011-PreToolUse.json",
+        "hooks/012-PostToolUse.json",
+        "hooks/013-PreToolUse.json",
+        "hooks/014-PostToolUse.json",
+        "hooks/015-PreToolUse.json",
+        "hooks/016-PostToolUse.json",
+        "hooks/017-PreToolUse.json",
+        "hooks/018-PostToolUse.json",
+        "hooks/019-PreToolUse.json",
+        "hooks/020-PostToolUse.json",
+        "hooks/021-PreToolUse.json",
+        "hooks/022-PostToolUse.json",
+        "hooks/023-PreToolUse.json",
+        "hooks/024-PostToolUse.json",
+        "hooks/025-PreToolUse.json",
+        "hooks/026-PostToolUse.json",
+        "hooks/027-Stop.json",
+        "hooks/028-UserPromptSubmit.json",
+        "hooks/029-PreToolUse.json",
+        "hooks/030-PostToolUse.json",
+        "hooks/031-PreToolUse.json",
+        "hooks/032-PostToolUse.json",
+        "hooks/033-PreToolUse.json",
+        "hooks/034-PostToolUse.json",
+        "hooks/035-PreToolUse.json",
+        "hooks/036-PostToolUse.json",
+        "hooks/037-Stop.json",
+        "hooks/038-SessionEnd.json",
+        "transcript/de31c96f-907b-4bae-82f2-aa026d24529b.jsonl",
+        "transcript/de31c96f-907b-4bae-82f2-aa026d24529b/subagents/agent-ae0c4cd932b57d8c1.jsonl",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 0,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 71
+      }
+    },
+    {
+      "scenario": 27,
+      "dir": "27-codex",
+      "title": "Codex CLI logs, traces, metrics and rollout JSONL",
+      "source": "codex-cli",
+      "files": [
+        "rollout-2026-12-04T09-00-00-47619535-408f-46b9-b110-fbf27bf2cc59.jsonl",
+        "logs.json",
+        "logs.pb",
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 40,
+        "log_records": 83,
+        "metric_points": 12,
+        "other": 71
+      }
+    },
+    {
+      "scenario": 28,
+      "dir": "28-gemini-cli",
+      "title": "Gemini CLI logs, gen_ai.client metrics and traces",
+      "source": "gemini-cli",
+      "files": [
+        "logs.json",
+        "logs.pb",
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 36,
+        "log_records": 71,
+        "metric_points": 20,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 29,
+      "dir": "29-cursor/hooks",
+      "title": "Cursor hooks session and Enterprise protobuf log and metric push",
+      "source": "cursor-hooks",
+      "files": [
+        "hooks/001-sessionStart.json",
+        "hooks/002-beforeSubmitPrompt.json",
+        "hooks/003-subagentStart.json",
+        "hooks/004-preToolUse.json",
+        "hooks/005-postToolUse.json",
+        "hooks/006-preToolUse.json",
+        "hooks/007-postToolUse.json",
+        "hooks/008-subagentStop.json",
+        "hooks/009-preToolUse.json",
+        "hooks/010-postToolUse.json",
+        "hooks/011-preToolUse.json",
+        "hooks/012-postToolUse.json",
+        "hooks/013-beforeShellExecution.json",
+        "hooks/014-afterShellExecution.json",
+        "hooks/015-postToolUse.json",
+        "hooks/016-afterAgentResponse.json",
+        "hooks/017-stop.json",
+        "hooks/018-beforeSubmitPrompt.json",
+        "hooks/019-preToolUse.json",
+        "hooks/020-postToolUse.json",
+        "hooks/021-preToolUse.json",
+        "hooks/022-postToolUse.json",
+        "hooks/023-afterFileEdit.json",
+        "hooks/024-preToolUse.json",
+        "hooks/025-postToolUse.json",
+        "hooks/026-preToolUse.json",
+        "hooks/027-postToolUse.json",
+        "hooks/028-preToolUse.json",
+        "hooks/029-postToolUse.json",
+        "hooks/030-preToolUse.json",
+        "hooks/031-postToolUse.json",
+        "hooks/032-afterAgentResponse.json",
+        "hooks/033-stop.json",
+        "hooks/034-sessionEnd.json",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 0,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 34
+      }
+    },
+    {
+      "scenario": 29,
+      "dir": "29-cursor/enterprise-push",
+      "title": "Cursor hooks session and Enterprise protobuf log and metric push",
+      "source": "cursor-enterprise",
+      "files": [
+        "logs.json",
+        "logs.pb",
+        "metrics-000.json",
+        "metrics-000.pb",
+        "metrics-001.json",
+        "metrics-001.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 0,
+        "log_records": 13,
+        "metric_points": 18,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 30,
+      "dir": "30-copilot/vscode",
+      "title": "Copilot VS Code and Copilot CLI: same session, two service names",
+      "source": "copilot-vscode",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 35,
+        "log_records": 0,
+        "metric_points": 11,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 30,
+      "dir": "30-copilot/cli",
+      "title": "Copilot VS Code and Copilot CLI: same session, two service names",
+      "source": "copilot-cli",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 35,
+        "log_records": 0,
+        "metric_points": 11,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 31,
+      "dir": "31-cline/otel",
+      "title": "Cline OTel logs and Cline / Roo task folder",
+      "source": "cline-otel",
+      "files": [
+        "logs.json",
+        "logs.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 0,
+        "log_records": 55,
+        "metric_points": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 31,
+      "dir": "31-cline/task-files",
+      "title": "Cline OTel logs and Cline / Roo task folder",
+      "source": "cline-task-files",
+      "files": [
+        "tasks/1796418000000/api_conversation_history.json",
+        "tasks/1796418000000/ui_messages.json",
+        "tasks/1796418000000/task_metadata.json",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 0,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 3
+      }
+    },
+    {
+      "scenario": 32,
+      "dir": "32-aider",
+      "title": "Aider history files and analytics JSONL",
+      "source": "aider",
+      "files": [
+        ".aider.chat.history.md",
+        ".aider.llm.history",
+        "analytics.jsonl",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 0,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 22
+      }
+    },
+    {
+      "scenario": 33,
+      "dir": "33-opencode",
+      "title": "OpenCode v2 HTTP JSON traces and logs with opencode.usage.cost_usd",
+      "source": "opencode",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "logs.json",
+        "logs.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 34,
+        "log_records": 11,
+        "metric_points": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 34,
+      "dir": "34-long-chat",
+      "title": "Long conversation (20+ turns) resending full history",
+      "source": "otel-genai-1.37",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 22,
+        "log_records": 0,
+        "metric_points": 3,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 35,
+      "dir": "35-out-of-order",
+      "title": "One session over traces, logs and metrics, arriving out of order",
+      "source": "claude-code-full",
+      "files": [
+        "arrival-00-traces-001.json",
+        "arrival-00-traces-001.pb",
+        "arrival-01-logs-001.json",
+        "arrival-01-logs-001.pb",
+        "arrival-02-traces-000.json",
+        "arrival-02-traces-000.pb",
+        "arrival-03-metrics-000.json",
+        "arrival-03-metrics-000.pb",
+        "arrival-04-metrics-001.json",
+        "arrival-04-metrics-001.pb",
+        "arrival-05-logs-000.json",
+        "arrival-05-logs-000.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 51,
+        "log_records": 88,
+        "metric_points": 22,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 36,
+      "dir": "36-large-bodies/otel-v0.1.0",
+      "title": "Tool output over 64 KB plus image blob and uri parts",
+      "source": "otel-genai-v0.1.0",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 5,
+        "log_records": 0,
+        "metric_points": 5,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 36,
+      "dir": "36-large-bodies/otel-1.37",
+      "title": "Tool output over 64 KB plus image blob and uri parts",
+      "source": "otel-genai-1.37",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 5,
+        "log_records": 0,
+        "metric_points": 3,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 37,
+      "dir": "37-unknown-attributes",
+      "title": "Unknown attributes and unknown span names",
+      "source": "otel-genai-1.37",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 8,
+        "log_records": 0,
+        "metric_points": 3,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 38,
+      "dir": "38-malformed",
+      "title": "Malformed input: bad JSON, missing trace id, wrong types, huge values, gzip",
+      "source": "otel-genai-1.37",
+      "files": [
+        "bad-json-in-message-attribute.json",
+        "missing-trace-id.json",
+        "wrong-types.json",
+        "huge-attribute.json",
+        "traces.json.gz",
+        "traces.pb.gz",
+        "truncated.pb.bin",
+        "truncated.json.bin",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 0,
+        "log_records": 0,
+        "metric_points": 0,
+        "other": 8
+      }
+    },
+    {
+      "scenario": 39,
+      "dir": "39-streaming/otel-1.37",
+      "title": "Streaming with time to first token and partial or missing usage",
+      "source": "otel-genai-1.37",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 2,
+        "log_records": 0,
+        "metric_points": 3,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 39,
+      "dir": "39-streaming/openllmetry",
+      "title": "Streaming with time to first token and partial or missing usage",
+      "source": "openllmetry",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 2,
+        "log_records": 0,
+        "metric_points": 3,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 40,
+      "dir": "40-errors/otel-1.37",
+      "title": "Provider error span, Claude Code api_error, tool failure",
+      "source": "otel-genai-1.37",
+      "files": [
+        "traces.json",
+        "traces.pb",
+        "metrics.json",
+        "metrics.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 5,
+        "log_records": 0,
+        "metric_points": 4,
+        "other": 0
+      }
+    },
+    {
+      "scenario": 40,
+      "dir": "40-errors/claude-code",
+      "title": "Provider error span, Claude Code api_error, tool failure",
+      "source": "claude-code-full",
+      "files": [
+        "logs.json",
+        "logs.pb",
+        "traces.json",
+        "traces.pb",
+        "metrics-000.json",
+        "metrics-000.pb",
+        "expected.json"
+      ],
+      "records": {
+        "spans": 6,
+        "log_records": 12,
+        "metric_points": 5,
+        "other": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "source": "openinference-genai",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": true,
+    "cache_read": true,
+    "cache_write": true,
+    "reasoning": true,
+    "cost": true,
+    "conversation_id": true,
+    "tools": true,
+    "failed_calls": true,
+    "tokens": true
+  },
+  "records": {
+    "spans": 5,
+    "log_records": 0,
+    "metric_points": 0,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": "4f560c1c-9291-4c51-8409-cd872990e203",
+      "traces": 1,
+      "llm_calls": 2,
+      "failed_llm_calls": 0,
+      "tool_calls": 2,
+      "failed_tool_calls": 0,
+      "agent_runs": 1,
+      "tokens": {
+        "input": 685,
+        "output": 205,
+        "cache_read": 0,
+        "cache_write": 0,
+        "reasoning": 0
+      },
+      "cost_usd": 0.00290625,
+      "models": [
+        "gpt-4.1"
+      ],
+      "unique_messages": 6,
+      "message_sends": 7
+    }
+  ],
+  "notes": [
+    "OpenInference: traces only, every value flattened into primitive attributes (llm.input_messages.{i}.message.*), JSON-string attributes for input.value, llm.invocation_parameters, tool_call.function.arguments.",
+    "llm.token_count.prompt INCLUDES cache read and cache write (prompt_details.* are subsets). llm.cost.* in USD from the illustrative price table.",
+    "Span names and kind INTERNAL are illustrative (UNVERIFIED per instrumentor).",
+    "OPENINFERENCE_ENABLE_GENAI_SEMCONV=true: the same LLM span also carries gen_ai.* attributes. Count tokens once per span, not once per dialect."
+  ]
+}

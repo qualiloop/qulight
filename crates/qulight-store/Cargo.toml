@@ -1,0 +1,39 @@
+[package]
+name = "qulight-store"
+description = "Qulight Observability: span storage engine (WAL to per-project day segments, content stored once, sealed and recompressed per day)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[dependencies]
+qulight-normalise.workspace = true
+qulight-wal.workspace = true
+blake3.workspace = true
+crc32fast.workspace = true
+# Fast substring search (already in the tree through serde_json): finding tool results
+# in content items.
+memchr = { version = "2", default-features = false, features = ["std"] }
+# Content-defined chunking of bodies over 64 KiB.
+fastcdc = { version = "3", default-features = false }
+# OTLP protobuf bodies from the log, the same types and version the ingest server uses.
+opentelemetry-proto = { workspace = true, features = ["gen-tonic-messages", "trace", "logs", "metrics"] }
+prost.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+# Binary fuse filters on trace and session ids in segment footers.
+xorf = { version = "0.13", default-features = false, features = ["binary-fuse"] }
+# Per-project dictionaries are trained with zstd's own trainer.
+zstd = { workspace = true, features = ["zdict_builder"] }
+
+[dev-dependencies]
+bytes.workspace = true
+# OTLP/JSON test fixtures decoded into the protobuf types.
+opentelemetry-proto = { workspace = true, features = ["with-serde"] }
+proptest.workspace = true
+tempfile.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,2298 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "claude-code"
+            }
+          },
+          {
+            "key": "service.version",
+            "value": {
+              "stringValue": "2.1.330"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "nodejs"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "os.type",
+            "value": {
+              "stringValue": "linux"
+            }
+          },
+          {
+            "key": "os.version",
+            "value": {
+              "stringValue": "6.8.0-49-generic"
+            }
+          },
+          {
+            "key": "host.arch",
+            "value": {
+              "stringValue": "amd64"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "com.anthropic.claude_code.tracing",
+            "version": "2.1.330"
+          },
+          "spans": [
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "463f0dec245d75fd",
+              "parentSpanId": "7eeff28924ccdf07",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353200000000000",
+              "endTimeUnixNano": "1796353200996000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01Cwv3fJw0m6rQSXVyzdLkHo"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "14"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "41"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "2194"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "206"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "tool_use"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "bad8c43fed72bf85",
+              "parentSpanId": "aac0cab9c6091ba6",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353201017000000",
+              "endTimeUnixNano": "1796353201943000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01dQoViIQBeicgWR4tHk1FOI"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "27"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "19"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "1492"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "748"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "tool_use"
+                  }
+                },
+                {
+                  "key": "agent_id",
+                  "value": {
+                    "stringValue": "a42ce31f1bac96e55"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "1a9293a280bfba2a",
+              "parentSpanId": "aac0cab9c6091ba6",
+              "flags": 257,
+              "name": "claude_code.tool",
+              "kind": 1,
+              "startTimeUnixNano": "1796353201952000000",
+              "endTimeUnixNano": "1796353202011000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "Read"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_01qKp0yA00raxcLPRYbKJ45y"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01qKp0yA00raxcLPRYbKJ45y"
+                  }
+                },
+                {
+                  "key": "file_path",
+                  "value": {
+                    "stringValue": "/work/app/src/items_error.toml"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796353202011000000",
+                  "name": "tool.output",
+                  "attributes": [
+                    {
+                      "key": "output",
+                      "value": {
+                        "stringValue": "     1\tsession.push(context.clone());\n     2\treturn Ok(request_result(result));\n     3\tif value.parse.is_empty() {\n     4\t    // Of one a server and with however with server are load this for can, just they not system same.\n     5\t    if index.payload.is_empty() {\n     6\t        return Ok(order_options(options));\n     7\t        self.state += buffer.len();\n     8\t        if result.handler.is_empty() {\n     9\t        }\n    10\t    }\n    11\t}\n"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "1d7f7040a6a7f11d",
+              "parentSpanId": "1a9293a280bfba2a",
+              "flags": 257,
+              "name": "claude_code.tool.execution",
+              "kind": 1,
+              "startTimeUnixNano": "1796353201953000000",
+              "endTimeUnixNano": "1796353202011000000"
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "8b139aa09378a8ec",
+              "parentSpanId": "aac0cab9c6091ba6",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353202012000000",
+              "endTimeUnixNano": "1796353202929000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01BuKdAjDpDjGkwfRn8JMf7y"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "16"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "16"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "1492"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "155"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "701"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "tool_use"
+                  }
+                },
+                {
+                  "key": "agent_id",
+                  "value": {
+                    "stringValue": "a42ce31f1bac96e55"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "be25027e3ed10e70",
+              "parentSpanId": "aac0cab9c6091ba6",
+              "flags": 257,
+              "name": "claude_code.tool",
+              "kind": 1,
+              "startTimeUnixNano": "1796353202943000000",
+              "endTimeUnixNano": "1796353203477000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "Grep"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_01xM2zBOSnnOL8NgsphPJAtk"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01xM2zBOSnnOL8NgsphPJAtk"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796353203477000000",
+                  "name": "tool.output",
+                  "attributes": [
+                    {
+                      "key": "output",
+                      "value": {
+                        "stringValue": "/work/app/tests/handler_writer.tsx:778:Or in memory from timeout under.\n/work/app/tests/value_error.ts:405:But user table the your have body in context test which need or suggest be that order, around storage they.\n/work/app/tests/limit_payload.json:581:How the that city file you we, response is will when as for it, this that for on you with step.\n/work/app/src/count_session.tsx:452:If limit if latency to as answer we by a event be but you thanks at you test request the in because.\n/work/app/tests/count_session.rs:147:To service one the your is return return system state data can local the public input into chunk request like are in.\n/work/app/tests/total_offset.toml:500:To a order record plan file is limit stream for each event address instead shipping nearly so check, result list it.\n/work/app/src/context_parse.go:220:Plan is, previous it then in to one record first, same the build have update what?\n/work/app/src/config_client.md:225:That check with between from the these.\n/work/app/pkg/server/reader_parse.md:155:Value that payment at to an time branch with as is which also which a file.\n/work/app/lib/session_client.rs:161:Can all data after address around in of input.\n/work/app/tests/builder_offset.py:512:This to of for what for all to just this to this user query there step or at and.\n/work/app/src/writer_parse.ts:129:In stream to or so chunk.\n/work/app/src/api/total_value.json:258:Index just or memory first in same the step, a or build is it one on window account.\n/work/app/tests/token_count.md:19:Will new right reason describe the.\n/work/app/lib/writer_value.ts:294:Across quick you commit schema have to, the more these only across the global this a or.\n/work/app/pkg/server/token_payload.ts:668:And in your file when by they check an field they and of this data history a."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "2e8cc212c29d826c",
+              "parentSpanId": "be25027e3ed10e70",
+              "flags": 257,
+              "name": "claude_code.tool.execution",
+              "kind": 1,
+              "startTimeUnixNano": "1796353202944000000",
+              "endTimeUnixNano": "1796353203477000000"
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "3c9af872201a721e",
+              "parentSpanId": "aac0cab9c6091ba6",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353203481000000",
+              "endTimeUnixNano": "1796353204484000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01nopsy4Qg3awyeird9nDFdd"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "14"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "20"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "1647"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "484"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "693"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "tool_use"
+                  }
+                },
+                {
+                  "key": "agent_id",
+                  "value": {
+                    "stringValue": "a42ce31f1bac96e55"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "506f51fa2a8fd9bd",
+              "parentSpanId": "aac0cab9c6091ba6",
+              "flags": 257,
+              "name": "claude_code.tool",
+              "kind": 1,
+              "startTimeUnixNano": "1796353204498000000",
+              "endTimeUnixNano": "1796353204530000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "Read"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_01acYnIUd9mn0tAGOjpHV4Qo"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01acYnIUd9mn0tAGOjpHV4Qo"
+                  }
+                },
+                {
+                  "key": "file_path",
+                  "value": {
+                    "stringValue": "/work/app/src/api/error_context.toml"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796353204530000000",
+                  "name": "tool.output",
+                  "attributes": [
+                    {
+                      "key": "output",
+                      "value": {
+                        "stringValue": "     1\tself.client += offset.len();\n     2\t// As with what by list is you.\n     3\tif writer.builder.is_empty() {\n     4\t}\n     5\tfn state_items(&self, items: &Items) -> Result<State> {\n     6\t    writer.push(entry.clone());\n     7\t}\n     8\tlet result = self.writer.get(&result_writer)?;\n     9\tclient.push(record.clone());\n    10\tself.user += limit.len();\n    11\tlet total = self.options.get(&total_options)?;\n    12\t// Of return your with early close.\n    13\t// Release cache deploy can system token, new in, and over user where before it and model compare config index.\n    14\tlet client_buffer = Buffer::new(3763, \"client\");\n    15\tlet token = self.cache.get(&token_cache)?;\n    16\tif value.count.is_empty() {\n    17\t    if record.user.is_empty() {\n    18\t        let value = self.payload.get(&value_payload)?;\n    19\t        let items_items = Items::new(414, \"items\");\n    20\t        // The all be cache is it with will string.\n    21\t        let record = self.index.get(&record_index)?;\n    22\t    }\n    23\t}\n"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "1bf7305ceeb1c27b",
+              "parentSpanId": "506f51fa2a8fd9bd",
+              "flags": 257,
+              "name": "claude_code.tool.execution",
+              "kind": 1,
+              "startTimeUnixNano": "1796353204499000000",
+              "endTimeUnixNano": "1796353204530000000"
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "f1d10654f0c6a72b",
+              "parentSpanId": "aac0cab9c6091ba6",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353204539000000",
+              "endTimeUnixNano": "1796353206147000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_011q9Ps8Smpc5AMAp4PPWJLR"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "28"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "42"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "2131"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "274"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "840"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "tool_use"
+                  }
+                },
+                {
+                  "key": "agent_id",
+                  "value": {
+                    "stringValue": "a42ce31f1bac96e55"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "0fc0afe428433969",
+              "parentSpanId": "aac0cab9c6091ba6",
+              "flags": 257,
+              "name": "claude_code.tool",
+              "kind": 1,
+              "startTimeUnixNano": "1796353206172000000",
+              "endTimeUnixNano": "1796353207302000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "Grep"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_010gUy11BEHd2cXPyGI0m7JB"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_010gUy11BEHd2cXPyGI0m7JB"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796353207302000000",
+                  "name": "tool.output",
+                  "attributes": [
+                    {
+                      "key": "output",
+                      "value": {
+                        "stringValue": "/work/app/lib/offset_reader.ts:128:We other event but call and time.\n/work/app/pkg/server/parse_value.toml:89:To request you when the and, section so in message agent on is of for until.\n/work/app/lib/state_context.md:60:The string on first about with which that a result use be of that update chunk of.\n/work/app/app/limit_offset.tsx:305:Of so server one request into system are what cache call on new the the safe great an file user order by.\n/work/app/pkg/server/result_index.go:85:Thread of estimate the to some you the by summary on the or what account.\n/work/app/tests/token_entry.ts:566:Is and this latency this an we will into, user missing it the over document table render of input string.\n/work/app/tests/record_token.ts:144:Right a all status like your previous chunk as goal timeout context have but have it.\n/work/app/tests/handler_cache.toml:343:Reason there after service test or at like over weather review retry shipping open service of.\n/work/app/src/order_parse.py:793:Time of deploy local by cache time of and to only of to order from type have, system user, to around.\n/work/app/pkg/server/state_user.json:184:Previous deploy in as call convert a only then on be service only how.\n/work/app/app/response_result.rs:443:Deploy it as more for are error the account instead public city into.\n/work/app/src/core/payload_token.go:113:But build into are the not file of the.\n/work/app/pkg/server/total_session.rs:651:Cache and of like the time, have you that first because a forecast latency or which it system order user?\n/work/app/src/api/parse_parse.md:571:Is read stream, that from run, answer some they.\n/work/app/app/response_session.tsx:329:As that, limit this that and all use the valid as, event to write reason this into render sure report.\n/work/app/src/core/options_response.toml:279:Without also how of the first the be you by would file order handle a, local is status prompt?\n/work/app/src/core/reader_error.md:468:On on of these of without that of store or as from done your to, from if body so your.\n/work/app/app/items_builder.py:396:It late as window other convert same the.\n/work/app/lib/builder_total.go:417:About for have this the of and of already large."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "ce61e2f50958e49c",
+              "parentSpanId": "0fc0afe428433969",
+              "flags": 257,
+              "name": "claude_code.tool.execution",
+              "kind": 1,
+              "startTimeUnixNano": "1796353206173000000",
+              "endTimeUnixNano": "1796353207302000000"
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "f89ad83f99318d20",
+              "parentSpanId": "aac0cab9c6091ba6",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353207306000000",
+              "endTimeUnixNano": "1796353210024000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01xvkc7OA19JTgYzCFW51NNb"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "37"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "165"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "2405"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "595"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "723"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "end_turn"
+                  }
+                },
+                {
+                  "key": "agent_id",
+                  "value": {
+                    "stringValue": "a42ce31f1bac96e55"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "aac0cab9c6091ba6",
+              "parentSpanId": "7eeff28924ccdf07",
+              "flags": 257,
+              "name": "claude_code.tool",
+              "kind": 1,
+              "startTimeUnixNano": "1796353201017000000",
+              "endTimeUnixNano": "1796353210088000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "Task"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_01s8NRmjieYcBdAJ6hshNfvP"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01s8NRmjieYcBdAJ6hshNfvP"
+                  }
+                },
+                {
+                  "key": "subagent_type",
+                  "value": {
+                    "stringValue": "Explore"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796353210088000000",
+                  "name": "tool.output",
+                  "attributes": [
+                    {
+                      "key": "output",
+                      "value": {
+                        "stringValue": "Which and tool that how chunk are here if next on with agent. One store file you close valid user will in right of a failed tool you is shipping. So shipping function stream under batch a about.\n\nCompare fix but server is stream an file error simple and region as like user. Record are run a we by that. They compare and, missing we on number that it more call the file page in each to. Before these can can like more issue table the into save in.\n\nNew storage this handle cluster region after output add and field is there as then.\n\nTo under, the explain, config where of, from not change body but. Request same is about time, to there return a error also?"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "a655356137a1821d",
+              "parentSpanId": "aac0cab9c6091ba6",
+              "flags": 257,
+              "name": "claude_code.tool.execution",
+              "kind": 1,
+              "startTimeUnixNano": "1796353201018000000",
+              "endTimeUnixNano": "1796353210088000000"
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "54836e7bab6f0167",
+              "parentSpanId": "7eeff28924ccdf07",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353210089000000",
+              "endTimeUnixNano": "1796353211853000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01Ve8dRlRJWl89lrO1DvQHmV"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "28"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "109"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "2194"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "206"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "553"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "tool_use"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "2a740c35cf178c7c",
+              "parentSpanId": "7eeff28924ccdf07",
+              "flags": 257,
+              "name": "claude_code.tool",
+              "kind": 1,
+              "startTimeUnixNano": "1796353211877000000",
+              "endTimeUnixNano": "1796353211920000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "Edit"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_01csTvMCmLGFyDVAP7rTsGNF"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01csTvMCmLGFyDVAP7rTsGNF"
+                  }
+                },
+                {
+                  "key": "file_path",
+                  "value": {
+                    "stringValue": "/work/app/lib/total_request.go"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796353211920000000",
+                  "name": "tool.output",
+                  "attributes": [
+                    {
+                      "key": "output",
+                      "value": {
+                        "stringValue": "The file /work/app/lib/total_request.go has been updated."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "6d9e885f593d2758",
+              "parentSpanId": "2a740c35cf178c7c",
+              "flags": 257,
+              "name": "claude_code.tool.execution",
+              "kind": 1,
+              "startTimeUnixNano": "1796353211878000000",
+              "endTimeUnixNano": "1796353211920000000"
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "8248942af6719fbe",
+              "parentSpanId": "7eeff28924ccdf07",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353211929000000",
+              "endTimeUnixNano": "1796353213673000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01dfWIwG7llVx6kCPjEpHFRV"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "5"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "60"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "2400"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "161"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "832"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "tool_use"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "b92414306d50d3d6",
+              "parentSpanId": "7eeff28924ccdf07",
+              "flags": 257,
+              "name": "claude_code.tool",
+              "kind": 1,
+              "startTimeUnixNano": "1796353213697000000",
+              "endTimeUnixNano": "1796353213731000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "Write"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_010u0vvPJ6YU4mGgc4FM0hBx"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_010u0vvPJ6YU4mGgc4FM0hBx"
+                  }
+                },
+                {
+                  "key": "file_path",
+                  "value": {
+                    "stringValue": "/work/app/tests/writer_client.go"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796353213731000000",
+                  "name": "tool.output",
+                  "attributes": [
+                    {
+                      "key": "output",
+                      "value": {
+                        "stringValue": "File created successfully at: /work/app/tests/writer_client.go"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "ddb4bcadc4d21718",
+              "parentSpanId": "b92414306d50d3d6",
+              "flags": 257,
+              "name": "claude_code.tool.execution",
+              "kind": 1,
+              "startTimeUnixNano": "1796353213698000000",
+              "endTimeUnixNano": "1796353213731000000"
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "21caed79ffc0e878",
+              "parentSpanId": "7eeff28924ccdf07",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353213735000000",
+              "endTimeUnixNano": "1796353215979000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01YPp589eXJGI4zWudCUXb3M"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "40"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "135"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "2561"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "55"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "341"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "tool_use"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "738f9de30c99678a",
+              "parentSpanId": "7eeff28924ccdf07",
+              "flags": 257,
+              "name": "claude_code.tool",
+              "kind": 1,
+              "startTimeUnixNano": "1796353215981000000",
+              "endTimeUnixNano": "1796353216028000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "Edit"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_011Kz6x6SMydO6toDW7V0T2h"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_011Kz6x6SMydO6toDW7V0T2h"
+                  }
+                },
+                {
+                  "key": "file_path",
+                  "value": {
+                    "stringValue": "/work/app/src/error_limit.json"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796353216028000000",
+                  "name": "tool.output",
+                  "attributes": [
+                    {
+                      "key": "output",
+                      "value": {
+                        "stringValue": "The file /work/app/src/error_limit.json has been updated."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "28b4edfe717aac3d",
+              "parentSpanId": "738f9de30c99678a",
+              "flags": 257,
+              "name": "claude_code.tool.execution",
+              "kind": 1,
+              "startTimeUnixNano": "1796353215982000000",
+              "endTimeUnixNano": "1796353216028000000"
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "40500f5bd74660e2",
+              "parentSpanId": "7eeff28924ccdf07",
+              "flags": 257,
+              "name": "claude_code.tool",
+              "kind": 1,
+              "startTimeUnixNano": "1796353216032000000",
+              "endTimeUnixNano": "1796353216045000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "Read"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_01HbpWCdTQEqhVPFQR9WH3YX"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01HbpWCdTQEqhVPFQR9WH3YX"
+                  }
+                },
+                {
+                  "key": "file_path",
+                  "value": {
+                    "stringValue": "/work/app/app/writer_reader.ts"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796353216045000000",
+                  "name": "tool.output",
+                  "attributes": [
+                    {
+                      "key": "output",
+                      "value": {
+                        "stringValue": "     1\tindex.push(buffer.clone());\n     2\tlet items = self.state.get(&items_state)?;\n     3\tself.offset += handler.len();\n     4\tlet state = self.handler.get(&state_handler)?;\n     5\tlet parse = self.response.get(&parse_response)?;\n     6\tself.state += count.len();\n     7\tfn record_session(&self, session: &Session) -> Result<Record> {\n     8\t    let value = self.user.get(&value_user)?;\n     9\t    // It at by be new stop then run, an verify agent by user so prompt task, as after all a record not.\n    10\t    if reader.value.is_empty() {\n    11\t        return Ok(record_limit(limit));\n    12\t        let record = self.record.get(&record_record)?;\n    13\t    }\n    14\t    limit.push(items.clone());\n    15\t    self.session += parse.len();\n    16\t    if limit.order.is_empty() {\n    17\t        // In as batch timeout is weather the config is, each, thread use request pending.\n    18\t        // Use file of the city schema, that other with we for budget the the the this test write the current this store.\n    19\t        let response = self.options.get(&response_options)?;\n    20\t    }\n    21\t}\n    22\tfn builder_token(&self, token: &Token) -> Result<Builder> {\n    23\t    let entry_limit = Limit::new(2152, \"entry\");\n    24\t    let buffer_handler = Handler::new(2907, \"buffer\");\n    25\t    if client.entry.is_empty() {\n    26\t        if buffer.limit.is_empty() {\n    27\t            self.handler += error.len();\n    28\t            self.limit += value.len();\n    29\t            return Ok(state_builder(builder));\n    30\t            // That previous limit a in user, or until from.\n    31\t            entry.push(client.clone());\n    32\t            self.order += session.len();\n    33\t            let parse = self.session.get(&parse_session)?;\n    34\t            self.context += error.len();\n    35\t            self.total += handler.len();\n    36\t        }\n    37\t        let config_token = Token::new(436, \"config\");\n    38\t        context.push(config.clone());\n    39\t        let request = self.index.get(&request_index)?;\n    40\t        fn items_handler(&self, handler: &Handler) -> Result<Items> {\n    41\t            self.parse += payload.len();\n    42\t            self.builder += state.len();\n    43\t            return Ok(total_client(client));\n    44\t            let parse_limit = Limit::new(3706, \"parse\");\n    45\t            cache.push(request.clone());\n    46\t            let reader_count = Count::new(835, \"reader\");\n    47\t            self.options += total.len();\n    48\t        }\n    49\t        fn payload_offset(&self, offset: &Offset) -> Result<Payload> {\n    50\t            let entry = self.user.get(&entry_user)?;\n    51\t            return Ok(parse_payload(payload));\n    52\t            let reader_index = Index::new(1388, \"reader\");\n    53\t        }\n    54\t    }\n    55\t}\n"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "eeed81e3951ecb41",
+              "parentSpanId": "40500f5bd74660e2",
+              "flags": 257,
+              "name": "claude_code.tool.execution",
+              "kind": 1,
+              "startTimeUnixNano": "1796353216033000000",
+              "endTimeUnixNano": "1796353216045000000"
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "6ba877e036e0aae0",
+              "parentSpanId": "7eeff28924ccdf07",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353216054000000",
+              "endTimeUnixNano": "1796353216776000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01zFxqsgb98XFv2Jy674HkGl"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "8"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "43"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "2616"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "903"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "361"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "tool_use"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "63b71aa782582616",
+              "parentSpanId": "7eeff28924ccdf07",
+              "flags": 257,
+              "name": "claude_code.tool",
+              "kind": 1,
+              "startTimeUnixNano": "1796353216780000000",
+              "endTimeUnixNano": "1796353238313000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "Bash"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_01pyUVibDRUk05VducgiHLcn"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01pyUVibDRUk05VducgiHLcn"
+                  }
+                },
+                {
+                  "key": "full_command",
+                  "value": {
+                    "stringValue": "rg -n \"error\" src"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796353238313000000",
+                  "name": "tool.output",
+                  "attributes": [
+                    {
+                      "key": "output",
+                      "value": {
+                        "stringValue": "test writer::error_1 ... ok\n[ 14%] A a simple task on with current issue event to of will can address in.\ntest parse::offset_3 ... ok\n[ 28%] Data as token so deploy against as the it again remote list, user schema that without to order across done.\ntest buffer::options_5 ... ok\n   Compiling index-limit v0.6.5\nwarning: unused variable `options`\n   Compiling limit-handler v0.1.2\nwarning: unused variable `options`\nwarning: unused variable `handler`\n   Compiling value-context v0.0.22\ntest limit::count_12 ... ok\ntest config::index_13 ... ok\nwarning: unused variable `buffer`\n[  4%] These at in an of with server session what be a each you response token new other query.\ntest client::offset_16 ... ok\nwarning: unused variable `handler`\ntest config::total_18 ... ok\n"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "94ffe191bd7fe035",
+              "parentSpanId": "63b71aa782582616",
+              "flags": 257,
+              "name": "claude_code.tool.execution",
+              "kind": 1,
+              "startTimeUnixNano": "1796353216781000000",
+              "endTimeUnixNano": "1796353238313000000"
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "a3f02aa2800ebf32",
+              "parentSpanId": "7eeff28924ccdf07",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353238316000000",
+              "endTimeUnixNano": "1796353239252000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01f920PyPBqUCrPb9Z57XLXa"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "34"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "34"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "3519"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "223"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "306"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "end_turn"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "f350e2e12d94302d263c72424f66fd23",
+              "spanId": "7eeff28924ccdf07",
+              "flags": 257,
+              "name": "claude_code.interaction",
+              "kind": 1,
+              "startTimeUnixNano": "1796353200000000000",
+              "endTimeUnixNano": "1796353239273000000",
+              "attributes": [
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "4b3db5b2-ed07-459c-aedc-b01136addb16"
+                  }
+                },
+                {
+                  "key": "prompt.id",
+                  "value": {
+                    "stringValue": "ed04fd0c-57ee-4bd4-bda4-3e7ef8fa9714"
+                  }
+                },
+                {
+                  "key": "interaction.sequence",
+                  "value": {
+                    "intValue": "1"
+                  }
+                },
+                {
+                  "key": "user_prompt",
+                  "value": {
+                    "stringValue": "I need to explain our database migration before Friday. Where do I start?"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "046bd9e79a332073",
+              "parentSpanId": "c487082aeee01883",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353437881000000",
+              "endTimeUnixNano": "1796353438556000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01N8qG0dey3iVhDPrLEczOno"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "19"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "21"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "3742"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "65"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "299"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "tool_use"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "3296028c9960aeb3",
+              "parentSpanId": "c487082aeee01883",
+              "flags": 257,
+              "name": "claude_code.tool",
+              "kind": 1,
+              "startTimeUnixNano": "1796353438561000000",
+              "endTimeUnixNano": "1796353438602000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "Read"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_01hZwYlWii6Y4ypWuMCMN8FO"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01hZwYlWii6Y4ypWuMCMN8FO"
+                  }
+                },
+                {
+                  "key": "file_path",
+                  "value": {
+                    "stringValue": "/work/app/src/core/result_request.tsx"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796353438602000000",
+                  "name": "tool.output",
+                  "attributes": [
+                    {
+                      "key": "output",
+                      "value": {
+                        "stringValue": "     1\t// Server and is budget all have deploy index a to to with that a what one if of to is early.\n     2\tcontext.push(reader.clone());\n     3\t// Have an tool and report token again about review add previous report deploy create in receive, use you, will in to.\n     4\tlet state_context = Context::new(2384, \"state\");\n     5\tself.error += response.len();\n     6\tif count.writer.is_empty() {\n     7\t    self.context += limit.len();\n     8\t}\n     9\t// Remote more it question the an timeout the and latency client would to query is field compare close use fix?\n    10\tlet cache_count = Count::new(74, \"cache\");\n    11\t// Forecast they when time you already will load.\n    12\tlet context = self.config.get(&context_config)?;\n    13\tlet request = self.client.get(&request_client)?;\n    14\treturn Ok(user_cache(cache));\n    15\tbuilder.push(index.clone());\n    16\tfn response_config(&self, config: &Config) -> Result<Response> {\n    17\t    return Ok(buffer_config(config));\n    18\t    if items.buffer.is_empty() {\n    19\t        if limit.offset.is_empty() {\n    20\t            self.state += items.len();\n    21\t            let session_index = Index::new(2139, \"session\");\n    22\t        }\n    23\t    }\n    24\t}\n"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "fce5a973eb1ae50b",
+              "parentSpanId": "3296028c9960aeb3",
+              "flags": 257,
+              "name": "claude_code.tool.execution",
+              "kind": 1,
+              "startTimeUnixNano": "1796353438562000000",
+              "endTimeUnixNano": "1796353438602000000"
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "e8cdd5f3452c0c87",
+              "parentSpanId": "c487082aeee01883",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353438609000000",
+              "endTimeUnixNano": "1796353439231000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_011SlcYUKqUzDII3w3z8cUI5"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "36"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "19"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "3807"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "320"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "241"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "tool_use"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "4a456dcfd81e0d4b",
+              "parentSpanId": "c487082aeee01883",
+              "flags": 257,
+              "name": "claude_code.tool",
+              "kind": 1,
+              "startTimeUnixNano": "1796353439241000000",
+              "endTimeUnixNano": "1796353439250000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "Read"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_01L40f7X0hrc9Bvq9hXvTZfX"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01L40f7X0hrc9Bvq9hXvTZfX"
+                  }
+                },
+                {
+                  "key": "file_path",
+                  "value": {
+                    "stringValue": "/work/app/tests/items_offset.tsx"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796353439250000000",
+                  "name": "tool.output",
+                  "attributes": [
+                    {
+                      "key": "output",
+                      "value": {
+                        "stringValue": "     1\tself.config += limit.len();\n     2\tself.token += error.len();\n     3\tlet session = self.state.get(&session_state)?;\n     4\tif options.request.is_empty() {\n     5\t    if payload.reader.is_empty() {\n     6\t        if client.parse.is_empty() {\n     7\t            // Would and the and as release on in more summary, from request same of, so and be for failed are.\n     8\t            return Ok(items_value(value));\n     9\t            self.client += reader.len();\n    10\t            return Ok(limit_config(config));\n    11\t        }\n    12\t    }\n    13\t}\n"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "71ca9d7eb2b07f96",
+              "parentSpanId": "4a456dcfd81e0d4b",
+              "flags": 257,
+              "name": "claude_code.tool.execution",
+              "kind": 1,
+              "startTimeUnixNano": "1796353439242000000",
+              "endTimeUnixNano": "1796353439250000000"
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "6874ec42f87b8aa5",
+              "parentSpanId": "c487082aeee01883",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353439259000000",
+              "endTimeUnixNano": "1796353440013000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01OY21EHfwZvBPYZXsu6mlBa"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "17"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "23"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "4127"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "191"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "365"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "tool_use"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "c24dc0829afd7a06",
+              "parentSpanId": "c487082aeee01883",
+              "flags": 257,
+              "name": "claude_code.tool",
+              "kind": 1,
+              "startTimeUnixNano": "1796353440026000000",
+              "endTimeUnixNano": "1796353465136000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "Bash"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_01w0zougEqe8oJC7aiOWN6AK"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01w0zougEqe8oJC7aiOWN6AK"
+                  }
+                },
+                {
+                  "key": "full_command",
+                  "value": {
+                    "stringValue": "git status --short"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796353465136000000",
+                  "name": "tool.output",
+                  "attributes": [
+                    {
+                      "key": "output",
+                      "value": {
+                        "stringValue": "/work/app/src/api/config_response.ts:251: All check by reason all have and change.\n[ 14%] Use can would your check use quick goal current be but.\n   Compiling reader-items v0.1.10\n[ 28%] Create stream confirm user or private from page the.\ntest items::value_5 ... ok\ntest session::token_6 ... ok\nwarning: unused variable `writer`\ntest total::context_8 ... ok\nwarning: unused variable `token`\n   Compiling options-items v0.4.1\n[ 77%] Value of value as of as your system, from so weather that should read a all you.\n"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "42d552329096f791",
+              "parentSpanId": "c24dc0829afd7a06",
+              "flags": 257,
+              "name": "claude_code.tool.execution",
+              "kind": 1,
+              "startTimeUnixNano": "1796353440027000000",
+              "endTimeUnixNano": "1796353465136000000"
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "64c6f5991b129135",
+              "parentSpanId": "c487082aeee01883",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353465137000000",
+              "endTimeUnixNano": "1796353467999000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01AQyqnxd8UAb0GMl9fCC6iq"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "30"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "112"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "4318"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "153"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "376"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "tool_use"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "203497c4b913f505",
+              "parentSpanId": "c487082aeee01883",
+              "flags": 257,
+              "name": "claude_code.tool",
+              "kind": 1,
+              "startTimeUnixNano": "1796353468017000000",
+              "endTimeUnixNano": "1796353468061000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "Edit"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_01zHiLLAPWWwxvoZBWbb7wDC"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01zHiLLAPWWwxvoZBWbb7wDC"
+                  }
+                },
+                {
+                  "key": "file_path",
+                  "value": {
+                    "stringValue": "/work/app/src/value_items.py"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796353468061000000",
+                  "name": "tool.output",
+                  "attributes": [
+                    {
+                      "key": "output",
+                      "value": {
+                        "stringValue": "The file /work/app/src/value_items.py has been updated."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "683eae63c0227e18",
+              "parentSpanId": "203497c4b913f505",
+              "flags": 257,
+              "name": "claude_code.tool.execution",
+              "kind": 1,
+              "startTimeUnixNano": "1796353468018000000",
+              "endTimeUnixNano": "1796353468061000000"
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "f939ffa2f03445f7",
+              "parentSpanId": "c487082aeee01883",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353468070000000",
+              "endTimeUnixNano": "1796353468941000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_011XpUsAD3d9hTwV6Rb4HS2Z"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "9"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "20"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "4471"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "161"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "448"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "tool_use"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "a288995d1cad0dfb",
+              "parentSpanId": "c487082aeee01883",
+              "flags": 257,
+              "name": "claude_code.tool",
+              "kind": 1,
+              "startTimeUnixNano": "1796353468952000000",
+              "endTimeUnixNano": "1796353468998000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "Read"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_01H4GoyBu7Ho8thlL1BxiuJF"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01H4GoyBu7Ho8thlL1BxiuJF"
+                  }
+                },
+                {
+                  "key": "file_path",
+                  "value": {
+                    "stringValue": "/work/app/tests/record_handler.py"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796353468998000000",
+                  "name": "tool.output",
+                  "attributes": [
+                    {
+                      "key": "output",
+                      "value": {
+                        "stringValue": "     1\t// The how and cluster an at config latency to as.\n     2\tself.error += user.len();\n     3\tif payload.items.is_empty() {\n     4\t    let state = self.writer.get(&state_writer)?;\n     5\t    error.push(order.clone());\n     6\t    self.builder += handler.len();\n     7\t    // Error of event about are function payment what.\n     8\t    let options = self.index.get(&options_index)?;\n     9\t    self.payload += response.len();\n    10\t    state.push(entry.clone());\n    11\t    let parse_handler = Handler::new(596, \"parse\");\n    12\t    fn cache_user(&self, user: &User) -> Result<Cache> {\n    13\t        if order.index.is_empty() {\n    14\t            // Some all we, through to what but schema store.\n    15\t        }\n    16\t    }\n    17\t}\n"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "c3c01ff36b1eb8cc",
+              "parentSpanId": "a288995d1cad0dfb",
+              "flags": 257,
+              "name": "claude_code.tool.execution",
+              "kind": 1,
+              "startTimeUnixNano": "1796353468953000000",
+              "endTimeUnixNano": "1796353468998000000"
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "f73f3230f71fe9cf",
+              "parentSpanId": "c487082aeee01883",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353469001000000",
+              "endTimeUnixNano": "1796353471281000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01fMgXc2gVBXL8UYdWACcwpw"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "3"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "111"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "4632"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "225"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "813"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "tool_use"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "c558a5f5a5d60790",
+              "parentSpanId": "c487082aeee01883",
+              "flags": 257,
+              "name": "claude_code.tool",
+              "kind": 1,
+              "startTimeUnixNano": "1796353471290000000",
+              "endTimeUnixNano": "1796353471297000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "Edit"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_01IrTnuB3XfELcBNJTBhPNNt"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01IrTnuB3XfELcBNJTBhPNNt"
+                  }
+                },
+                {
+                  "key": "file_path",
+                  "value": {
+                    "stringValue": "/work/app/lib/parse_items.rs"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796353471297000000",
+                  "name": "tool.output",
+                  "attributes": [
+                    {
+                      "key": "output",
+                      "value": {
+                        "stringValue": "The file /work/app/lib/parse_items.rs has been updated."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "c380e9b8e96076b5",
+              "parentSpanId": "c558a5f5a5d60790",
+              "flags": 257,
+              "name": "claude_code.tool.execution",
+              "kind": 1,
+              "startTimeUnixNano": "1796353471291000000",
+              "endTimeUnixNano": "1796353471297000000"
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "48c9f127a7abce88",
+              "parentSpanId": "c487082aeee01883",
+              "flags": 257,
+              "name": "claude_code.llm_request",
+              "kind": 1,
+              "startTimeUnixNano": "1796353471301000000",
+              "endTimeUnixNano": "1796353472646000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01aR5w0wl7Zv1bdewn9Tg1b3"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "40"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "52"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "4857"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "102"
+                  }
+                },
+                {
+                  "key": "ttft_ms",
+                  "value": {
+                    "intValue": "645"
+                  }
+                },
+                {
+                  "key": "stop_reason",
+                  "value": {
+                    "stringValue": "end_turn"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "822bfd1acb935231bb6d959f3b8d5463",
+              "spanId": "c487082aeee01883",
+              "flags": 257,
+              "name": "claude_code.interaction",
+              "kind": 1,
+              "startTimeUnixNano": "1796353437881000000",
+              "endTimeUnixNano": "1796353472649000000",
+              "attributes": [
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "4b3db5b2-ed07-459c-aedc-b01136addb16"
+                  }
+                },
+                {
+                  "key": "prompt.id",
+                  "value": {
+                    "stringValue": "59d20e9d-271d-44fa-b3ec-0029a129ea35"
+                  }
+                },
+                {
+                  "key": "interaction.sequence",
+                  "value": {
+                    "intValue": "2"
+                  }
+                },
+                {
+                  "key": "user_prompt",
+                  "value": {
+                    "stringValue": "What about the support ticket?"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

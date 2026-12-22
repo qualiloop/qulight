@@ -1,0 +1,3 @@
+# Old-format data written by earlier builds: byte for byte, never converted.
+* binary
+*.txt text eol=lf

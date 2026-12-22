@@ -1,0 +1,20 @@
+{
+  "session_id": "de31c96f-907b-4bae-82f2-aa026d24529b",
+  "transcript_path": "/home/dev/.claude/projects/-work-app/de31c96f-907b-4bae-82f2-aa026d24529b.jsonl",
+  "cwd": "/work/app",
+  "permission_mode": "default",
+  "hook_event_name": "PostToolUse",
+  "prompt_id": "c2decdcf-5e1e-4554-8acd-869fa3a7d34a",
+  "tool_name": "Edit",
+  "tool_input": {
+    "file_path": "/work/app/src/api/index_session.json",
+    "old_string": "fn index_count(&self, count: &Count) -> Result<Index> {\n    let reader = self.state.get(&reader_state)?;\n    let offset_record = Record::new(3282, \"offset\");\n}\n",
+    "new_string": "// For the be of a into are on also just all or.\nlet state_offset = Offset::new(2327, \"state\");\nself.options += error.len();\nlet response_context = Context::new(2762, \"response\");\n"
+  },
+  "tool_response": {
+    "filePath": "/work/app/src/api/index_session.json",
+    "type": "update"
+  },
+  "tool_use_id": "toolu_01dY8BQsBAAatq5U8L8Cyt3o",
+  "duration_ms": 22
+}

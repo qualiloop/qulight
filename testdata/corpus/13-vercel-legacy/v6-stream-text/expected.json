@@ -1,0 +1,49 @@
+{
+  "source": "vercel-ai-v6",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": true,
+    "cache_read": true,
+    "cache_write": true,
+    "reasoning": true,
+    "cost": false,
+    "conversation_id": true,
+    "tools": true,
+    "failed_calls": true,
+    "tokens": true
+  },
+  "records": {
+    "spans": 4,
+    "log_records": 0,
+    "metric_points": 0,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": "47c12211-63ec-4b95-9111-0b5407efa118",
+      "traces": 2,
+      "llm_calls": 2,
+      "failed_llm_calls": 0,
+      "tool_calls": 0,
+      "failed_tool_calls": 0,
+      "agent_runs": 0,
+      "tokens": {
+        "input": 309,
+        "output": 139,
+        "cache_read": 0,
+        "cache_write": 0,
+        "reasoning": 0
+      },
+      "cost_usd": null,
+      "models": [
+        "claude-sonnet-4-5"
+      ],
+      "unique_messages": 5,
+      "message_sends": 6
+    }
+  ],
+  "notes": [
+    "Vercel AI SDK v6 streamText (also v7 LegacyOpenTelemetry): ai.streamText > ai.streamText.doStream + ai.toolCall; usage ai.usage.inputTokens (incl. cache), ai.usage.inputTokenDetails.cacheReadTokens / cacheWriteTokens; ai.stream.firstChunk event.",
+    "Root span repeats totals: sum usage from doStream spans only. Session id by convention in ai.telemetry.metadata.sessionId."
+  ]
+}

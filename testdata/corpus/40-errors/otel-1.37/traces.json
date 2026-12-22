@@ -1,0 +1,565 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "billing-bot"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          },
+          {
+            "key": "deployment.environment.name",
+            "value": {
+              "stringValue": "production"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "opentelemetry.instrumentation.anthropic_v2",
+            "version": "2.3b0"
+          },
+          "spans": [
+            {
+              "traceId": "a900d893ad8c3cb4ba1a7726825dfa61",
+              "spanId": "90f7034ff1585e29",
+              "parentSpanId": "3fc0c4ca8597b3d5",
+              "flags": 257,
+              "name": "chat claude-sonnet-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796515200000000000",
+              "endTimeUnixNano": "1796515200970000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "4096"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.2
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "9d1b3f6d-f856-458a-9561-1191a27eaecf"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are billing-bot, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Not this the region are response data read with query same shipping around be, you thanks a which tool as your.\\n2. Are you when test of are of how on store with version same budget in are load quick number then.\\n3. To of then as of state not a how report it or next the other token at it on.\\n4. Also task a only on server.\\n5. On the if more in your status.\\n6. The be that then to the task that number make to are would.\\n7. Like that quick or be a the tool, an all an thread an query you if please it to.\\n8. The read, payment use that to system the from.\\n9. A into same report error make from.\\n10. Of account for list body, valid token on here other.\\n11. Fast maybe failed have not it and session record it and more system not valid that by each large?\\n\\n# Retry\\n12. What the on also of field call what to clear would have a that build.\\n13. Receive it sure in issue, or of more window at.\\n14. Use failed verify the customer in need and will ensure parse be, around in from in of.\\n15. Cache of a to token more.\\n16. Plan from safe when config as not is is from the, they thread not there all?\\n17. An by what output stop build by the data what new there need, it new please safe create, new document.\\n18. In is under first they and current to there.\\n19. Value of customer price previous in region global have.\\n20. Local confirm or you in the table.\\n21. Over that for release which error it on exactly test.\\n22. Have usually use call be the storage.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Can you deploy the order?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"type\":\"function\",\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"type\":\"function\",\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"type\":\"function\",\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}]"
+                  }
+                },
+                {
+                  "key": "error.type",
+                  "value": {
+                    "stringValue": "rate_limit_error"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796515200970000000",
+                  "name": "exception",
+                  "attributes": [
+                    {
+                      "key": "exception.type",
+                      "value": {
+                        "stringValue": "rate_limit_error"
+                      }
+                    },
+                    {
+                      "key": "exception.message",
+                      "value": {
+                        "stringValue": "This request would exceed the rate limit for your organization. Please try again later."
+                      }
+                    },
+                    {
+                      "key": "exception.escaped",
+                      "value": {
+                        "boolValue": false
+                      }
+                    }
+                  ]
+                }
+              ],
+              "status": {
+                "message": "This request would exceed the rate limit for your organization. Please try again later.",
+                "code": 2
+              }
+            },
+            {
+              "traceId": "a900d893ad8c3cb4ba1a7726825dfa61",
+              "spanId": "46c3e72862efa259",
+              "parentSpanId": "3fc0c4ca8597b3d5",
+              "flags": 257,
+              "name": "chat claude-sonnet-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796515202944000000",
+              "endTimeUnixNano": "1796515203817000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "8192"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.7
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "9d1b3f6d-f856-458a-9561-1191a27eaecf"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01olOkboHwfwYA3aM6gIjjrq"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5-20250929"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_calls"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "547"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "14"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are billing-bot, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Not this the region are response data read with query same shipping around be, you thanks a which tool as your.\\n2. Are you when test of are of how on store with version same budget in are load quick number then.\\n3. To of then as of state not a how report it or next the other token at it on.\\n4. Also task a only on server.\\n5. On the if more in your status.\\n6. The be that then to the task that number make to are would.\\n7. Like that quick or be a the tool, an all an thread an query you if please it to.\\n8. The read, payment use that to system the from.\\n9. A into same report error make from.\\n10. Of account for list body, valid token on here other.\\n11. Fast maybe failed have not it and session record it and more system not valid that by each large?\\n\\n# Retry\\n12. What the on also of field call what to clear would have a that build.\\n13. Receive it sure in issue, or of more window at.\\n14. Use failed verify the customer in need and will ensure parse be, around in from in of.\\n15. Cache of a to token more.\\n16. Plan from safe when config as not is is from the, they thread not there all?\\n17. An by what output stop build by the data what new there need, it new please safe create, new document.\\n18. In is under first they and current to there.\\n19. Value of customer price previous in region global have.\\n20. Local confirm or you in the table.\\n21. Over that for release which error it on exactly test.\\n22. Have usually use call be the storage.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Can you deploy the order?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"toolu_01t4ho2qBWyk8xeuxf7PXIAu\",\"name\":\"lookup_order\",\"arguments\":{\"order_id\":\"A0000\"}}],\"finish_reason\":\"tool_calls\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"type\":\"function\",\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"type\":\"function\",\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"type\":\"function\",\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "a900d893ad8c3cb4ba1a7726825dfa61",
+              "spanId": "17f8ba1066706359",
+              "parentSpanId": "3fc0c4ca8597b3d5",
+              "flags": 257,
+              "name": "execute_tool lookup_order",
+              "kind": 1,
+              "startTimeUnixNano": "1796515203836000000",
+              "endTimeUnixNano": "1796515204192000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_tool"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.name",
+                  "value": {
+                    "stringValue": "lookup_order"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.type",
+                  "value": {
+                    "stringValue": "function"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01t4ho2qBWyk8xeuxf7PXIAu"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.description",
+                  "value": {
+                    "stringValue": "Look up an order by id."
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.arguments",
+                  "value": {
+                    "stringValue": "{\"order_id\":\"A0000\"}"
+                  }
+                },
+                {
+                  "key": "error.type",
+                  "value": {
+                    "stringValue": "ToolError"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796515204192000000",
+                  "name": "exception",
+                  "attributes": [
+                    {
+                      "key": "exception.type",
+                      "value": {
+                        "stringValue": "ToolError"
+                      }
+                    },
+                    {
+                      "key": "exception.message",
+                      "value": {
+                        "stringValue": "order A0000 not found"
+                      }
+                    },
+                    {
+                      "key": "exception.escaped",
+                      "value": {
+                        "boolValue": false
+                      }
+                    }
+                  ]
+                }
+              ],
+              "status": {
+                "message": "order A0000 not found",
+                "code": 2
+              }
+            },
+            {
+              "traceId": "a900d893ad8c3cb4ba1a7726825dfa61",
+              "spanId": "b8122d25a53be6b6",
+              "parentSpanId": "3fc0c4ca8597b3d5",
+              "flags": 257,
+              "name": "chat claude-sonnet-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796515204196000000",
+              "endTimeUnixNano": "1796515205314000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "4096"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "9d1b3f6d-f856-458a-9561-1191a27eaecf"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_011qpyHF47icxG0MVHCaDI8X"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5-20250929"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "582"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "14"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are billing-bot, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Not this the region are response data read with query same shipping around be, you thanks a which tool as your.\\n2. Are you when test of are of how on store with version same budget in are load quick number then.\\n3. To of then as of state not a how report it or next the other token at it on.\\n4. Also task a only on server.\\n5. On the if more in your status.\\n6. The be that then to the task that number make to are would.\\n7. Like that quick or be a the tool, an all an thread an query you if please it to.\\n8. The read, payment use that to system the from.\\n9. A into same report error make from.\\n10. Of account for list body, valid token on here other.\\n11. Fast maybe failed have not it and session record it and more system not valid that by each large?\\n\\n# Retry\\n12. What the on also of field call what to clear would have a that build.\\n13. Receive it sure in issue, or of more window at.\\n14. Use failed verify the customer in need and will ensure parse be, around in from in of.\\n15. Cache of a to token more.\\n16. Plan from safe when config as not is is from the, they thread not there all?\\n17. An by what output stop build by the data what new there need, it new please safe create, new document.\\n18. In is under first they and current to there.\\n19. Value of customer price previous in region global have.\\n20. Local confirm or you in the table.\\n21. Over that for release which error it on exactly test.\\n22. Have usually use call be the storage.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Can you deploy the order?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"toolu_01t4ho2qBWyk8xeuxf7PXIAu\",\"name\":\"lookup_order\",\"arguments\":{\"order_id\":\"A0000\"}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"toolu_01t4ho2qBWyk8xeuxf7PXIAu\",\"response\":\"Error: order A0000 not found\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"I could not find order A0000. Please check the number.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"type\":\"function\",\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"type\":\"function\",\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"type\":\"function\",\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "a900d893ad8c3cb4ba1a7726825dfa61",
+              "spanId": "3fc0c4ca8597b3d5",
+              "flags": 257,
+              "name": "invoke_agent support_agent",
+              "kind": 1,
+              "startTimeUnixNano": "1796515200000000000",
+              "endTimeUnixNano": "1796515205318000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "9d1b3f6d-f856-458a-9561-1191a27eaecf"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "1129"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "28"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

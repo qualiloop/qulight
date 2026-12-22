@@ -1,0 +1,15 @@
+/__pycache__/
+/venv/
+/corpus.tsv
+/expected.txt
+/raw/
+*.tmp
+*.env
+/upstream.yml
+/local.yml
+/pinned.yml
+/lf-columns
+/lf-tables
+/measurement.finished
+/stack-names
+/tempo-proof.json

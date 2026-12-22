@@ -1,0 +1,24 @@
+== 2026-12-16T20:24:01 build=before run=1 repeat=100 sent={"requests": 25900, "failed": 0, "bytes": 212915900, "seconds": 135.51, "req_per_s": 191.1} replay_s=136 seal_wait_s=60 spans=65000 store_kib=3768 hwm_kib=20132 err_lines=0
+traces p50 8.0 max 9.5 ms
+sessions p50 2.6 max 2.7 ms
+usage_day_model p50 2.3 max 2.4 ms
+errors p50 7.0 max 7.2 ms
+hwm_after_queries_kib=20132
+== 2026-12-16T20:27:39 build=after run=1 repeat=100 sent={"requests": 25900, "failed": 0, "bytes": 212915900, "seconds": 135.25, "req_per_s": 191.5} replay_s=136 seal_wait_s=60 spans=65000 store_kib=3776 hwm_kib=20132 err_lines=0
+traces p50 8.5 max 9.4 ms
+sessions p50 2.6 max 2.7 ms
+usage_day_model p50 2.4 max 2.5 ms
+errors p50 6.9 max 7.2 ms
+hwm_after_queries_kib=20132
+== 2026-12-16T20:31:18 build=after run=2 repeat=100 sent={"requests": 25900, "failed": 0, "bytes": 212915900, "seconds": 135.31, "req_per_s": 191.4} replay_s=136 seal_wait_s=60 spans=65000 store_kib=3784 hwm_kib=20176 err_lines=0
+traces p50 8.1 max 8.4 ms
+sessions p50 2.6 max 2.8 ms
+usage_day_model p50 2.3 max 2.5 ms
+errors p50 7.0 max 7.3 ms
+hwm_after_queries_kib=20176
+== 2026-12-16T20:34:56 build=before run=2 repeat=100 sent={"requests": 25900, "failed": 0, "bytes": 212915900, "seconds": 135.4, "req_per_s": 191.3} replay_s=136 seal_wait_s=60 spans=65000 store_kib=3772 hwm_kib=19996 err_lines=0
+traces p50 8.1 max 8.5 ms
+sessions p50 2.5 max 2.7 ms
+usage_day_model p50 2.4 max 2.6 ms
+errors p50 7.1 max 7.5 ms
+hwm_after_queries_kib=19996

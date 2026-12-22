@@ -1,0 +1,15 @@
+== jaeger: start
+{"step":"start","stack":"jaeger","ready_secs":0.4,"containers":1}
+== jaeger: settle 120 s, idle 60 s
+{"step":"idle","stack":"jaeger","memory":{"samples": 30, "total": {"mean_mib": 13.0, "peak_mib": 13.9}, "total_cpu_pct": {"mean": 0.1, "peak": 0.6}, "containers": {"plcmp-jaeger": {"mean_mib": 13.0, "peak_mib": 13.9, "cpu_mean_pct": 0.1}}}}
+== jaeger: send 100000 spans at 500/s
+{"step":"load","stack":"jaeger","send":{"step":"send","label":"jaeger","proto":"http","conns":4,"rate_target_spans_per_s":500.0,"requests_ok":21577,"requests_retried_429_503":0,"requests_failed":0,"first_failure":null,"span_equivalents":100003,"bytes":408468156,"secs":199.96,"spans_per_s":500.0,"mb_per_s":2.04,"latency":{"n":21577,"p50_ms":0.42,"p95_ms":0.66,"p99_ms":0.91,"max_ms":6.275487},"memory":null,"feed":{"source":"generated","stopped_early":true}},"stored_count":100004,"drain_secs":0.5,"memory":{"samples": 129, "total": {"mean_mib": 483.2, "peak_mib": 782.4}, "total_cpu_pct": {"mean": 2.5, "peak": 16.9}, "containers": {"plcmp-jaeger": {"mean_mib": 483.2, "peak_mib": 782.4, "cpu_mean_pct": 2.5}}}}
+== jaeger: idle after load
+{"step":"after","stack":"jaeger","memory":{"samples": 30, "total": {"mean_mib": 773.1, "peak_mib": 782.4}, "total_cpu_pct": {"mean": 0.1, "peak": 0.2}, "containers": {"plcmp-jaeger": {"mean_mib": 773.1, "peak_mib": 782.4, "cpu_mean_pct": 0.1}}}}
+== jaeger: disk
+{"step":"disk_after_drain","stack":"jaeger","volumes":{},"subdirs":{},"storage":null,"count":100004}
+== jaeger: wait 900 s, then disk again
+{"step":"late","stack":"jaeger","waited_secs":902,"memory":{"samples": 446, "total": {"mean_mib": 661.7, "peak_mib": 697.9}, "total_cpu_pct": {"mean": 0.2, "peak": 10.3}, "containers": {"plcmp-jaeger": {"mean_mib": 661.7, "peak_mib": 697.9, "cpu_mean_pct": 0.2}}}}
+{"step":"disk_detail","stack":"jaeger","subdirs":{},"storage":null}
+{"step":"disk","count":100004,"stack":"jaeger","volumes":{},"volumes_allocated":{},"clickhouse_tables":null,"tempo_metrics":null}
+== jaeger: done, /home/ubuntu/qulight-bench/results-ec2/jaeger-2.json

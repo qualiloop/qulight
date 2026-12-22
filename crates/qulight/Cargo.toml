@@ -1,0 +1,45 @@
+[package]
+name = "qulight"
+description = "Qulight Observability: lightweight LLM and AI agent tracing in one binary"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "qulight"
+path = "src/main.rs"
+
+[features]
+default = ["parquet", "s3", "ui"]
+# Parquet export in the query API. Off with --no-default-features.
+parquet = ["qulight-ingest/parquet"]
+# Tiering of sealed days to S3, R2 or MinIO.
+s3 = ["qulight-ingest/s3"]
+# The built-in web UI at /.
+ui = ["qulight-ingest/ui"]
+
+[dependencies]
+flate2.workspace = true
+ring = "0.17"
+semver = "1"
+serde_json.workspace = true
+tempfile.workspace = true
+ureq = { version = "3", default-features = false, features = ["rustls-no-provider", "platform-verifier"] }
+qulight-agent.workspace = true
+qulight-hook.workspace = true
+qulight-import.workspace = true
+qulight-ingest = { workspace = true, default-features = false }
+
+# `qulight service run` on Windows: let go of the console Task Scheduler opens and send the
+# output to the log file. Already in the build through tokio and qulight-wal.
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_Console"] }
+
+[dev-dependencies]
+qulight-wal.workspace = true
+
+[lints]
+workspace = true

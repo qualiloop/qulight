@@ -1,0 +1,18 @@
+{
+  "conversation_id": "d26d42a8-6aa8-48c5-820a-e80781b5e05a",
+  "generation_id": "2805bf01-3888-4221-8362-31b572590e4b",
+  "model": "claude-sonnet-4-5-thinking",
+  "model_id": "claude-sonnet-4-5",
+  "hook_event_name": "subagentStart",
+  "cursor_version": "3.1.0",
+  "workspace_roots": [
+    "/work/app"
+  ],
+  "user_email": "user_3yEEHlzR@example.com",
+  "transcript_path": "/home/dev/.cursor/projects/work-app/agent-transcripts/d26d42a8-6aa8-48c5-820a-e80781b5e05a.txt",
+  "subagent_id": "a1519da51b43617df",
+  "subagent_type": "explore",
+  "parent_conversation_id": "d26d42a8-6aa8-48c5-820a-e80781b5e05a",
+  "tool_call_id": "toolu_0120VMaZCbKcHz67TACErME1",
+  "subagent_model": "claude-sonnet-4-5"
+}

@@ -1,0 +1,50 @@
+{
+  "source": "pydantic-ai",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": true,
+    "cache_read": true,
+    "cache_write": true,
+    "reasoning": true,
+    "cost": true,
+    "conversation_id": true,
+    "tools": true,
+    "failed_calls": true,
+    "tokens": true
+  },
+  "records": {
+    "spans": 8,
+    "log_records": 0,
+    "metric_points": 3,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": "08dd05c4-7edd-453b-b480-f46187bfe888",
+      "traces": 1,
+      "llm_calls": 4,
+      "failed_llm_calls": 0,
+      "tool_calls": 2,
+      "failed_tool_calls": 0,
+      "agent_runs": 2,
+      "tokens": {
+        "input": 1522,
+        "output": 145,
+        "cache_read": 0,
+        "cache_write": 0,
+        "reasoning": 0
+      },
+      "cost_usd": 0.0033525,
+      "models": [
+        "gpt-4.1"
+      ],
+      "unique_messages": 10,
+      "message_sends": 12
+    }
+  ],
+  "notes": [
+    "Pydantic AI 2.x (instrumentation version 5): invoke_agent {name} > chat {model} + execute_tool {tool}; sub-agents nest under execute_tool with their own gen_ai.conversation.id and pydantic_ai.root_conversation_id.",
+    "Agent spans carry gen_ai.aggregated_usage.* for their own run: sum tokens from chat spans only.",
+    "operation.cost (USD) on chat spans; gen_ai.usage.details.* never repeats a first-class key except the back-compat cache_*_tokens."
+  ]
+}

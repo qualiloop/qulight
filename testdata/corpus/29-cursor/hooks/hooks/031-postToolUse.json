@@ -1,0 +1,22 @@
+{
+  "conversation_id": "d26d42a8-6aa8-48c5-820a-e80781b5e05a",
+  "generation_id": "10466ad2-b293-4494-8bec-249c36e7c5ed",
+  "model": "claude-sonnet-4-5-thinking",
+  "model_id": "claude-sonnet-4-5",
+  "hook_event_name": "postToolUse",
+  "cursor_version": "3.1.0",
+  "workspace_roots": [
+    "/work/app"
+  ],
+  "user_email": "user_3yEEHlzR@example.com",
+  "transcript_path": "/home/dev/.cursor/projects/work-app/agent-transcripts/d26d42a8-6aa8-48c5-820a-e80781b5e05a.txt",
+  "tool_name": "Grep",
+  "tool_input": {
+    "pattern": "fn parse",
+    "path": "src"
+  },
+  "tool_output": "{\"output\":\"/work/app/pkg/server/record_session.ts:585:And so as you, when through write.\\n/work/app/app/offset_context.tsx:794:Reason not question please in slow the and to thanks can.\\n/work/app/src/order_writer.ts:643:At an context, is it be?\\n/work/app/pkg/server/error_total.py:120:Of often parse, list of a default to have of with small and one this.\\n/work/app/pkg/server/count_state.go:124:Report the change are not this against public or it in just not body but the.\\n/work/app/src/core/response_writer.ts:716:Field we your by or that just should with have?\\n/work/app/src/result_response.toml:366:Also there without, after build one task when is.\\n/work/app/src/api/builder_limit.go:400:That list that measure or batch file at in by can with.\\n/work/app/tests/error_options.md:463:Build to, test against have of, step of address the estimate.\\n/work/app/src/client_parse.ts:561:Use with through only review answer branch first have thread which.\\n/work/app/pkg/server/state_response.tsx:744:Record model that document and, when is user to an or previous and.\\n/work/app/src/handler_state.toml:769:Or would, can the the body by client or page query, client a budget we or goal would for then write.\\n/work/app/lib/count_total.ts:22:In and from but reason error the, the config stream by a with and a you.\\n/work/app/tests/record_handler.tsx:547:Section for first around clear large.\\n/work/app/app/payload_offset.tsx:325:Retry output between have thanks with be.\\n/work/app/app/payload_context.ts:589:More should early storage prompt budget a about so then previous handle the as.\\n/work/app/src/api/buffer_reader.tsx:207:It only only the at with test in, timeout there system fix be slow, if is change is section a sure.\\n/work/app/lib/token_client.tsx:105:One the in on it page function also often it one create price.\\n/work/app/src/writer_user.go:9:Request in simple release for load that, if, because it input a maybe, which into in what with need use.\"}",
+  "tool_use_id": "toolu_01jbLT2FCQFDm8Ehp2Gkj4jU",
+  "duration": 675,
+  "cwd": "/work/app"
+}

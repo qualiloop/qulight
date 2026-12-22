@@ -1,0 +1,49 @@
+{
+  "source": "logfire-anthropic-v2",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": true,
+    "cache_read": true,
+    "cache_write": true,
+    "reasoning": false,
+    "cost": true,
+    "conversation_id": false,
+    "tools": false,
+    "failed_calls": true,
+    "tokens": true
+  },
+  "records": {
+    "spans": 3,
+    "log_records": 0,
+    "metric_points": 0,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": null,
+      "traces": 1,
+      "llm_calls": 3,
+      "failed_llm_calls": 0,
+      "tool_calls": null,
+      "failed_tool_calls": null,
+      "agent_runs": 1,
+      "tokens": {
+        "input": 1321,
+        "output": 127,
+        "cache_read": 0,
+        "cache_write": 0,
+        "reasoning": null
+      },
+      "cost_usd": 0.005868,
+      "models": [
+        "claude-sonnet-4-5"
+      ],
+      "unique_messages": 8,
+      "message_sends": 14
+    }
+  ],
+  "notes": [
+    "Logfire instrument_anthropic version 2: GenAI attributes as JSON strings, gen_ai.usage.input_tokens normalised to include cache, gen_ai.usage.raw keeps the Anthropic usage object, operation.cost in USD.",
+    "Span name is the unformatted message template; logfire.json_schema lists JSON-encoded attributes. Scope name logfire.anthropic is UNVERIFIED."
+  ]
+}

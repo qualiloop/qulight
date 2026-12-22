@@ -1,0 +1,50 @@
+{
+  "source": "vercel-ai-v7",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": true,
+    "cache_read": true,
+    "cache_write": true,
+    "reasoning": false,
+    "cost": false,
+    "conversation_id": false,
+    "tools": true,
+    "failed_calls": true,
+    "tokens": true
+  },
+  "records": {
+    "spans": 9,
+    "log_records": 0,
+    "metric_points": 1,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": null,
+      "traces": 1,
+      "llm_calls": 3,
+      "failed_llm_calls": 0,
+      "tool_calls": 2,
+      "failed_tool_calls": 0,
+      "agent_runs": 1,
+      "tokens": {
+        "input": 834,
+        "output": 186,
+        "cache_read": 0,
+        "cache_write": 0,
+        "reasoning": null
+      },
+      "cost_usd": null,
+      "models": [
+        "gpt-4.1"
+      ],
+      "unique_messages": 7,
+      "message_sends": 12
+    }
+  ],
+  "notes": [
+    "Vercel AI SDK v7 @ai-sdk/otel OpenTelemetry: invoke_agent {modelId} > step {n} (gen_ai.operation.name=agent_step) > chat {modelId} + execute_tool {toolName}; tracer name ai, meter gen_ai.",
+    "invoke_agent repeats the summed usage of its chat spans: sum tokens from chat spans only.",
+    "No session or conversation id in the v7 format. Cache write key is gen_ai.usage.cache_creation.input_tokens."
+  ]
+}

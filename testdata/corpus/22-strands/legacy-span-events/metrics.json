@@ -1,0 +1,304 @@
+{
+  "resourceMetrics": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "strands-agents"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          }
+        ]
+      },
+      "scopeMetrics": [
+        {
+          "scope": {
+            "name": "strands-agents",
+            "version": "1.12.0"
+          },
+          "metrics": [
+            {
+              "name": "strands.event_loop.cycle_count",
+              "unit": "Count",
+              "sum": {
+                "dataPoints": [
+                  {
+                    "startTimeUnixNano": "1796320800000000000",
+                    "timeUnixNano": "1796320805774000000",
+                    "asInt": "3"
+                  }
+                ],
+                "aggregationTemporality": 2,
+                "isMonotonic": true
+              }
+            },
+            {
+              "name": "strands.tool.call_count",
+              "unit": "Count",
+              "sum": {
+                "dataPoints": [
+                  {
+                    "startTimeUnixNano": "1796320800000000000",
+                    "timeUnixNano": "1796320805774000000",
+                    "asInt": "1"
+                  }
+                ],
+                "aggregationTemporality": 2,
+                "isMonotonic": true
+              }
+            },
+            {
+              "name": "strands.tool.success_count",
+              "unit": "Count",
+              "sum": {
+                "dataPoints": [
+                  {
+                    "startTimeUnixNano": "1796320800000000000",
+                    "timeUnixNano": "1796320805774000000",
+                    "asInt": "1"
+                  }
+                ],
+                "aggregationTemporality": 2,
+                "isMonotonic": true
+              }
+            },
+            {
+              "name": "strands.tool.error_count",
+              "unit": "Count",
+              "sum": {
+                "dataPoints": [
+                  {
+                    "startTimeUnixNano": "1796320800000000000",
+                    "timeUnixNano": "1796320805774000000",
+                    "asInt": "0"
+                  }
+                ],
+                "aggregationTemporality": 2,
+                "isMonotonic": true
+              }
+            },
+            {
+              "name": "strands.event_loop.input.tokens",
+              "unit": "token",
+              "histogram": {
+                "dataPoints": [
+                  {
+                    "startTimeUnixNano": "1796320800000000000",
+                    "timeUnixNano": "1796320805774000000",
+                    "count": "3",
+                    "sum": 1058.0,
+                    "bucketCounts": [
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "3",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ],
+                    "explicitBounds": [
+                      1.0,
+                      4.0,
+                      16.0,
+                      64.0,
+                      256.0,
+                      1024.0,
+                      4096.0,
+                      16384.0,
+                      65536.0,
+                      262144.0,
+                      1048576.0,
+                      4194304.0,
+                      16777216.0,
+                      67108864.0
+                    ],
+                    "min": 315.0,
+                    "max": 397.0
+                  }
+                ],
+                "aggregationTemporality": 2
+              }
+            },
+            {
+              "name": "strands.event_loop.output.tokens",
+              "unit": "token",
+              "histogram": {
+                "dataPoints": [
+                  {
+                    "startTimeUnixNano": "1796320800000000000",
+                    "timeUnixNano": "1796320805774000000",
+                    "count": "3",
+                    "sum": 70.0,
+                    "bucketCounts": [
+                      "0",
+                      "0",
+                      "2",
+                      "1",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ],
+                    "explicitBounds": [
+                      1.0,
+                      4.0,
+                      16.0,
+                      64.0,
+                      256.0,
+                      1024.0,
+                      4096.0,
+                      16384.0,
+                      65536.0,
+                      262144.0,
+                      1048576.0,
+                      4194304.0,
+                      16777216.0,
+                      67108864.0
+                    ],
+                    "min": 12.0,
+                    "max": 43.0
+                  }
+                ],
+                "aggregationTemporality": 2
+              }
+            },
+            {
+              "name": "strands.event_loop.cache_read.input.tokens",
+              "unit": "token",
+              "histogram": {
+                "dataPoints": [
+                  {
+                    "startTimeUnixNano": "1796320800000000000",
+                    "timeUnixNano": "1796320805774000000",
+                    "count": "3",
+                    "sum": 0.0,
+                    "bucketCounts": [
+                      "3",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ],
+                    "explicitBounds": [
+                      1.0,
+                      4.0,
+                      16.0,
+                      64.0,
+                      256.0,
+                      1024.0,
+                      4096.0,
+                      16384.0,
+                      65536.0,
+                      262144.0,
+                      1048576.0,
+                      4194304.0,
+                      16777216.0,
+                      67108864.0
+                    ],
+                    "min": 0.0,
+                    "max": 0.0
+                  }
+                ],
+                "aggregationTemporality": 2
+              }
+            },
+            {
+              "name": "strands.event_loop.cache_write.input.tokens",
+              "unit": "token",
+              "histogram": {
+                "dataPoints": [
+                  {
+                    "startTimeUnixNano": "1796320800000000000",
+                    "timeUnixNano": "1796320805774000000",
+                    "count": "3",
+                    "sum": 0.0,
+                    "bucketCounts": [
+                      "3",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0",
+                      "0"
+                    ],
+                    "explicitBounds": [
+                      1.0,
+                      4.0,
+                      16.0,
+                      64.0,
+                      256.0,
+                      1024.0,
+                      4096.0,
+                      16384.0,
+                      65536.0,
+                      262144.0,
+                      1048576.0,
+                      4194304.0,
+                      16777216.0,
+                      67108864.0
+                    ],
+                    "min": 0.0,
+                    "max": 0.0
+                  }
+                ],
+                "aggregationTemporality": 2
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

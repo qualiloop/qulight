@@ -1,0 +1,24 @@
+# Keep the build context small: sources and the lock file only.
+target/
+# Benchmarks are not part of the image build.
+bench/
+data/
+# Corpus fixtures (about 12 MB) are only used by tests; the image build compiles the
+# binary and never reads them.
+testdata/
+.git/
+.github/
+.claude/
+.toolchain/
+.idea/
+.vscode/
+*.wal
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.*
+# dist/ holds prebuilt binaries for `--build-arg BINARY=prebuilt`; only those two are needed.
+dist/*
+!dist/linux-amd64/qulight
+!dist/linux-arm64/qulight

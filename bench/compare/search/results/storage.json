@@ -1,0 +1,32 @@
+{
+  "qulight": {
+    "tool": "Qulight",
+    "version": "f1c033b",
+    "disk_kib": 925940,
+    "storage_scope": "Full data directory including the compact search index."
+  },
+  "phoenix": {
+    "tool": "Arize Phoenix",
+    "version": "23.2.0",
+    "disk_kib": 6696028,
+    "storage_scope": "Complete SQLite working volume including indexes."
+  },
+  "langfuse": {
+    "tool": "Langfuse",
+    "version": "4.101.0",
+    "disk_kib": "",
+    "storage_scope": "Seven containers. We populated ClickHouse directly and omitted raw object uploads. Database logs and system data are included in the allocated volume total."
+  },
+  "tempo": {
+    "tool": "Grafana Tempo",
+    "version": "3.0.0",
+    "disk_kib": 1140780,
+    "storage_scope": "The full local volume, after the temporary live block copies disappeared. This process also performed the OTLP load."
+  },
+  "openobserve": {
+    "tool": "OpenObserve",
+    "version": "1.2.0",
+    "disk_kib": 1425956,
+    "storage_scope": "Full local volume after restart, before the first fragment search. The volume grew to 1,398.64 MiB after the queries."
+  }
+}

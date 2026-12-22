@@ -1,0 +1,13 @@
+{
+  "session_id": "de31c96f-907b-4bae-82f2-aa026d24529b",
+  "transcript_path": "/home/dev/.claude/projects/-work-app/de31c96f-907b-4bae-82f2-aa026d24529b.jsonl",
+  "cwd": "/work/app",
+  "permission_mode": "default",
+  "hook_event_name": "PreToolUse",
+  "prompt_id": "a5c05a34-7088-4f12-8255-233b5893be97",
+  "tool_name": "Read",
+  "tool_input": {
+    "file_path": "/work/app/src/api/client_order.py"
+  },
+  "tool_use_id": "toolu_01nGzTJq4OThFWlcg93guQe9"
+}

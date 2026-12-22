@@ -1,0 +1,595 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "adk-app"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "gcp.vertex.agent",
+            "version": "2.1.0"
+          },
+          "spans": [
+            {
+              "traceId": "0e18609fa916239b7fa8588b796647a9",
+              "spanId": "39a4a7845951e685",
+              "parentSpanId": "b4b61b20f81b5efd",
+              "flags": 257,
+              "name": "generate_content gemini-2.5-flash",
+              "kind": 1,
+              "startTimeUnixNano": "1796299200063000000",
+              "endTimeUnixNano": "1796299201013000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "generate_content"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gemini-2.5-flash"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "1024"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "triage"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "5395f37a-111c-4fab-afa8-2dd7000a5f2f"
+                  }
+                },
+                {
+                  "key": "gcp.vertex.agent.invocation_id",
+                  "value": {
+                    "stringValue": "e-dc20c59cf1a94363"
+                  }
+                },
+                {
+                  "key": "gcp.vertex.agent.event_id",
+                  "value": {
+                    "stringValue": "55f21b2f"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "gcp.gemini"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gemini-2.5-flash"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "312"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "12"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are triage, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Message value issue retry and the and in just order will system goal.\\n2. For slow have in to cluster data commit stream other with request string a large.\\n3. Event large on in would and on.\\n4. Receive the from type on for not not.\\n5. About event as they system at and, the one version should, are during a.\\n6. Storage these fast start some in file your a result stop.\\n7. In storage check that tool status again a client in.\\n8. Save also list until it local time shipping and which page into, you if, use schema.\\n9. Message the during each order in same and body an.\\n10. This to latency test order, document, state from, agent service are they response because as on it record a in.\\n11. Or value commit model and already request.\\n\\n# That\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"I need to migrate our log query before Friday. Where do I start? Input to on prompt, all, in, to branch about describe result thread, it in table are. Output can all a, at, config that error number after. That city we server be usually? Quick data at payment that prompt that, not new handle just that report and, can limit after. Can by of an not private they budget the can address the make be value.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"adk-1c0504bc-8287-4f6e-8b25-bc75d3b5fedf\",\"name\":\"transfer_to_researcher\",\"arguments\":{}}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "0e18609fa916239b7fa8588b796647a9",
+              "spanId": "b4b61b20f81b5efd",
+              "parentSpanId": "88c0900140717a96",
+              "flags": 257,
+              "name": "invoke_agent triage",
+              "kind": 1,
+              "startTimeUnixNano": "1796299200063000000",
+              "endTimeUnixNano": "1796299201030000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "triage"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.description",
+                  "value": {
+                    "stringValue": "Handles triage requests"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "5395f37a-111c-4fab-afa8-2dd7000a5f2f"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "0e18609fa916239b7fa8588b796647a9",
+              "spanId": "14e5a6e37e943d26",
+              "parentSpanId": "b4b61b20f81b5efd",
+              "flags": 257,
+              "name": "execute_tool transfer_to_agent",
+              "kind": 1,
+              "startTimeUnixNano": "1796299201030000000",
+              "endTimeUnixNano": "1796299201031000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_tool"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.name",
+                  "value": {
+                    "stringValue": "transfer_to_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.type",
+                  "value": {
+                    "stringValue": "FunctionTool"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "triage"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.arguments",
+                  "value": {
+                    "stringValue": "{\"agent_name\":\"researcher\"}"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "0e18609fa916239b7fa8588b796647a9",
+              "spanId": "5bf3bfa2ea37796f",
+              "parentSpanId": "2f5f81b609ab73b2",
+              "flags": 257,
+              "name": "generate_content gemini-2.5-flash",
+              "kind": 1,
+              "startTimeUnixNano": "1796299201030000000",
+              "endTimeUnixNano": "1796299202150000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "generate_content"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gemini-2.5-flash"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "4096"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "5395f37a-111c-4fab-afa8-2dd7000a5f2f"
+                  }
+                },
+                {
+                  "key": "gcp.vertex.agent.invocation_id",
+                  "value": {
+                    "stringValue": "e-dc20c59cf1a94363"
+                  }
+                },
+                {
+                  "key": "gcp.vertex.agent.event_id",
+                  "value": {
+                    "stringValue": "13703c99"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "gcp.gemini"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gemini-2.5-flash"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "343"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "45"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are researcher, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Price config, pending or user update close same result after, to are pending from input chunk to.\\n2. Of on version cache one, would file event slow what a data and for is a on by a make.\\n3. Ensure you can they are change still at from just number for.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"I need to migrate our log query before Friday. Where do I start? Input to on prompt, all, in, to branch about describe result thread, it in table are. Output can all a, at, config that error number after. That city we server be usually? Quick data at payment that prompt that, not new handle just that report and, can limit after. Can by of an not private they budget the can address the make be value.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"adk-f5507bc0-b7e6-4986-b5a8-3cf4593dc3ad\",\"name\":\"search_docs\",\"arguments\":{\"query\":\"While account agent this to, weather a commit for within are stream nearly test with result but change report the be is.\",\"top_k\":3}}],\"finish_reason\":\"stop\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"type\":\"function\",\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"type\":\"function\",\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"type\":\"function\",\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "0e18609fa916239b7fa8588b796647a9",
+              "spanId": "7667bf12605852ea",
+              "parentSpanId": "2f5f81b609ab73b2",
+              "flags": 257,
+              "name": "execute_tool search_docs",
+              "kind": 1,
+              "startTimeUnixNano": "1796299202161000000",
+              "endTimeUnixNano": "1796299203248000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_tool"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.name",
+                  "value": {
+                    "stringValue": "search_docs"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.description",
+                  "value": {
+                    "stringValue": "Search the knowledge base."
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.type",
+                  "value": {
+                    "stringValue": "FunctionTool"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "adk-f5507bc0-b7e6-4986-b5a8-3cf4593dc3ad"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                },
+                {
+                  "key": "gcp.vertex.agent.event_id",
+                  "value": {
+                    "stringValue": "1fa4bd8e"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.arguments",
+                  "value": {
+                    "stringValue": "{\"query\":\"While account agent this to, weather a commit for within are stream nearly test with result but change report the be is.\",\"top_k\":3}"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.result",
+                  "value": {
+                    "stringValue": "{\"result\":[{\"id\":\"doc-6921\",\"score\":0.9,\"text\":\"Status for the against which there on from. Or a you then budget these your the wrong invoice on from more without of check is will like. For query list make of we if have are from thanks run as function file there on will change. For in have a all of. List and, that issue while for as system output branch from how that time during or will. To step so request an error, at memory for have or in user build plan. The close would a forecast, this order return result are not can for should quick.\"},{\"id\":\"doc-6625\",\"score\":0.83,\"text\":\"Is create for cache is, fix as it the your be to. You in, be it and stream answer use weather next that, ensure quick query in these. Pending check as as token will describe batch the result to event the fix at missing? The is global you to request.\"},{\"id\":\"doc-1955\",\"score\":0.76,\"text\":\"The valid when account that around often the please.\\n\\nBudget if number model then plan an from next to as next goal table the great to. In be, maybe with when the customer cache be and time? A parse a of ensure late function after before as by is and schema. The pending early return with fast that at tool also.\\n\\nSafe same list user it call make to then a which.\\n\\nWill a order can the only. Still if into if about in.\\n\\nSo as, page order so to by cache tool the timeout not in need explain region or with.\\n\\nInstead have other, user with and at.\"},{\"id\":\"doc-3150\",\"score\":0.69,\"text\":\"Input for we for first there model in, of into file without on like sure that can with large table latency? For your sure thread some there large in input an. We time make that only will message compare nearly test is all order of be tool previous by, token also. A are system the, the is fix your as, close before header the would invoice be that with for an.\\n\\nDefault a not query cache this question on to like.\\n\\nIt an from can a customer page under index one use that that would from all as on. Not which or is have of test question status. Close at maybe model with return we of function so account model list and for release summary.\\n\\nSo if data and a exactly and with through to of often and to weather fast.\"}]}"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "0e18609fa916239b7fa8588b796647a9",
+              "spanId": "aad2556265455912",
+              "parentSpanId": "2f5f81b609ab73b2",
+              "flags": 257,
+              "name": "generate_content gemini-2.5-flash",
+              "kind": 1,
+              "startTimeUnixNano": "1796299203257000000",
+              "endTimeUnixNano": "1796299203988000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "generate_content"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gemini-2.5-flash"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "4096"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "5395f37a-111c-4fab-afa8-2dd7000a5f2f"
+                  }
+                },
+                {
+                  "key": "gcp.vertex.agent.invocation_id",
+                  "value": {
+                    "stringValue": "e-dc20c59cf1a94363"
+                  }
+                },
+                {
+                  "key": "gcp.vertex.agent.event_id",
+                  "value": {
+                    "stringValue": "c026e66a"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "gcp.gemini"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gemini-2.5-flash"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "948"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "16"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are researcher, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Price config, pending or user update close same result after, to are pending from input chunk to.\\n2. Of on version cache one, would file event slow what a data and for is a on by a make.\\n3. Ensure you can they are change still at from just number for.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"I need to migrate our log query before Friday. Where do I start? Input to on prompt, all, in, to branch about describe result thread, it in table are. Output can all a, at, config that error number after. That city we server be usually? Quick data at payment that prompt that, not new handle just that report and, can limit after. Can by of an not private they budget the can address the make be value.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"adk-f5507bc0-b7e6-4986-b5a8-3cf4593dc3ad\",\"name\":\"search_docs\",\"arguments\":{\"query\":\"While account agent this to, weather a commit for within are stream nearly test with result but change report the be is.\",\"top_k\":3}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"adk-f5507bc0-b7e6-4986-b5a8-3cf4593dc3ad\",\"response\":[{\"id\":\"doc-6921\",\"score\":0.9,\"text\":\"Status for the against which there on from. Or a you then budget these your the wrong invoice on from more without of check is will like. For query list make of we if have are from thanks run as function file there on will change. For in have a all of. List and, that issue while for as system output branch from how that time during or will. To step so request an error, at memory for have or in user build plan. The close would a forecast, this order return result are not can for should quick.\"},{\"id\":\"doc-6625\",\"score\":0.83,\"text\":\"Is create for cache is, fix as it the your be to. You in, be it and stream answer use weather next that, ensure quick query in these. Pending check as as token will describe batch the result to event the fix at missing? The is global you to request.\"},{\"id\":\"doc-1955\",\"score\":0.76,\"text\":\"The valid when account that around often the please.\\n\\nBudget if number model then plan an from next to as next goal table the great to. In be, maybe with when the customer cache be and time? A parse a of ensure late function after before as by is and schema. The pending early return with fast that at tool also.\\n\\nSafe same list user it call make to then a which.\\n\\nWill a order can the only. Still if into if about in.\\n\\nSo as, page order so to by cache tool the timeout not in need explain region or with.\\n\\nInstead have other, user with and at.\"},{\"id\":\"doc-3150\",\"score\":0.69,\"text\":\"Input for we for first there model in, of into file without on like sure that can with large table latency? For your sure thread some there large in input an. We time make that only will message compare nearly test is all order of be tool previous by, token also. A are system the, the is fix your as, close before header the would invoice be that with for an.\\n\\nDefault a not query cache this question on to like.\\n\\nIt an from can a customer page under index one use that that would from all as on. Not which or is have of test question status. Close at maybe model with return we of function so account model list and for release summary.\\n\\nSo if data and a exactly and with through to of often and to weather fast.\"}]}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Local and should we system a or all we need the, because about.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"type\":\"function\",\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"type\":\"function\",\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"type\":\"function\",\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "0e18609fa916239b7fa8588b796647a9",
+              "spanId": "88c0900140717a96",
+              "flags": 257,
+              "name": "invoke_workflow triage_workflow",
+              "kind": 1,
+              "startTimeUnixNano": "1796299200000000000",
+              "endTimeUnixNano": "1796299204009000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_workflow"
+                  }
+                },
+                {
+                  "key": "gen_ai.workflow.name",
+                  "value": {
+                    "stringValue": "triage_workflow"
+                  }
+                },
+                {
+                  "key": "gen_ai.workflow.nested",
+                  "value": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "5395f37a-111c-4fab-afa8-2dd7000a5f2f"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "0e18609fa916239b7fa8588b796647a9",
+              "spanId": "2f5f81b609ab73b2",
+              "parentSpanId": "88c0900140717a96",
+              "flags": 257,
+              "name": "invoke_agent researcher",
+              "kind": 1,
+              "startTimeUnixNano": "1796299201030000000",
+              "endTimeUnixNano": "1796299204009000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.description",
+                  "value": {
+                    "stringValue": "Handles researcher requests"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "5395f37a-111c-4fab-afa8-2dd7000a5f2f"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

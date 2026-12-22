@@ -1,0 +1,31 @@
+[package]
+name = "qulight-api"
+description = "Qulight Observability: query and export API (traces, sessions, usage, OTLP JSON, JSONL and Parquet export, a Langfuse-compatible read subset)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[features]
+default = ["parquet"]
+# Parquet export through a small built-in writer (no arrow). Turn it off with --no-default-features to drop it.
+parquet = []
+
+[dependencies]
+qulight-store.workspace = true
+blake3.workspace = true
+bytes.workspace = true
+regex-lite.workspace = true
+serde_json.workspace = true
+tokio = { workspace = true, features = ["rt", "sync", "time"] }
+zstd.workspace = true
+
+[dev-dependencies]
+qulight-wal.workspace = true
+tempfile.workspace = true
+tokio = { workspace = true, features = ["rt", "rt-multi-thread", "sync", "macros"] }
+
+[lints]
+workspace = true

@@ -1,0 +1,29 @@
+{
+"qulight": [
+{"image":"plcmp-qulight:bench","content_bytes":3617093,"unpacked":"10.8MB","id":"sha256:ce6739cd06983d8da7956a9d3e7da200512b623da1e5041ef3b6d34095fc6e94"}
+]
+,
+"langfuse": [
+{"image":"docker.langfuse.com/langfuse/langfuse:4","content_bytes":250747925,"unpacked":"1.14GB","id":"sha256:6a08d0f90e11e05149197117602735d9aaa98c30eeeb445bc1844538f499aa67"}
+,{"image":"docker.langfuse.com/langfuse/langfuse-worker:4","content_bytes":181006887,"unpacked":"887MB","id":"sha256:32b94b87c99ad51375e5dddf15c57f572e3d8a59aa602c63e68158c014caad8d"}
+,{"image":"docker.langfuse.com/langfuse/ai-gateway:4","content_bytes":24416690,"unpacked":"103MB","id":"sha256:5660072af9ad9f801e1625dfa42ee9d60406c46cd6f916f7909d24ad6741d27b"}
+,{"image":"clickhouse/clickhouse-server:26.3.62.3","content_bytes":267048189,"unpacked":"1.19GB","id":"sha256:de3e47c64078aa196dae2349e048fc98ba81947f651f5c20e06e46baea8ae40a"}
+,{"image":"cgr.dev/chainguard/minio:latest","content_bytes":64149620,"unpacked":"236MB","id":"sha256:b76ffa2ab2e8ce1e2616995370c6c512c8acca40643f3c4240be6b1a67ae504c"}
+,{"image":"redis:7","content_bytes":43621892,"unpacked":"170MB","id":"sha256:6b645a37f49b0546582468706b32e71a8b7fbb5ba4583d0f9e27a8004716b738"}
+,{"image":"postgres:17","content_bytes":167351057,"unpacked":"671MB","id":"sha256:97fb53376be3e4fb1a8a61421daa69dcc3bf2fa39bda3259f5245f9a455af1a9"}
+]
+,
+"phoenix": [
+{"image":"arizephoenix/phoenix:latest","content_bytes":331627731,"unpacked":"1.45GB","id":"sha256:f749fc1704bd98e94e71fa787384e3227481a4952a11ec0a48280499c1463526"}
+]
+,
+"jaeger": [
+{"image":"cr.jaegertracing.io/jaegertracing/jaeger:2.23.0","content_bytes":56711105,"unpacked":"180MB","id":"sha256:3823829974ccfc2485d2e48b165579091f32295022ae80ca49704e2f4834116e"}
+]
+,
+"tempo": [
+{"image":"grafana/tempo:3.0.0","content_bytes":38857317,"unpacked":"171MB","id":"sha256:78439f7f7cf3c97122846c13a832e060c6c7ef67dcc814dccf0a5f3f78393a93"}
+,{"image":"prom/prometheus:latest","content_bytes":116090172,"unpacked":"389MB","id":"sha256:e04987641b57704f408e31f6373ba4138ecf27cb4a165d24aabb6c38fddd0f06"}
+,{"image":"grafana/grafana:13.3.2","content_bytes":508419576,"unpacked":"2.03GB","id":"sha256:81556409ba48b2b922e0adb69a2511337d8ba7578f11962eefa6149a2d815101"}
+]
+}

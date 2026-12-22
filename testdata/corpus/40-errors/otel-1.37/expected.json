@@ -1,0 +1,49 @@
+{
+  "source": "otel-genai-1.37",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": true,
+    "cache_read": true,
+    "cache_write": true,
+    "reasoning": true,
+    "cost": false,
+    "conversation_id": true,
+    "tools": true,
+    "failed_calls": true,
+    "tokens": true
+  },
+  "records": {
+    "spans": 5,
+    "log_records": 0,
+    "metric_points": 4,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": "9d1b3f6d-f856-458a-9561-1191a27eaecf",
+      "traces": 1,
+      "llm_calls": 2,
+      "failed_llm_calls": 1,
+      "tool_calls": 1,
+      "failed_tool_calls": 1,
+      "agent_runs": 1,
+      "tokens": {
+        "input": 1129,
+        "output": 28,
+        "cache_read": 0,
+        "cache_write": 0,
+        "reasoning": 0
+      },
+      "cost_usd": null,
+      "models": [
+        "claude-sonnet-4-5"
+      ],
+      "unique_messages": 5,
+      "message_sends": 7
+    }
+  ],
+  "notes": [
+    "core 1.37 to 1.41: message attributes are JSON strings; cache write is gen_ai.usage.cache_creation.input_tokens; output messages keep finish_reason.",
+    "Metrics: gen_ai.client.token.usage histogram with gen_ai.token.type input/output (removed in genai v0.1.0)."
+  ]
+}

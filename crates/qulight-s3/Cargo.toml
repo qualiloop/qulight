@@ -1,0 +1,23 @@
+[package]
+name = "qulight-s3"
+description = "Qulight Observability: a small S3-compatible object store client (S3, R2, MinIO) with hand-written SigV4"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[dependencies]
+# The same HTTP client, TLS stack and crypto the hook command already links, so tiering
+# adds little to the binary. ring gives SHA-256 and HMAC for SigV4; qulight-tls gives the
+# TLS provider (hybrid post-quantum key exchange first).
+ring = "0.17"
+qulight-tls.workspace = true
+ureq = { version = "3", default-features = false, features = ["rustls-no-provider", "platform-verifier"] }
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

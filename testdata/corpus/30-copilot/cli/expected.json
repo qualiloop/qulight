@@ -1,0 +1,49 @@
+{
+  "source": "copilot-cli",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": false,
+    "cache_read": true,
+    "cache_write": true,
+    "reasoning": true,
+    "cost": false,
+    "conversation_id": true,
+    "tools": true,
+    "failed_calls": true,
+    "tokens": true
+  },
+  "records": {
+    "spans": 35,
+    "log_records": 0,
+    "metric_points": 11,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": "df781e61-5dd6-4e21-b9d7-327c4b8d1653",
+      "traces": 2,
+      "llm_calls": 16,
+      "failed_llm_calls": 0,
+      "tool_calls": 16,
+      "failed_tool_calls": 0,
+      "agent_runs": 3,
+      "tokens": {
+        "input": 66373,
+        "output": 926,
+        "cache_read": 56117,
+        "cache_write": 9978,
+        "reasoning": 0
+      },
+      "cost_usd": null,
+      "models": [
+        "claude-sonnet-4-5"
+      ],
+      "unique_messages": null,
+      "message_sends": null
+    }
+  ],
+  "notes": [
+    "GitHub Copilot CLI (service github-copilot, scope github.copilot, OTLP http/json default): invoke_agent > chat {model} + execute_tool; cache writes as gen_ai.usage.cache_write.input_tokens.",
+    "invoke_agent spans repeat their chat usage: count tokens from chat spans. github.copilot.nano_aiu (root span only) is a usage unit, NOT money; github.copilot.cost is a multiplier. No USD cost."
+  ]
+}

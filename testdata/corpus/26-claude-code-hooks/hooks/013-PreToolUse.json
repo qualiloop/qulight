@@ -1,0 +1,14 @@
+{
+  "session_id": "de31c96f-907b-4bae-82f2-aa026d24529b",
+  "transcript_path": "/home/dev/.claude/projects/-work-app/de31c96f-907b-4bae-82f2-aa026d24529b.jsonl",
+  "cwd": "/work/app",
+  "permission_mode": "default",
+  "hook_event_name": "PreToolUse",
+  "prompt_id": "c2decdcf-5e1e-4554-8acd-869fa3a7d34a",
+  "tool_name": "Bash",
+  "tool_input": {
+    "command": "cargo test --workspace",
+    "description": "Run the command"
+  },
+  "tool_use_id": "toolu_01gKfSXdDO4FzhSfZeT3sCsZ"
+}

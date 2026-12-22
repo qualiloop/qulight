@@ -1,0 +1,897 @@
+{
+  "resourceLogs": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "support-bot"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          },
+          {
+            "key": "deployment.environment.name",
+            "value": {
+              "stringValue": "production"
+            }
+          }
+        ]
+      },
+      "scopeLogs": [
+        {
+          "scope": {
+            "name": "opentelemetry.instrumentation.anthropic_v2",
+            "version": "2.1b0"
+          },
+          "logRecords": [
+            {
+              "timeUnixNano": "1796094000000000000",
+              "observedTimeUnixNano": "1796094000000000000",
+              "eventName": "gen_ai.system.message",
+              "body": {
+                "kvlistValue": {
+                  "values": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "You are support-bot, a helpful assistant. Follow the rules below.\n\n# Rules\n1. Not before this as here the the only change payment start should response result answer start is your and is table?\n2. Not one payment, have convert this of when make as is is by the but this when for message agent thanks.\n3. City with, from change of so request the same as be there of string as.\n4. Then to that it chunk on retry when.\n5. Through send under or which version to cache, is one cache and.\n6. Window to result service question the, they about chunk a just the so it open again by it you have address what?\n7. Field can more from maybe thread but or while for result order.\n8. Time your schema retry the some, server where from.\n9. That the update have section have, retry a this from new.\n10. They table status but timeout, return string compare document check that how.\n11. A more with goal what then context all delete schema around how store create of wrong but section before the.\n\n# This\n12. But first budget in request time use not you batch, instead for price chunk of chunk new that.\n13. Build also the the of then as.\n14. Number account at start, from can send from and.\n15. Thanks it region build into timeout an.\n16. Query are check to for state history list?\n17. Invoice as service to you the and user more what from, there and other is be would if.\n18. The quick, is timeout it you.\n19. Is it need missing they so invoice and when an from of the value latency to just new.\n20. Forecast the the agent where until value from if only is to for index you by suggest city first state.\n21. Model to but that that as with in.\n22. Have payment slow string and a this each.\n"
+                      }
+                    }
+                  ]
+                }
+              },
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "f12db8656b279474"
+            },
+            {
+              "timeUnixNano": "1796094000000000000",
+              "observedTimeUnixNano": "1796094000000000000",
+              "eventName": "gen_ai.user.message",
+              "body": {
+                "kvlistValue": {
+                  "values": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "Help me refactor the API client."
+                      }
+                    }
+                  ]
+                }
+              },
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "f12db8656b279474"
+            },
+            {
+              "timeUnixNano": "1796094044645000000",
+              "observedTimeUnixNano": "1796094044645000000",
+              "eventName": "gen_ai.choice",
+              "body": {
+                "kvlistValue": {
+                  "values": [
+                    {
+                      "key": "index",
+                      "value": {
+                        "intValue": "0"
+                      }
+                    },
+                    {
+                      "key": "finish_reason",
+                      "value": {
+                        "stringValue": "tool_calls"
+                      }
+                    },
+                    {
+                      "key": "message",
+                      "value": {
+                        "kvlistValue": {
+                          "values": [
+                            {
+                              "key": "content",
+                              "value": {
+                                "stringValue": "About some change this it first an more from not it."
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    {
+                      "key": "tool_calls",
+                      "value": {
+                        "arrayValue": {
+                          "values": [
+                            {
+                              "kvlistValue": {
+                                "values": [
+                                  {
+                                    "key": "id",
+                                    "value": {
+                                      "stringValue": "toolu_01Kgm1oNomnFGwd9vYean8my"
+                                    }
+                                  },
+                                  {
+                                    "key": "type",
+                                    "value": {
+                                      "stringValue": "function"
+                                    }
+                                  },
+                                  {
+                                    "key": "function",
+                                    "value": {
+                                      "kvlistValue": {
+                                        "values": [
+                                          {
+                                            "key": "name",
+                                            "value": {
+                                              "stringValue": "create_ticket"
+                                            }
+                                          },
+                                          {
+                                            "key": "arguments",
+                                            "value": {
+                                              "stringValue": "{\"title\":\"Message the are file index payment describe as will the table we list.\",\"priority\":\"low\"}"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "f12db8656b279474"
+            },
+            {
+              "timeUnixNano": "1796094045902000000",
+              "observedTimeUnixNano": "1796094045902000000",
+              "eventName": "gen_ai.system.message",
+              "body": {
+                "kvlistValue": {
+                  "values": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "You are support-bot, a helpful assistant. Follow the rules below.\n\n# Rules\n1. Not before this as here the the only change payment start should response result answer start is your and is table?\n2. Not one payment, have convert this of when make as is is by the but this when for message agent thanks.\n3. City with, from change of so request the same as be there of string as.\n4. Then to that it chunk on retry when.\n5. Through send under or which version to cache, is one cache and.\n6. Window to result service question the, they about chunk a just the so it open again by it you have address what?\n7. Field can more from maybe thread but or while for result order.\n8. Time your schema retry the some, server where from.\n9. That the update have section have, retry a this from new.\n10. They table status but timeout, return string compare document check that how.\n11. A more with goal what then context all delete schema around how store create of wrong but section before the.\n\n# This\n12. But first budget in request time use not you batch, instead for price chunk of chunk new that.\n13. Build also the the of then as.\n14. Number account at start, from can send from and.\n15. Thanks it region build into timeout an.\n16. Query are check to for state history list?\n17. Invoice as service to you the and user more what from, there and other is be would if.\n18. The quick, is timeout it you.\n19. Is it need missing they so invoice and when an from of the value latency to just new.\n20. Forecast the the agent where until value from if only is to for index you by suggest city first state.\n21. Model to but that that as with in.\n22. Have payment slow string and a this each.\n"
+                      }
+                    }
+                  ]
+                }
+              },
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "4a65c0a6e3ff5298"
+            },
+            {
+              "timeUnixNano": "1796094045902000000",
+              "observedTimeUnixNano": "1796094045902000000",
+              "eventName": "gen_ai.user.message",
+              "body": {
+                "kvlistValue": {
+                  "values": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "Help me refactor the API client."
+                      }
+                    }
+                  ]
+                }
+              },
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "4a65c0a6e3ff5298"
+            },
+            {
+              "timeUnixNano": "1796094045902000000",
+              "observedTimeUnixNano": "1796094045902000000",
+              "eventName": "gen_ai.assistant.message",
+              "body": {
+                "kvlistValue": {
+                  "values": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "About some change this it first an more from not it."
+                      }
+                    },
+                    {
+                      "key": "tool_calls",
+                      "value": {
+                        "arrayValue": {
+                          "values": [
+                            {
+                              "kvlistValue": {
+                                "values": [
+                                  {
+                                    "key": "id",
+                                    "value": {
+                                      "stringValue": "toolu_01Kgm1oNomnFGwd9vYean8my"
+                                    }
+                                  },
+                                  {
+                                    "key": "type",
+                                    "value": {
+                                      "stringValue": "function"
+                                    }
+                                  },
+                                  {
+                                    "key": "function",
+                                    "value": {
+                                      "kvlistValue": {
+                                        "values": [
+                                          {
+                                            "key": "name",
+                                            "value": {
+                                              "stringValue": "create_ticket"
+                                            }
+                                          },
+                                          {
+                                            "key": "arguments",
+                                            "value": {
+                                              "stringValue": "{\"title\":\"Message the are file index payment describe as will the table we list.\",\"priority\":\"low\"}"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "4a65c0a6e3ff5298"
+            },
+            {
+              "timeUnixNano": "1796094045902000000",
+              "observedTimeUnixNano": "1796094045902000000",
+              "eventName": "gen_ai.tool.message",
+              "body": {
+                "kvlistValue": {
+                  "values": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "{\"ticket_id\":\"T-69313\",\"created\":true}"
+                      }
+                    },
+                    {
+                      "key": "id",
+                      "value": {
+                        "stringValue": "toolu_01Kgm1oNomnFGwd9vYean8my"
+                      }
+                    }
+                  ]
+                }
+              },
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "4a65c0a6e3ff5298"
+            },
+            {
+              "timeUnixNano": "1796094067683000000",
+              "observedTimeUnixNano": "1796094067683000000",
+              "eventName": "gen_ai.choice",
+              "body": {
+                "kvlistValue": {
+                  "values": [
+                    {
+                      "key": "index",
+                      "value": {
+                        "intValue": "0"
+                      }
+                    },
+                    {
+                      "key": "finish_reason",
+                      "value": {
+                        "stringValue": "tool_calls"
+                      }
+                    },
+                    {
+                      "key": "message",
+                      "value": {
+                        "kvlistValue": {
+                          "values": [
+                            {
+                              "key": "content",
+                              "value": {
+                                "stringValue": ""
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    {
+                      "key": "tool_calls",
+                      "value": {
+                        "arrayValue": {
+                          "values": [
+                            {
+                              "kvlistValue": {
+                                "values": [
+                                  {
+                                    "key": "id",
+                                    "value": {
+                                      "stringValue": "toolu_01i6YEGpiISryLiifb8AhAVW"
+                                    }
+                                  },
+                                  {
+                                    "key": "type",
+                                    "value": {
+                                      "stringValue": "function"
+                                    }
+                                  },
+                                  {
+                                    "key": "function",
+                                    "value": {
+                                      "kvlistValue": {
+                                        "values": [
+                                          {
+                                            "key": "name",
+                                            "value": {
+                                              "stringValue": "search_docs"
+                                            }
+                                          },
+                                          {
+                                            "key": "arguments",
+                                            "value": {
+                                              "stringValue": "{\"query\":\"Suggest review be, header retry with as table your as this.\",\"top_k\":3}"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "kvlistValue": {
+                                "values": [
+                                  {
+                                    "key": "id",
+                                    "value": {
+                                      "stringValue": "toolu_01RYw7HVVfrUJsc0TpfcDHir"
+                                    }
+                                  },
+                                  {
+                                    "key": "type",
+                                    "value": {
+                                      "stringValue": "function"
+                                    }
+                                  },
+                                  {
+                                    "key": "function",
+                                    "value": {
+                                      "kvlistValue": {
+                                        "values": [
+                                          {
+                                            "key": "name",
+                                            "value": {
+                                              "stringValue": "search_docs"
+                                            }
+                                          },
+                                          {
+                                            "key": "arguments",
+                                            "value": {
+                                              "stringValue": "{\"query\":\"And you, during to sure they and is the summary in system.\",\"top_k\":3}"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "4a65c0a6e3ff5298"
+            },
+            {
+              "timeUnixNano": "1796094069090000000",
+              "observedTimeUnixNano": "1796094069090000000",
+              "eventName": "gen_ai.system.message",
+              "body": {
+                "kvlistValue": {
+                  "values": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "You are support-bot, a helpful assistant. Follow the rules below.\n\n# Rules\n1. Not before this as here the the only change payment start should response result answer start is your and is table?\n2. Not one payment, have convert this of when make as is is by the but this when for message agent thanks.\n3. City with, from change of so request the same as be there of string as.\n4. Then to that it chunk on retry when.\n5. Through send under or which version to cache, is one cache and.\n6. Window to result service question the, they about chunk a just the so it open again by it you have address what?\n7. Field can more from maybe thread but or while for result order.\n8. Time your schema retry the some, server where from.\n9. That the update have section have, retry a this from new.\n10. They table status but timeout, return string compare document check that how.\n11. A more with goal what then context all delete schema around how store create of wrong but section before the.\n\n# This\n12. But first budget in request time use not you batch, instead for price chunk of chunk new that.\n13. Build also the the of then as.\n14. Number account at start, from can send from and.\n15. Thanks it region build into timeout an.\n16. Query are check to for state history list?\n17. Invoice as service to you the and user more what from, there and other is be would if.\n18. The quick, is timeout it you.\n19. Is it need missing they so invoice and when an from of the value latency to just new.\n20. Forecast the the agent where until value from if only is to for index you by suggest city first state.\n21. Model to but that that as with in.\n22. Have payment slow string and a this each.\n"
+                      }
+                    }
+                  ]
+                }
+              },
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "1d78da1f8d55d82f"
+            },
+            {
+              "timeUnixNano": "1796094069090000000",
+              "observedTimeUnixNano": "1796094069090000000",
+              "eventName": "gen_ai.user.message",
+              "body": {
+                "kvlistValue": {
+                  "values": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "Help me refactor the API client."
+                      }
+                    }
+                  ]
+                }
+              },
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "1d78da1f8d55d82f"
+            },
+            {
+              "timeUnixNano": "1796094069090000000",
+              "observedTimeUnixNano": "1796094069090000000",
+              "eventName": "gen_ai.assistant.message",
+              "body": {
+                "kvlistValue": {
+                  "values": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "About some change this it first an more from not it."
+                      }
+                    },
+                    {
+                      "key": "tool_calls",
+                      "value": {
+                        "arrayValue": {
+                          "values": [
+                            {
+                              "kvlistValue": {
+                                "values": [
+                                  {
+                                    "key": "id",
+                                    "value": {
+                                      "stringValue": "toolu_01Kgm1oNomnFGwd9vYean8my"
+                                    }
+                                  },
+                                  {
+                                    "key": "type",
+                                    "value": {
+                                      "stringValue": "function"
+                                    }
+                                  },
+                                  {
+                                    "key": "function",
+                                    "value": {
+                                      "kvlistValue": {
+                                        "values": [
+                                          {
+                                            "key": "name",
+                                            "value": {
+                                              "stringValue": "create_ticket"
+                                            }
+                                          },
+                                          {
+                                            "key": "arguments",
+                                            "value": {
+                                              "stringValue": "{\"title\":\"Message the are file index payment describe as will the table we list.\",\"priority\":\"low\"}"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "1d78da1f8d55d82f"
+            },
+            {
+              "timeUnixNano": "1796094069090000000",
+              "observedTimeUnixNano": "1796094069090000000",
+              "eventName": "gen_ai.tool.message",
+              "body": {
+                "kvlistValue": {
+                  "values": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "{\"ticket_id\":\"T-69313\",\"created\":true}"
+                      }
+                    },
+                    {
+                      "key": "id",
+                      "value": {
+                        "stringValue": "toolu_01Kgm1oNomnFGwd9vYean8my"
+                      }
+                    }
+                  ]
+                }
+              },
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "1d78da1f8d55d82f"
+            },
+            {
+              "timeUnixNano": "1796094069090000000",
+              "observedTimeUnixNano": "1796094069090000000",
+              "eventName": "gen_ai.assistant.message",
+              "body": {
+                "kvlistValue": {
+                  "values": [
+                    {
+                      "key": "tool_calls",
+                      "value": {
+                        "arrayValue": {
+                          "values": [
+                            {
+                              "kvlistValue": {
+                                "values": [
+                                  {
+                                    "key": "id",
+                                    "value": {
+                                      "stringValue": "toolu_01i6YEGpiISryLiifb8AhAVW"
+                                    }
+                                  },
+                                  {
+                                    "key": "type",
+                                    "value": {
+                                      "stringValue": "function"
+                                    }
+                                  },
+                                  {
+                                    "key": "function",
+                                    "value": {
+                                      "kvlistValue": {
+                                        "values": [
+                                          {
+                                            "key": "name",
+                                            "value": {
+                                              "stringValue": "search_docs"
+                                            }
+                                          },
+                                          {
+                                            "key": "arguments",
+                                            "value": {
+                                              "stringValue": "{\"query\":\"Suggest review be, header retry with as table your as this.\",\"top_k\":3}"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "kvlistValue": {
+                                "values": [
+                                  {
+                                    "key": "id",
+                                    "value": {
+                                      "stringValue": "toolu_01RYw7HVVfrUJsc0TpfcDHir"
+                                    }
+                                  },
+                                  {
+                                    "key": "type",
+                                    "value": {
+                                      "stringValue": "function"
+                                    }
+                                  },
+                                  {
+                                    "key": "function",
+                                    "value": {
+                                      "kvlistValue": {
+                                        "values": [
+                                          {
+                                            "key": "name",
+                                            "value": {
+                                              "stringValue": "search_docs"
+                                            }
+                                          },
+                                          {
+                                            "key": "arguments",
+                                            "value": {
+                                              "stringValue": "{\"query\":\"And you, during to sure they and is the summary in system.\",\"top_k\":3}"
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "1d78da1f8d55d82f"
+            },
+            {
+              "timeUnixNano": "1796094069090000000",
+              "observedTimeUnixNano": "1796094069090000000",
+              "eventName": "gen_ai.tool.message",
+              "body": {
+                "kvlistValue": {
+                  "values": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "[{\"id\":\"doc-5989\",\"score\":0.9,\"text\":\"Remote document an, stop by this. In thread, the need one of forecast and file and not small schema at same output, with budget sure update. To often where also these first of it new within a at type need the customer is.\\n\\nIt record, have by order summary and and customer same can client be.\\n\\nOn cache test your it there reason to order you late payment user retry if new wrong not explain test.\\n\\nError service thread for that just, cache of, data, we are suggest as usually at from but of are context. Data against also error and default be. As not for so result that into agent you be price a.\\n\\nType system with an, with pending we field and header. Of token message file version summary state it request of window of suggest data string the. Need if string that but all if all number the as failed string under value.\\n\\nAt it plan you is it. There is for goal test large the when so one memory which string will default in how section build the with. Config use on in be use is with at we, is summary in as by? Table an a model these, like at query version, check nearly make that payment. That by to of page be measure of would error this to timeout then but, cluster, order an of check send and. Be event and retry system by to issue summary an you, latency while. Which as not status will function on this a, limit and but but against a before payment all.\"},{\"id\":\"doc-5416\",\"score\":0.83,\"text\":\"Are only, state as deploy of summary is the client to response which first also around on which they early in. Handle update history to on while message.\\n\\nThat task shipping be, but response in global other this shipping they nearly update, with user. Header pending as need with again over a is deploy to current after the.\\n\\nIn which status at they and that as address for and or review that. Safe is have the request other again of of make have of context. Service you, not, the, the around not if be more of which as message a summary?\\n\\nYou context an in branch you there other. With you small some or a?\\n\\nThe message some account update with of, into prompt at would or into as after status string data of your if.\\n\\nOnly confirm still early on in and on if.\\n\\nAs need into a need clear, to file check all be describe need. Have forecast this to local budget answer send during of it of as have have at of the is for how.\\n\\nStorage with use each large same to of forecast limit by will function of be address.\"},{\"id\":\"doc-5108\",\"score\":0.76,\"text\":\"List which and or as token will a invoice and in only under storage more. From great, done, before result and convert storage task record it in time then be store, across describe you. It how next you customer if the the the around with commit thanks.\\n\\nThe the save that a build what or of make. Of and current on new with. By on it and you your shipping, suggest when cache of same with this and so. Is model that or there deploy please nearly new not for a in. Answer through receive output this only. Remote request then or and document need server fast of this as, exactly of. Confirm a number, with should you from, request thread as from we the.\\n\\nModel without all is at history how? State account answer error a the of service. Of or be in string function history in other as to. Which is clear failed there, response to this. Are and would stream window the the by same by model. Region for check at to the around to? For config convert remote an system and at first are have that client are return as this schema to it for. Open between, batch these history retry.\"},{\"id\":\"doc-6986\",\"score\":0.69,\"text\":\"File is measure you batch error build nearly that you however in value of. An next account by config of they first all like make from, the but maybe clear local across from config change question. Convert to region to of at this save the.\\n\\nAnd will is table data report as stop, a first but an to be issue or an and to there as.\"}]"
+                      }
+                    },
+                    {
+                      "key": "id",
+                      "value": {
+                        "stringValue": "toolu_01i6YEGpiISryLiifb8AhAVW"
+                      }
+                    }
+                  ]
+                }
+              },
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "1d78da1f8d55d82f"
+            },
+            {
+              "timeUnixNano": "1796094069090000000",
+              "observedTimeUnixNano": "1796094069090000000",
+              "eventName": "gen_ai.tool.message",
+              "body": {
+                "kvlistValue": {
+                  "values": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "[{\"id\":\"doc-8853\",\"score\":0.9,\"text\":\"History order these global but but to service as for great can header. Server at will in handle thread data they the one the same would each call. Not only for more each in, we you should check you city as compare is confirm clear city convert are. Your request at it branch event cache from about. File on a tool of you which from section with instead. Section will have question like read of first for you and it your user how of to you pending. Call a each agent, change the output a, not receive schema. At same not are value is config and function result plan safe field for report then latency with user other as.\\n\\nCluster how output a as maybe it shipping a be but check a at order, if, just the in there review. Need record each then when if already or over before are some we you more on from, of query it query release. You other, not deploy address, on we this body number. Write the service, deploy, is they public so send also your and as receive for token like forecast not.\"},{\"id\":\"doc-6391\",\"score\":0.83,\"text\":\"Time user against this the in plan request is would forecast or. Your session this client on so that only goal your clear. Not be input with which in.\\n\\nThe from is which there is we it document your this valid as an what and. Or on session will, send that should early. In batch your can from only version an and or the.\\n\\nWhere be the and page that after can. Request and and be page in as. File in for confirm have order have region load the from we of on?\"},{\"id\":\"doc-6041\",\"score\":0.76,\"text\":\"Config an not, how that how status review what in through a. Task be other with customer to? Usually other also more issue with use so about this after?\\n\\nOf only missing an or usually would weather. Not of the we, close the server account. Your and but, how as because to, value so early message there stream you time and only which. Address issue this input are in until during slow cache of is you order should chunk to that and. Same sure and have global great test at around the all have for likely branch. Early order an that not a answer by chunk be in which and are without is some with return?\\n\\nRun goal, file and the for to public that by response not not of. Which should or data is it for also previous document in of but of. Time but check region one session all server that by read price plan that have, by client new section section can token.\\n\\nRight and just in an open as be, will table under it your of.\\n\\nDescribe agent of save but make are.\\n\\nNot just to global output they to for or, there to the should what. Order within late sure then private at but. By what verify first time but are after of with and it convert done send would at remote. Is while and at a default thread use remote deploy payment into they just from?\"},{\"id\":\"doc-2738\",\"score\":0.69,\"text\":\"Goal also quick add of against in to likely state. About there config with about response, into of it new. It goal suggest batch on as or page which all we like to they it to the payment we they. Compare to of we it while a user data some, be and, value to schema a.\"}]"
+                      }
+                    },
+                    {
+                      "key": "id",
+                      "value": {
+                        "stringValue": "toolu_01RYw7HVVfrUJsc0TpfcDHir"
+                      }
+                    }
+                  ]
+                }
+              },
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "1d78da1f8d55d82f"
+            },
+            {
+              "timeUnixNano": "1796094089513000000",
+              "observedTimeUnixNano": "1796094089513000000",
+              "eventName": "gen_ai.choice",
+              "body": {
+                "kvlistValue": {
+                  "values": [
+                    {
+                      "key": "index",
+                      "value": {
+                        "intValue": "0"
+                      }
+                    },
+                    {
+                      "key": "finish_reason",
+                      "value": {
+                        "stringValue": "stop"
+                      }
+                    },
+                    {
+                      "key": "message",
+                      "value": {
+                        "kvlistValue": {
+                          "values": [
+                            {
+                              "key": "content",
+                              "value": {
+                                "stringValue": "On and remote is how on only issue parse your in, all have is for, save other client."
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "attributes": [
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "1d78da1f8d55d82f"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

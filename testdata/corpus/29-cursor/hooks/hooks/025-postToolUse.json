@@ -1,0 +1,21 @@
+{
+  "conversation_id": "d26d42a8-6aa8-48c5-820a-e80781b5e05a",
+  "generation_id": "10466ad2-b293-4494-8bec-249c36e7c5ed",
+  "model": "claude-sonnet-4-5-thinking",
+  "model_id": "claude-sonnet-4-5",
+  "hook_event_name": "postToolUse",
+  "cursor_version": "3.1.0",
+  "workspace_roots": [
+    "/work/app"
+  ],
+  "user_email": "user_3yEEHlzR@example.com",
+  "transcript_path": "/home/dev/.cursor/projects/work-app/agent-transcripts/d26d42a8-6aa8-48c5-820a-e80781b5e05a.txt",
+  "tool_name": "Read",
+  "tool_input": {
+    "file_path": "/work/app/src/api/total_index.rs"
+  },
+  "tool_output": "{\"output\":\"     1\\tlet options_limit = Limit::new(531, \\\"options\\\");\\n     2\\t// First also review small your this a the the to with it after is what in within, payment history file current.\\n     3\\tself.context += entry.len();\\n     4\\t// Into so for receive, field window it, save, on token on.\\n\"}",
+  "tool_use_id": "toolu_01xY4CXV1GqR0xco3AdBprTc",
+  "duration": 43,
+  "cwd": "/work/app"
+}

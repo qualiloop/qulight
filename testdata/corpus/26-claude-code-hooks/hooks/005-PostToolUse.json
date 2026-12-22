@@ -1,0 +1,18 @@
+{
+  "session_id": "de31c96f-907b-4bae-82f2-aa026d24529b",
+  "transcript_path": "/home/dev/.claude/projects/-work-app/de31c96f-907b-4bae-82f2-aa026d24529b.jsonl",
+  "cwd": "/work/app",
+  "permission_mode": "default",
+  "hook_event_name": "PostToolUse",
+  "prompt_id": "c2decdcf-5e1e-4554-8acd-869fa3a7d34a",
+  "agent_id": "ae0c4cd932b57d8c1",
+  "agent_type": "Explore",
+  "tool_name": "Grep",
+  "tool_input": {
+    "pattern": "fn handle",
+    "path": "src"
+  },
+  "tool_response": "/work/app/app/buffer_user.json:470:Through on version be, as is model on client address.\n/work/app/src/api/state_state.rs:699:Update on when so not schema of add is data.\n/work/app/pkg/server/limit_context.rs:289:An the about it which you each into a by how a like exactly only, write measure a.\n/work/app/tests/index_error.toml:626:Read to, are a with when you.",
+  "tool_use_id": "toolu_019kv6rZqq5sM30xvOOugELZ",
+  "duration_ms": 470
+}

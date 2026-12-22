@@ -1,0 +1,2526 @@
+{
+  "resourceLogs": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service_name",
+            "value": {
+              "stringValue": "cline"
+            }
+          },
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "cline"
+            }
+          },
+          {
+            "key": "service.version",
+            "value": {
+              "stringValue": "3.40.0"
+            }
+          },
+          {
+            "key": "host_type",
+            "value": {
+              "stringValue": "vscode"
+            }
+          }
+        ]
+      },
+      "scopeLogs": [
+        {
+          "scope": {
+            "name": "cline",
+            "version": "3.40.0"
+          },
+          "logRecords": [
+            {
+              "timeUnixNano": "1796418000000000000",
+              "observedTimeUnixNano": "1796418000000000000",
+              "eventName": "task.created",
+              "body": {
+                "stringValue": "task.created"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "mode",
+                  "value": {
+                    "stringValue": "act"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418002177000000",
+              "observedTimeUnixNano": "1796418002177000000",
+              "eventName": "task.conversation_turn",
+              "body": {
+                "stringValue": "task.conversation_turn"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "10"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "140"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418002177000000",
+              "observedTimeUnixNano": "1796418002177000000",
+              "eventName": "task.tokens",
+              "body": {
+                "stringValue": "task.tokens"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "10"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "140"
+                  }
+                },
+                {
+                  "key": "cached_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "cost",
+                  "value": {
+                    "doubleValue": 0.0101925
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418002219000000",
+              "observedTimeUnixNano": "1796418002219000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "replace_in_file"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "27"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418003840000000",
+              "observedTimeUnixNano": "1796418003840000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "execute_command"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "1619"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418010604000000",
+              "observedTimeUnixNano": "1796418010604000000",
+              "eventName": "task.conversation_turn",
+              "body": {
+                "stringValue": "task.conversation_turn"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "7"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "272"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418010604000000",
+              "observedTimeUnixNano": "1796418010604000000",
+              "eventName": "task.tokens",
+              "body": {
+                "stringValue": "task.tokens"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "7"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "272"
+                  }
+                },
+                {
+                  "key": "cached_tokens",
+                  "value": {
+                    "intValue": "2150"
+                  }
+                },
+                {
+                  "key": "cost",
+                  "value": {
+                    "doubleValue": 0.00546225
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418010683000000",
+              "observedTimeUnixNano": "1796418010683000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "write_to_file"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "60"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418011146000000",
+              "observedTimeUnixNano": "1796418011146000000",
+              "eventName": "task.conversation_turn",
+              "body": {
+                "stringValue": "task.conversation_turn"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "23"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "21"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418011146000000",
+              "observedTimeUnixNano": "1796418011146000000",
+              "eventName": "task.tokens",
+              "body": {
+                "stringValue": "task.tokens"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "23"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "21"
+                  }
+                },
+                {
+                  "key": "cached_tokens",
+                  "value": {
+                    "intValue": "2341"
+                  }
+                },
+                {
+                  "key": "cost",
+                  "value": {
+                    "doubleValue": 0.00216255
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418011208000000",
+              "observedTimeUnixNano": "1796418011208000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "read_file"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "60"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": true
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418014171000000",
+              "observedTimeUnixNano": "1796418014171000000",
+              "eventName": "task.conversation_turn",
+              "body": {
+                "stringValue": "task.conversation_turn"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "14"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "140"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418014171000000",
+              "observedTimeUnixNano": "1796418014171000000",
+              "eventName": "task.tokens",
+              "body": {
+                "stringValue": "task.tokens"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "14"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "140"
+                  }
+                },
+                {
+                  "key": "cached_tokens",
+                  "value": {
+                    "intValue": "2628"
+                  }
+                },
+                {
+                  "key": "cost",
+                  "value": {
+                    "doubleValue": 0.00590415
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418014252000000",
+              "observedTimeUnixNano": "1796418014252000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "replace_in_file"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "57"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418014307000000",
+              "observedTimeUnixNano": "1796418014307000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "read_file"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "54"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": true
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418014951000000",
+              "observedTimeUnixNano": "1796418014951000000",
+              "eventName": "task.conversation_turn",
+              "body": {
+                "stringValue": "task.conversation_turn"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "25"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "18"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418014951000000",
+              "observedTimeUnixNano": "1796418014951000000",
+              "eventName": "task.tokens",
+              "body": {
+                "stringValue": "task.tokens"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "25"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "18"
+                  }
+                },
+                {
+                  "key": "cached_tokens",
+                  "value": {
+                    "intValue": "3421"
+                  }
+                },
+                {
+                  "key": "cost",
+                  "value": {
+                    "doubleValue": 0.0029763
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418014993000000",
+              "observedTimeUnixNano": "1796418014993000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "read_file"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "39"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": true
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418015520000000",
+              "observedTimeUnixNano": "1796418015520000000",
+              "eventName": "task.conversation_turn",
+              "body": {
+                "stringValue": "task.conversation_turn"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "4"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "18"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418015520000000",
+              "observedTimeUnixNano": "1796418015520000000",
+              "eventName": "task.tokens",
+              "body": {
+                "stringValue": "task.tokens"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "4"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "18"
+                  }
+                },
+                {
+                  "key": "cached_tokens",
+                  "value": {
+                    "intValue": "3849"
+                  }
+                },
+                {
+                  "key": "cost",
+                  "value": {
+                    "doubleValue": 0.0020442
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418015554000000",
+              "observedTimeUnixNano": "1796418015554000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "read_file"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "24"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": true
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418016549000000",
+              "observedTimeUnixNano": "1796418016549000000",
+              "eventName": "task.conversation_turn",
+              "body": {
+                "stringValue": "task.conversation_turn"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "37"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "35"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418016549000000",
+              "observedTimeUnixNano": "1796418016549000000",
+              "eventName": "task.tokens",
+              "body": {
+                "stringValue": "task.tokens"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "37"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "35"
+                  }
+                },
+                {
+                  "key": "cached_tokens",
+                  "value": {
+                    "intValue": "4011"
+                  }
+                },
+                {
+                  "key": "cost",
+                  "value": {
+                    "doubleValue": 0.0020943
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418020047000000",
+              "observedTimeUnixNano": "1796418020047000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "execute_command"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "3478"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418021131000000",
+              "observedTimeUnixNano": "1796418021131000000",
+              "eventName": "task.conversation_turn",
+              "body": {
+                "stringValue": "task.conversation_turn"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "39"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "41"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418021131000000",
+              "observedTimeUnixNano": "1796418021131000000",
+              "eventName": "task.tokens",
+              "body": {
+                "stringValue": "task.tokens"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "39"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "41"
+                  }
+                },
+                {
+                  "key": "cached_tokens",
+                  "value": {
+                    "intValue": "4079"
+                  }
+                },
+                {
+                  "key": "cost",
+                  "value": {
+                    "doubleValue": 0.00357195
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418032668000000",
+              "observedTimeUnixNano": "1796418032668000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "execute_command"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "11526"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418058686000000",
+              "observedTimeUnixNano": "1796418058686000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "execute_command"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "26016"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418059309000000",
+              "observedTimeUnixNano": "1796418059309000000",
+              "eventName": "task.conversation_turn",
+              "body": {
+                "stringValue": "task.conversation_turn"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "24"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "46"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418059309000000",
+              "observedTimeUnixNano": "1796418059309000000",
+              "eventName": "task.tokens",
+              "body": {
+                "stringValue": "task.tokens"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "24"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "46"
+                  }
+                },
+                {
+                  "key": "cached_tokens",
+                  "value": {
+                    "intValue": "4510"
+                  }
+                },
+                {
+                  "key": "cost",
+                  "value": {
+                    "doubleValue": 0.00259875
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418264993000000",
+              "observedTimeUnixNano": "1796418264993000000",
+              "eventName": "task.conversation_turn",
+              "body": {
+                "stringValue": "task.conversation_turn"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "19"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "40"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418264993000000",
+              "observedTimeUnixNano": "1796418264993000000",
+              "eventName": "task.tokens",
+              "body": {
+                "stringValue": "task.tokens"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "19"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "40"
+                  }
+                },
+                {
+                  "key": "cached_tokens",
+                  "value": {
+                    "intValue": "4639"
+                  }
+                },
+                {
+                  "key": "cost",
+                  "value": {
+                    "doubleValue": 0.00231495
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418265037000000",
+              "observedTimeUnixNano": "1796418265037000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "read_file"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "29"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": true
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418265864000000",
+              "observedTimeUnixNano": "1796418265864000000",
+              "eventName": "task.conversation_turn",
+              "body": {
+                "stringValue": "task.conversation_turn"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "39"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "16"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418265864000000",
+              "observedTimeUnixNano": "1796418265864000000",
+              "eventName": "task.tokens",
+              "body": {
+                "stringValue": "task.tokens"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "39"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "16"
+                  }
+                },
+                {
+                  "key": "cached_tokens",
+                  "value": {
+                    "intValue": "4710"
+                  }
+                },
+                {
+                  "key": "cost",
+                  "value": {
+                    "doubleValue": 0.002475
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418267655000000",
+              "observedTimeUnixNano": "1796418267655000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "search_files"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "1776"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": true
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418268425000000",
+              "observedTimeUnixNano": "1796418268425000000",
+              "eventName": "task.conversation_turn",
+              "body": {
+                "stringValue": "task.conversation_turn"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "28"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "30"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418268425000000",
+              "observedTimeUnixNano": "1796418268425000000",
+              "eventName": "task.tokens",
+              "body": {
+                "stringValue": "task.tokens"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "28"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "30"
+                  }
+                },
+                {
+                  "key": "cached_tokens",
+                  "value": {
+                    "intValue": "4898"
+                  }
+                },
+                {
+                  "key": "cost",
+                  "value": {
+                    "doubleValue": 0.0025659
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418268441000000",
+              "observedTimeUnixNano": "1796418268441000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "read_file"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "9"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": true
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418272052000000",
+              "observedTimeUnixNano": "1796418272052000000",
+              "eventName": "task.conversation_turn",
+              "body": {
+                "stringValue": "task.conversation_turn"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "15"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "163"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418272052000000",
+              "observedTimeUnixNano": "1796418272052000000",
+              "eventName": "task.tokens",
+              "body": {
+                "stringValue": "task.tokens"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "15"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "163"
+                  }
+                },
+                {
+                  "key": "cached_tokens",
+                  "value": {
+                    "intValue": "5048"
+                  }
+                },
+                {
+                  "key": "cost",
+                  "value": {
+                    "doubleValue": 0.0045144
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418272081000000",
+              "observedTimeUnixNano": "1796418272081000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "read_file"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "20"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": true
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418272105000000",
+              "observedTimeUnixNano": "1796418272105000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "replace_in_file"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "23"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418272931000000",
+              "observedTimeUnixNano": "1796418272931000000",
+              "eventName": "task.conversation_turn",
+              "body": {
+                "stringValue": "task.conversation_turn"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "37"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "20"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418272931000000",
+              "observedTimeUnixNano": "1796418272931000000",
+              "eventName": "task.tokens",
+              "body": {
+                "stringValue": "task.tokens"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "37"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "20"
+                  }
+                },
+                {
+                  "key": "cached_tokens",
+                  "value": {
+                    "intValue": "5184"
+                  }
+                },
+                {
+                  "key": "cost",
+                  "value": {
+                    "doubleValue": 0.00994245
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418272974000000",
+              "observedTimeUnixNano": "1796418272974000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "read_file"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "19"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": true
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418273733000000",
+              "observedTimeUnixNano": "1796418273733000000",
+              "eventName": "task.conversation_turn",
+              "body": {
+                "stringValue": "task.conversation_turn"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "30"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "24"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418273733000000",
+              "observedTimeUnixNano": "1796418273733000000",
+              "eventName": "task.tokens",
+              "body": {
+                "stringValue": "task.tokens"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "30"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "24"
+                  }
+                },
+                {
+                  "key": "cached_tokens",
+                  "value": {
+                    "intValue": "7311"
+                  }
+                },
+                {
+                  "key": "cost",
+                  "value": {
+                    "doubleValue": 0.0030783
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418299701000000",
+              "observedTimeUnixNano": "1796418299701000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "execute_command"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "25964"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": false
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418300764000000",
+              "observedTimeUnixNano": "1796418300764000000",
+              "eventName": "task.conversation_turn",
+              "body": {
+                "stringValue": "task.conversation_turn"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "8"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "19"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418300764000000",
+              "observedTimeUnixNano": "1796418300764000000",
+              "eventName": "task.tokens",
+              "body": {
+                "stringValue": "task.tokens"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "8"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "19"
+                  }
+                },
+                {
+                  "key": "cached_tokens",
+                  "value": {
+                    "intValue": "7427"
+                  }
+                },
+                {
+                  "key": "cost",
+                  "value": {
+                    "doubleValue": 0.00320085
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418300821000000",
+              "observedTimeUnixNano": "1796418300821000000",
+              "eventName": "task.tool_used",
+              "body": {
+                "stringValue": "task.tool_used"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "read_file"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "50"
+                  }
+                },
+                {
+                  "key": "auto_approved",
+                  "value": {
+                    "boolValue": true
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418303534000000",
+              "observedTimeUnixNano": "1796418303534000000",
+              "eventName": "task.conversation_turn",
+              "body": {
+                "stringValue": "task.conversation_turn"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "31"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "106"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418303534000000",
+              "observedTimeUnixNano": "1796418303534000000",
+              "eventName": "task.tokens",
+              "body": {
+                "stringValue": "task.tokens"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_in",
+                  "value": {
+                    "intValue": "31"
+                  }
+                },
+                {
+                  "key": "tokens_out",
+                  "value": {
+                    "intValue": "106"
+                  }
+                },
+                {
+                  "key": "cached_tokens",
+                  "value": {
+                    "intValue": "7604"
+                  }
+                },
+                {
+                  "key": "cost",
+                  "value": {
+                    "doubleValue": 0.00778545
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "provider",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796418303544000000",
+              "observedTimeUnixNano": "1796418303544000000",
+              "eventName": "task.completed",
+              "body": {
+                "stringValue": "task.completed"
+              },
+              "attributes": [
+                {
+                  "key": "task_id",
+                  "value": {
+                    "stringValue": "1796418000000"
+                  }
+                },
+                {
+                  "key": "tokens_total",
+                  "value": {
+                    "intValue": "83972"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

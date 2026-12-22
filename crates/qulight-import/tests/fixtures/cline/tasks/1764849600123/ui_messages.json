@@ -1,0 +1,13 @@
+[
+  {"ts": 1764849600123, "type": "say", "say": "task", "text": "Add a test for parse()"},
+  {"ts": 1764849600223, "type": "say", "say": "api_req_started", "text": "{\"request\":\"<task>\\nAdd a test for parse()\\n</task>\",\"tokensIn\":12,\"tokensOut\":80,\"cacheWrites\":1500,\"cacheReads\":0,\"cost\":0.0123}"},
+  {"ts": 1764849602123, "type": "say", "say": "text", "text": "I'll run the tests first.", "partial": false},
+  {"ts": 1764849602223, "type": "ask", "ask": "command", "text": "npm test", "partial": false},
+  {"ts": 1764849605123, "type": "say", "say": "command_output", "text": "1 passing"},
+  {"ts": 1764849605223, "type": "say", "say": "api_req_started", "text": "{\"request\":\"[execute_command for 'npm test'] Result:\\n1 passing\",\"tokensIn\":5,\"tokensOut\":40,\"cacheWrites\":100,\"cacheReads\":1500,\"cost\":0.004}"},
+  {"ts": 1764849606000, "type": "say", "say": "text", "text": "Still typing", "partial": true},
+  {"ts": 1764849607123, "type": "say", "say": "completion_result", "text": "Added the test.", "partial": false},
+  {"ts": 1764849607124, "type": "ask", "ask": "completion_result", "text": ""},
+  "not a message",
+  {"type": "say", "say": "text", "text": "no timestamp"}
+]

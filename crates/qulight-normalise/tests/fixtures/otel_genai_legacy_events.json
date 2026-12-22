@@ -1,0 +1,26 @@
+{"resourceLogs":[{"resource":{"attributes":[{"key":"service.name","value":{"stringValue":"support-bot"}}]},
+ "scopeLogs":[{"scope":{"name":"opentelemetry.instrumentation.openai_v2"},
+  "logRecords":[
+   {"timeUnixNano":"1764806400100000000","eventName":"gen_ai.system.message",
+    "traceId":"4bf92f3577b34da6a3ce929d0e0e4736","spanId":"00f067aa0ba902b7",
+    "attributes":[{"key":"gen_ai.system","value":{"stringValue":"openai"}}],
+    "body":{"kvlistValue":{"values":[{"key":"content","value":{"stringValue":"You are a weather bot."}}]}}},
+   {"timeUnixNano":"1764806400200000000",
+    "traceId":"4bf92f3577b34da6a3ce929d0e0e4736","spanId":"00f067aa0ba902b7",
+    "attributes":[{"key":"gen_ai.system","value":{"stringValue":"openai"}},
+                  {"key":"event.name","value":{"stringValue":"gen_ai.user.message"}}],
+    "body":{"kvlistValue":{"values":[{"key":"content","value":{"stringValue":"Weather in Paris?"}}]}}},
+   {"timeUnixNano":"1764806401200000000","eventName":"gen_ai.choice",
+    "traceId":"4bf92f3577b34da6a3ce929d0e0e4736","spanId":"00f067aa0ba902b7",
+    "attributes":[{"key":"gen_ai.system","value":{"stringValue":"openai"}}],
+    "body":{"kvlistValue":{"values":[
+     {"key":"index","value":{"intValue":"0"}},
+     {"key":"finish_reason","value":{"stringValue":"tool_calls"}},
+     {"key":"message","value":{"kvlistValue":{"values":[]}}},
+     {"key":"tool_calls","value":{"arrayValue":{"values":[{"kvlistValue":{"values":[
+       {"key":"id","value":{"stringValue":"call_VSPygqKTWdrhaFErNvMV18Yl"}},
+       {"key":"type","value":{"stringValue":"function"}},
+       {"key":"function","value":{"kvlistValue":{"values":[
+         {"key":"name","value":{"stringValue":"get_weather"}},
+         {"key":"arguments","value":{"stringValue":"{\"location\":\"Paris\"}"}}]}}}]}}]}}}]}}}
+  ]}]}]}

@@ -1,0 +1,1086 @@
+{
+  "resourceLogs": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "cursor"
+            }
+          },
+          {
+            "key": "service.version",
+            "value": {
+              "stringValue": "3.1.0"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "nodejs"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "cursor.team.id",
+            "value": {
+              "stringValue": "team_4821"
+            }
+          },
+          {
+            "key": "cursor.surface",
+            "value": {
+              "stringValue": "ide"
+            }
+          },
+          {
+            "key": "cursor.entrypoint",
+            "value": {
+              "stringValue": "agent"
+            }
+          },
+          {
+            "key": "cursor.project.id",
+            "value": {
+              "stringValue": "prj_7f3a"
+            }
+          },
+          {
+            "key": "cursor.user.id",
+            "value": {
+              "stringValue": "user_3yEEHlzR"
+            }
+          },
+          {
+            "key": "cursor.user.email",
+            "value": {
+              "stringValue": "user_3yEEHlzR@example.com"
+            }
+          }
+        ]
+      },
+      "scopeLogs": [
+        {
+          "scope": {
+            "name": "cursor.telemetry",
+            "version": "0.1.0"
+          },
+          "logRecords": [
+            {
+              "timeUnixNano": "1796396401613000000",
+              "observedTimeUnixNano": "1796396401613000000",
+              "eventName": "cursor.api.request",
+              "body": {
+                "stringValue": "api_request"
+              },
+              "attributes": [
+                {
+                  "key": "cursor.event.id",
+                  "value": {
+                    "stringValue": "60da92fc-b565-4a3a-a6a2-ee5f9dd5a9c3"
+                  }
+                },
+                {
+                  "key": "cursor.source_event.id",
+                  "value": {
+                    "stringValue": "msg_01FzBmMg2gKXb498zGTEJXRD"
+                  }
+                },
+                {
+                  "key": "cursor.request.id",
+                  "value": {
+                    "stringValue": "req_baMRFf5RSWjNvtvrnbDtuUVH"
+                  }
+                },
+                {
+                  "key": "cursor.conversation.id",
+                  "value": {
+                    "stringValue": "d26d42a8-6aa8-48c5-820a-e80781b5e05a"
+                  }
+                },
+                {
+                  "key": "cursor.usage_event.id",
+                  "value": {
+                    "stringValue": "ue_60da92fc"
+                  }
+                },
+                {
+                  "key": "cursor.project.name",
+                  "value": {
+                    "stringValue": "app"
+                  }
+                },
+                {
+                  "key": "cursor.model.name",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.input_tokens",
+                  "value": {
+                    "intValue": "25"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.output_tokens",
+                  "value": {
+                    "intValue": "80"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_read_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_creation_tokens",
+                  "value": {
+                    "intValue": "2070"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796396402176000000",
+              "observedTimeUnixNano": "1796396402176000000",
+              "eventName": "cursor.api.request",
+              "body": {
+                "stringValue": "api_request"
+              },
+              "attributes": [
+                {
+                  "key": "cursor.event.id",
+                  "value": {
+                    "stringValue": "d2de3c4c-a521-46a9-9309-0b286f8c9606"
+                  }
+                },
+                {
+                  "key": "cursor.source_event.id",
+                  "value": {
+                    "stringValue": "msg_0161MuragSksJTr1wEybggtw"
+                  }
+                },
+                {
+                  "key": "cursor.request.id",
+                  "value": {
+                    "stringValue": "req_7ffXa5A26FhC9f7pNVgc5Fuf"
+                  }
+                },
+                {
+                  "key": "cursor.conversation.id",
+                  "value": {
+                    "stringValue": "caa9b3b0-b788-4eb9-ae52-aab144d8ba1f"
+                  }
+                },
+                {
+                  "key": "cursor.usage_event.id",
+                  "value": {
+                    "stringValue": "ue_d2de3c4c"
+                  }
+                },
+                {
+                  "key": "cursor.project.name",
+                  "value": {
+                    "stringValue": "app"
+                  }
+                },
+                {
+                  "key": "cursor.model.name",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.input_tokens",
+                  "value": {
+                    "intValue": "28"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.output_tokens",
+                  "value": {
+                    "intValue": "16"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_read_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_creation_tokens",
+                  "value": {
+                    "intValue": "1509"
+                  }
+                },
+                {
+                  "key": "cursor.subagent.id",
+                  "value": {
+                    "stringValue": "a1519da51b43617df"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796396404065000000",
+              "observedTimeUnixNano": "1796396404065000000",
+              "eventName": "cursor.api.request",
+              "body": {
+                "stringValue": "api_request"
+              },
+              "attributes": [
+                {
+                  "key": "cursor.event.id",
+                  "value": {
+                    "stringValue": "e4908d31-b989-4f08-8aa1-d970638fc187"
+                  }
+                },
+                {
+                  "key": "cursor.source_event.id",
+                  "value": {
+                    "stringValue": "msg_01j11Wk32ued58Vu5tEmJptR"
+                  }
+                },
+                {
+                  "key": "cursor.request.id",
+                  "value": {
+                    "stringValue": "req_jdaDEXuPPwixXxxhk36cAweZ"
+                  }
+                },
+                {
+                  "key": "cursor.conversation.id",
+                  "value": {
+                    "stringValue": "caa9b3b0-b788-4eb9-ae52-aab144d8ba1f"
+                  }
+                },
+                {
+                  "key": "cursor.usage_event.id",
+                  "value": {
+                    "stringValue": "ue_e4908d31"
+                  }
+                },
+                {
+                  "key": "cursor.project.name",
+                  "value": {
+                    "stringValue": "app"
+                  }
+                },
+                {
+                  "key": "cursor.model.name",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.input_tokens",
+                  "value": {
+                    "intValue": "21"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.output_tokens",
+                  "value": {
+                    "intValue": "21"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_read_tokens",
+                  "value": {
+                    "intValue": "1509"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_creation_tokens",
+                  "value": {
+                    "intValue": "720"
+                  }
+                },
+                {
+                  "key": "cursor.subagent.id",
+                  "value": {
+                    "stringValue": "a1519da51b43617df"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796396408062000000",
+              "observedTimeUnixNano": "1796396408062000000",
+              "eventName": "cursor.api.request",
+              "body": {
+                "stringValue": "api_request"
+              },
+              "attributes": [
+                {
+                  "key": "cursor.event.id",
+                  "value": {
+                    "stringValue": "9e0fc293-5dbb-4449-8d90-efcdca116d20"
+                  }
+                },
+                {
+                  "key": "cursor.source_event.id",
+                  "value": {
+                    "stringValue": "msg_01zzxmXCOk2djxAj2aAVytv1"
+                  }
+                },
+                {
+                  "key": "cursor.request.id",
+                  "value": {
+                    "stringValue": "req_ZBWCMNStNFTlomA6gSI8aglf"
+                  }
+                },
+                {
+                  "key": "cursor.conversation.id",
+                  "value": {
+                    "stringValue": "caa9b3b0-b788-4eb9-ae52-aab144d8ba1f"
+                  }
+                },
+                {
+                  "key": "cursor.usage_event.id",
+                  "value": {
+                    "stringValue": "ue_9e0fc293"
+                  }
+                },
+                {
+                  "key": "cursor.project.name",
+                  "value": {
+                    "stringValue": "app"
+                  }
+                },
+                {
+                  "key": "cursor.model.name",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.input_tokens",
+                  "value": {
+                    "intValue": "7"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.output_tokens",
+                  "value": {
+                    "intValue": "163"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_read_tokens",
+                  "value": {
+                    "intValue": "2229"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_creation_tokens",
+                  "value": {
+                    "intValue": "593"
+                  }
+                },
+                {
+                  "key": "cursor.subagent.id",
+                  "value": {
+                    "stringValue": "a1519da51b43617df"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796396410696000000",
+              "observedTimeUnixNano": "1796396410696000000",
+              "eventName": "cursor.api.request",
+              "body": {
+                "stringValue": "api_request"
+              },
+              "attributes": [
+                {
+                  "key": "cursor.event.id",
+                  "value": {
+                    "stringValue": "82840b3c-31f3-4341-947b-c4ba3d95d288"
+                  }
+                },
+                {
+                  "key": "cursor.source_event.id",
+                  "value": {
+                    "stringValue": "msg_01yFlrOyRMUIJXWXGRVeiktX"
+                  }
+                },
+                {
+                  "key": "cursor.request.id",
+                  "value": {
+                    "stringValue": "req_l5TT7NhzWQ025uQQgRL9fV04"
+                  }
+                },
+                {
+                  "key": "cursor.conversation.id",
+                  "value": {
+                    "stringValue": "d26d42a8-6aa8-48c5-820a-e80781b5e05a"
+                  }
+                },
+                {
+                  "key": "cursor.usage_event.id",
+                  "value": {
+                    "stringValue": "ue_82840b3c"
+                  }
+                },
+                {
+                  "key": "cursor.project.name",
+                  "value": {
+                    "stringValue": "app"
+                  }
+                },
+                {
+                  "key": "cursor.model.name",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.input_tokens",
+                  "value": {
+                    "intValue": "25"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.output_tokens",
+                  "value": {
+                    "intValue": "42"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_read_tokens",
+                  "value": {
+                    "intValue": "2070"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_creation_tokens",
+                  "value": {
+                    "intValue": "257"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796396440950000000",
+              "observedTimeUnixNano": "1796396440950000000",
+              "eventName": "cursor.api.request",
+              "body": {
+                "stringValue": "api_request"
+              },
+              "attributes": [
+                {
+                  "key": "cursor.event.id",
+                  "value": {
+                    "stringValue": "428e57a4-096f-4bd1-a6d9-df8da5921039"
+                  }
+                },
+                {
+                  "key": "cursor.source_event.id",
+                  "value": {
+                    "stringValue": "msg_010lerWPlc2JRaKS4SjpZ1sY"
+                  }
+                },
+                {
+                  "key": "cursor.request.id",
+                  "value": {
+                    "stringValue": "req_ZUhDyXUS2jcd4EpV5FNtUfvP"
+                  }
+                },
+                {
+                  "key": "cursor.conversation.id",
+                  "value": {
+                    "stringValue": "d26d42a8-6aa8-48c5-820a-e80781b5e05a"
+                  }
+                },
+                {
+                  "key": "cursor.usage_event.id",
+                  "value": {
+                    "stringValue": "ue_428e57a4"
+                  }
+                },
+                {
+                  "key": "cursor.project.name",
+                  "value": {
+                    "stringValue": "app"
+                  }
+                },
+                {
+                  "key": "cursor.model.name",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.input_tokens",
+                  "value": {
+                    "intValue": "10"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.output_tokens",
+                  "value": {
+                    "intValue": "82"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_read_tokens",
+                  "value": {
+                    "intValue": "2327"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_creation_tokens",
+                  "value": {
+                    "intValue": "476"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796396550538000000",
+              "observedTimeUnixNano": "1796396550538000000",
+              "eventName": "cursor.api.request",
+              "body": {
+                "stringValue": "api_request"
+              },
+              "attributes": [
+                {
+                  "key": "cursor.event.id",
+                  "value": {
+                    "stringValue": "e58110d0-3fb5-4d25-bc69-727d61974955"
+                  }
+                },
+                {
+                  "key": "cursor.source_event.id",
+                  "value": {
+                    "stringValue": "msg_011U4lGspHcoSV4WmdTkpDTP"
+                  }
+                },
+                {
+                  "key": "cursor.request.id",
+                  "value": {
+                    "stringValue": "req_FYrj5SnnvcIIO9qGBO9yheKA"
+                  }
+                },
+                {
+                  "key": "cursor.conversation.id",
+                  "value": {
+                    "stringValue": "d26d42a8-6aa8-48c5-820a-e80781b5e05a"
+                  }
+                },
+                {
+                  "key": "cursor.usage_event.id",
+                  "value": {
+                    "stringValue": "ue_e58110d0"
+                  }
+                },
+                {
+                  "key": "cursor.project.name",
+                  "value": {
+                    "stringValue": "app"
+                  }
+                },
+                {
+                  "key": "cursor.model.name",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.input_tokens",
+                  "value": {
+                    "intValue": "34"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.output_tokens",
+                  "value": {
+                    "intValue": "32"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_read_tokens",
+                  "value": {
+                    "intValue": "2803"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_creation_tokens",
+                  "value": {
+                    "intValue": "74"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796396552470000000",
+              "observedTimeUnixNano": "1796396552470000000",
+              "eventName": "cursor.api.request",
+              "body": {
+                "stringValue": "api_request"
+              },
+              "attributes": [
+                {
+                  "key": "cursor.event.id",
+                  "value": {
+                    "stringValue": "1923504e-bb50-4858-8543-2d6a509c2c76"
+                  }
+                },
+                {
+                  "key": "cursor.source_event.id",
+                  "value": {
+                    "stringValue": "msg_01RoXU9bU8Mg0zZ0ZFk3lPvH"
+                  }
+                },
+                {
+                  "key": "cursor.request.id",
+                  "value": {
+                    "stringValue": "req_xgAoOG5IIloZUnMBnvpXzwfV"
+                  }
+                },
+                {
+                  "key": "cursor.conversation.id",
+                  "value": {
+                    "stringValue": "d26d42a8-6aa8-48c5-820a-e80781b5e05a"
+                  }
+                },
+                {
+                  "key": "cursor.usage_event.id",
+                  "value": {
+                    "stringValue": "ue_1923504e"
+                  }
+                },
+                {
+                  "key": "cursor.project.name",
+                  "value": {
+                    "stringValue": "app"
+                  }
+                },
+                {
+                  "key": "cursor.model.name",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.input_tokens",
+                  "value": {
+                    "intValue": "40"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.output_tokens",
+                  "value": {
+                    "intValue": "88"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_read_tokens",
+                  "value": {
+                    "intValue": "2877"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_creation_tokens",
+                  "value": {
+                    "intValue": "1473"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796396553328000000",
+              "observedTimeUnixNano": "1796396553328000000",
+              "eventName": "cursor.api.request",
+              "body": {
+                "stringValue": "api_request"
+              },
+              "attributes": [
+                {
+                  "key": "cursor.event.id",
+                  "value": {
+                    "stringValue": "a4f7e162-d92b-437b-87b3-fe50261c04f9"
+                  }
+                },
+                {
+                  "key": "cursor.source_event.id",
+                  "value": {
+                    "stringValue": "msg_01yLhZIxT85QqsIR6stL4Los"
+                  }
+                },
+                {
+                  "key": "cursor.request.id",
+                  "value": {
+                    "stringValue": "req_1egcu6ktXvixELD9NrS2wcUj"
+                  }
+                },
+                {
+                  "key": "cursor.conversation.id",
+                  "value": {
+                    "stringValue": "d26d42a8-6aa8-48c5-820a-e80781b5e05a"
+                  }
+                },
+                {
+                  "key": "cursor.usage_event.id",
+                  "value": {
+                    "stringValue": "ue_a4f7e162"
+                  }
+                },
+                {
+                  "key": "cursor.project.name",
+                  "value": {
+                    "stringValue": "app"
+                  }
+                },
+                {
+                  "key": "cursor.model.name",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.input_tokens",
+                  "value": {
+                    "intValue": "28"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.output_tokens",
+                  "value": {
+                    "intValue": "19"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_read_tokens",
+                  "value": {
+                    "intValue": "4350"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_creation_tokens",
+                  "value": {
+                    "intValue": "129"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796396554412000000",
+              "observedTimeUnixNano": "1796396554412000000",
+              "eventName": "cursor.api.request",
+              "body": {
+                "stringValue": "api_request"
+              },
+              "attributes": [
+                {
+                  "key": "cursor.event.id",
+                  "value": {
+                    "stringValue": "86583542-cc35-4f9d-9f13-11e9f478bd17"
+                  }
+                },
+                {
+                  "key": "cursor.source_event.id",
+                  "value": {
+                    "stringValue": "msg_01Z6BYCYQTTugUAoq97abdkk"
+                  }
+                },
+                {
+                  "key": "cursor.request.id",
+                  "value": {
+                    "stringValue": "req_lT7HQGLC1op7MR0EzzQrjKxU"
+                  }
+                },
+                {
+                  "key": "cursor.conversation.id",
+                  "value": {
+                    "stringValue": "d26d42a8-6aa8-48c5-820a-e80781b5e05a"
+                  }
+                },
+                {
+                  "key": "cursor.usage_event.id",
+                  "value": {
+                    "stringValue": "ue_86583542"
+                  }
+                },
+                {
+                  "key": "cursor.project.name",
+                  "value": {
+                    "stringValue": "app"
+                  }
+                },
+                {
+                  "key": "cursor.model.name",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.input_tokens",
+                  "value": {
+                    "intValue": "16"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.output_tokens",
+                  "value": {
+                    "intValue": "14"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_read_tokens",
+                  "value": {
+                    "intValue": "4479"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_creation_tokens",
+                  "value": {
+                    "intValue": "115"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796396555570000000",
+              "observedTimeUnixNano": "1796396555570000000",
+              "eventName": "cursor.api.request",
+              "body": {
+                "stringValue": "api_request"
+              },
+              "attributes": [
+                {
+                  "key": "cursor.event.id",
+                  "value": {
+                    "stringValue": "e1bb7822-6155-45d8-8784-275eb3653685"
+                  }
+                },
+                {
+                  "key": "cursor.source_event.id",
+                  "value": {
+                    "stringValue": "msg_010vozfKwZsSlnHhDaQMaWFY"
+                  }
+                },
+                {
+                  "key": "cursor.request.id",
+                  "value": {
+                    "stringValue": "req_rPudwBYnx71wRvgwWvYmf8af"
+                  }
+                },
+                {
+                  "key": "cursor.conversation.id",
+                  "value": {
+                    "stringValue": "d26d42a8-6aa8-48c5-820a-e80781b5e05a"
+                  }
+                },
+                {
+                  "key": "cursor.usage_event.id",
+                  "value": {
+                    "stringValue": "ue_e1bb7822"
+                  }
+                },
+                {
+                  "key": "cursor.project.name",
+                  "value": {
+                    "stringValue": "app"
+                  }
+                },
+                {
+                  "key": "cursor.model.name",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.input_tokens",
+                  "value": {
+                    "intValue": "6"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.output_tokens",
+                  "value": {
+                    "intValue": "29"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_read_tokens",
+                  "value": {
+                    "intValue": "4594"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_creation_tokens",
+                  "value": {
+                    "intValue": "112"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796396556290000000",
+              "observedTimeUnixNano": "1796396556290000000",
+              "eventName": "cursor.api.request",
+              "body": {
+                "stringValue": "api_request"
+              },
+              "attributes": [
+                {
+                  "key": "cursor.event.id",
+                  "value": {
+                    "stringValue": "4af2aff0-cfcd-45d2-a96b-b87795ce8466"
+                  }
+                },
+                {
+                  "key": "cursor.source_event.id",
+                  "value": {
+                    "stringValue": "msg_01ZOIVB5T94ahqZmtlsXwJ7F"
+                  }
+                },
+                {
+                  "key": "cursor.request.id",
+                  "value": {
+                    "stringValue": "req_PNn9Mh7hekgXozfAET3VlUzO"
+                  }
+                },
+                {
+                  "key": "cursor.conversation.id",
+                  "value": {
+                    "stringValue": "d26d42a8-6aa8-48c5-820a-e80781b5e05a"
+                  }
+                },
+                {
+                  "key": "cursor.usage_event.id",
+                  "value": {
+                    "stringValue": "ue_4af2aff0"
+                  }
+                },
+                {
+                  "key": "cursor.project.name",
+                  "value": {
+                    "stringValue": "app"
+                  }
+                },
+                {
+                  "key": "cursor.model.name",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.input_tokens",
+                  "value": {
+                    "intValue": "7"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.output_tokens",
+                  "value": {
+                    "intValue": "31"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_read_tokens",
+                  "value": {
+                    "intValue": "4706"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_creation_tokens",
+                  "value": {
+                    "intValue": "85"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796396559057000000",
+              "observedTimeUnixNano": "1796396559057000000",
+              "eventName": "cursor.api.request",
+              "body": {
+                "stringValue": "api_request"
+              },
+              "attributes": [
+                {
+                  "key": "cursor.event.id",
+                  "value": {
+                    "stringValue": "8f87c2b3-c936-47e5-8202-aa69a74736aa"
+                  }
+                },
+                {
+                  "key": "cursor.source_event.id",
+                  "value": {
+                    "stringValue": "msg_01blY2PPaxlggjl5gkv2MT9L"
+                  }
+                },
+                {
+                  "key": "cursor.request.id",
+                  "value": {
+                    "stringValue": "req_m6jYH10aCFX3E16NzHVXycKK"
+                  }
+                },
+                {
+                  "key": "cursor.conversation.id",
+                  "value": {
+                    "stringValue": "d26d42a8-6aa8-48c5-820a-e80781b5e05a"
+                  }
+                },
+                {
+                  "key": "cursor.usage_event.id",
+                  "value": {
+                    "stringValue": "ue_8f87c2b3"
+                  }
+                },
+                {
+                  "key": "cursor.project.name",
+                  "value": {
+                    "stringValue": "app"
+                  }
+                },
+                {
+                  "key": "cursor.model.name",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.input_tokens",
+                  "value": {
+                    "intValue": "9"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.output_tokens",
+                  "value": {
+                    "intValue": "78"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_read_tokens",
+                  "value": {
+                    "intValue": "4791"
+                  }
+                },
+                {
+                  "key": "cursor.api.request.cache_creation_tokens",
+                  "value": {
+                    "intValue": "527"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[package]
+name = "qulight-normalise"
+description = "Qulight Observability: maps AI telemetry from every common source (OTel GenAI, OpenLLMetry, OpenInference, Vercel AI SDK, Langfuse, Logfire, agent frameworks, coding agents) to one model of spans, messages, tool calls, usage and cost"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[dependencies]
+# JSON-string attributes, message bodies and the bundled price table. Only `std`: no
+# derive macros and no ordered maps are needed here.
+serde_json = { version = "1.0", default-features = false, features = ["std"] }
+
+[lints]
+workspace = true

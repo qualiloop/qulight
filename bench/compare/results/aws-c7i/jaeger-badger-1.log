@@ -1,0 +1,15 @@
+== jaeger-badger: start
+{"step":"start","stack":"jaeger-badger","ready_secs":1.1,"containers":1}
+== jaeger-badger: settle 120 s, idle 60 s
+{"step":"idle","stack":"jaeger-badger","memory":{"samples": 30, "total": {"mean_mib": 68.7, "peak_mib": 68.8}, "total_cpu_pct": {"mean": 1.4, "peak": 1.7}, "containers": {"plcmp-jaeger": {"mean_mib": 68.7, "peak_mib": 68.8, "cpu_mean_pct": 1.4}}}}
+== jaeger-badger: send 100000 spans at 500/s
+{"step":"load","stack":"jaeger-badger","send":{"step":"send","label":"jaeger-badger","proto":"http","conns":4,"rate_target_spans_per_s":500.0,"requests_ok":21577,"requests_retried_429_503":0,"requests_failed":0,"first_failure":null,"span_equivalents":100003,"bytes":408468156,"max_body_bytes":1182759,"secs":199.96,"spans_per_s":500.0,"mb_per_s":2.04,"latency":{"n":21577,"p50_ms":0.22,"p95_ms":0.53,"p99_ms":1.66,"max_ms":130.765718},"memory":null,"feed":{"source":"generated","stopped_early":true}},"stored_count":100080,"drain_secs":0.4,"memory":{"samples": 130, "total": {"mean_mib": 1455.4, "peak_mib": 2178.0}, "total_cpu_pct": {"mean": 13.8, "peak": 207.1}, "containers": {"plcmp-jaeger": {"mean_mib": 1455.4, "peak_mib": 2178.0, "cpu_mean_pct": 13.8}}}}
+== jaeger-badger: idle after load
+{"step":"after","stack":"jaeger-badger","memory":{"samples": 30, "total": {"mean_mib": 1743.2, "peak_mib": 1810.4}, "total_cpu_pct": {"mean": 1.6, "peak": 3.6}, "containers": {"plcmp-jaeger": {"mean_mib": 1743.2, "peak_mib": 1810.4, "cpu_mean_pct": 1.6}}}}
+== jaeger-badger: disk
+{"step":"disk_after_drain","stack":"jaeger-badger","volumes":{"plcmp-jaeger-badger":5174909419},"subdirs":{"plcmp-jaeger-badger/jaeger":2892151231,"plcmp-jaeger-badger/jaeger_archive":2282754092},"storage":null,"count":100080}
+== jaeger-badger: wait 900 s, then disk again
+{"step":"late","stack":"jaeger-badger","waited_secs":902,"memory":{"samples": 447, "total": {"mean_mib": 913.7, "peak_mib": 1407.0}, "total_cpu_pct": {"mean": 1.4, "peak": 5.8}, "containers": {"plcmp-jaeger": {"mean_mib": 913.7, "peak_mib": 1407.0, "cpu_mean_pct": 1.4}}}}
+{"step":"disk_detail","stack":"jaeger-badger","subdirs":{"plcmp-jaeger-badger/jaeger":2892151231,"plcmp-jaeger-badger/jaeger_archive":2282754092},"storage":null}
+{"step":"disk","count":100080,"stack":"jaeger-badger","volumes":{"plcmp-jaeger-badger":5174909419},"volumes_allocated":{"plcmp-jaeger-badger":646524928},"clickhouse_tables":null,"tempo_metrics":null}
+== jaeger-badger: done, /home/ubuntu/w/benchmarks-on-aws/harness/../raw/compare/jaeger-badger-1.json

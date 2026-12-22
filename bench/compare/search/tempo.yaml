@@ -1,0 +1,45 @@
+# Single binary with local blocks. Keep and query the full 30-day backfill.
+server:
+  http_listen_port: 3200
+  http_server_write_timeout: 190s
+  log_level: warn
+distributor:
+  receivers:
+    otlp:
+      protocols:
+        http:
+          endpoint: 0.0.0.0:4318
+querier:
+  search:
+    query_timeout: 180s
+query_frontend:
+  search:
+    max_duration: 960h
+    query_backend_after: 30s
+storage:
+  trace:
+    backend: local
+    blocklist_poll: 10s
+    wal:
+      path: /var/tempo/wal
+      ingestion_time_range_slack: 960h
+    local:
+      path: /var/tempo/blocks
+live_store:
+  # Keep one extra local copy until the polling window has elapsed.
+  complete_block_timeout: 1m
+  wal:
+    path: /var/tempo/live
+    ingestion_time_range_slack: 960h
+block_builder:
+  wal:
+    path: /var/tempo/build
+    ingestion_time_range_slack: 960h
+overrides:
+  defaults:
+    ingestion:
+      max_traces_per_user: 0
+    compaction:
+      block_retention: 960h
+usage_report:
+  reporting_enabled: false

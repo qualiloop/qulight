@@ -1,0 +1,50 @@
+{
+  "source": "langfuse-py-v5",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": true,
+    "cache_read": true,
+    "cache_write": true,
+    "reasoning": true,
+    "cost": true,
+    "conversation_id": true,
+    "tools": true,
+    "failed_calls": true,
+    "tokens": true
+  },
+  "records": {
+    "spans": 12,
+    "log_records": 0,
+    "metric_points": 0,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": "570fd00c-e5dc-4385-8b5a-2292dfa7d29e",
+      "traces": 6,
+      "llm_calls": 6,
+      "failed_llm_calls": 0,
+      "tool_calls": 0,
+      "failed_tool_calls": 0,
+      "agent_runs": 0,
+      "tokens": {
+        "input": 1296,
+        "output": 208,
+        "cache_read": 0,
+        "cache_write": 0,
+        "reasoning": 0
+      },
+      "cost_usd": 0.000584,
+      "models": [
+        "gpt-4.1-mini"
+      ],
+      "unique_messages": 10,
+      "message_sends": 42
+    }
+  ],
+  "notes": [
+    "Langfuse Python SDK v5: langfuse.observation.type generation/agent/tool/span; trace-level keys (session.id, user.id, langfuse.trace.*) propagated onto every span.",
+    "usage_details uses Langfuse's canonical keys: input = UNCACHED input, input_cached_tokens, input_cache_creation, output = output without reasoning, output_reasoning_tokens, total. Convert before comparing with the OTel convention.",
+    "Metadata values are JSON-encoded in v5 (\"\\\"acme\\\"\"); completion_start_time is a JSON string. Exported as protobuf by the SDK (JSON here for readability)."
+  ]
+}

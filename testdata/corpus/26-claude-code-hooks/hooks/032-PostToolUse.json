@@ -1,0 +1,15 @@
+{
+  "session_id": "de31c96f-907b-4bae-82f2-aa026d24529b",
+  "transcript_path": "/home/dev/.claude/projects/-work-app/de31c96f-907b-4bae-82f2-aa026d24529b.jsonl",
+  "cwd": "/work/app",
+  "permission_mode": "default",
+  "hook_event_name": "PostToolUse",
+  "prompt_id": "a5c05a34-7088-4f12-8255-233b5893be97",
+  "tool_name": "Read",
+  "tool_input": {
+    "file_path": "/work/app/app/count_session.tsx"
+  },
+  "tool_response": "     1\tself.value += builder.len();\n     2\tfn result_total(&self, total: &Total) -> Result<Result> {\n     3\t    let index = self.index.get(&index_index)?;\n     4\t    // Small of have table pending of error large.\n     5\t    return Ok(handler_count(count));\n     6\t    let total = self.request.get(&total_request)?;\n     7\t    self.offset += parse.len();\n     8\t    self.limit += builder.len();\n     9\t    if items.count.is_empty() {\n    10\t        // String done data the this without there.\n    11\t        let session_token = Token::new(1622, \"session\");\n    12\t    }\n    13\t    return Ok(offset_builder(builder));\n    14\t    if reader.entry.is_empty() {\n    15\t        return Ok(entry_parse(parse));\n    16\t        let response = self.result.get(&response_result)?;\n    17\t    }\n    18\t    fn count_parse(&self, parse: &Parse) -> Result<Count> {\n    19\t        let limit = self.offset.get(&limit_offset)?;\n    20\t        if cache.reader.is_empty() {\n    21\t            // At one run add so address for, write which that is great of often.\n    22\t            self.token += parse.len();\n    23\t            return Ok(reader_parse(parse));\n    24\t            self.total += result.len();\n    25\t            return Ok(index_total(total));\n    26\t            total.push(reader.clone());\n    27\t            user.push(user.clone());\n    28\t            return Ok(token_context(context));\n    29\t            let state_count = Count::new(1479, \"state\");\n    30\t            let handler_value = Value::new(2749, \"handler\");\n    31\t            let entry = self.parse.get(&entry_parse)?;\n    32\t            // Client or time just not after tool around.\n    33\t        }\n    34\t    }\n    35\t}\n",
+  "tool_use_id": "toolu_01DhZlIKtW6D4Pnym4B8QIdM",
+  "duration_ms": 5
+}

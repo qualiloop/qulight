@@ -1,0 +1,22 @@
+{"resourceLogs":[{"resource":{"attributes":[{"key":"service.name","value":{"stringValue":"support-bot"}}]},
+ "scopeLogs":[{"scope":{"name":"opentelemetry.instrumentation.genai.openai"},
+  "logRecords":[
+   {"timeUnixNano":"1764806401200000000","severityNumber":5,"severityText":"DEBUG",
+   "eventName":"gen_ai.client.inference.operation.details",
+   "traceId":"4bf92f3577b34da6a3ce929d0e0e4736","spanId":"00f067aa0ba902b7",
+   "attributes":[
+    {"key":"gen_ai.operation.name","value":{"stringValue":"chat"}},
+    {"key":"gen_ai.provider.name","value":{"stringValue":"openai"}},
+    {"key":"gen_ai.request.model","value":{"stringValue":"gpt-4o"}},
+    {"key":"gen_ai.response.id","value":{"stringValue":"chatcmpl-9J3uIL87gldCFtiIbyaOvTeYBRA3l"}},
+    {"key":"gen_ai.usage.input_tokens","value":{"intValue":"52"}},
+    {"key":"gen_ai.usage.output_tokens","value":{"intValue":"47"}},
+    {"key":"gen_ai.input.messages","value":{"arrayValue":{"values":[{"kvlistValue":{"values":[
+      {"key":"role","value":{"stringValue":"user"}},
+      {"key":"parts","value":{"arrayValue":{"values":[{"kvlistValue":{"values":[
+        {"key":"type","value":{"stringValue":"text"}},{"key":"content","value":{"stringValue":"Tell me a joke"}}]}}]}}}]}}]}}},
+    {"key":"gen_ai.output.messages","value":{"arrayValue":{"values":[{"kvlistValue":{"values":[
+      {"key":"role","value":{"stringValue":"assistant"}},
+      {"key":"parts","value":{"arrayValue":{"values":[{"kvlistValue":{"values":[
+        {"key":"type","value":{"stringValue":"text"}},{"key":"content","value":{"stringValue":"Why did..."}}]}}]}}}]}}]}}}]}
+  ]}]}]}

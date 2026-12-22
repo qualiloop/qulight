@@ -1,0 +1,50 @@
+{
+  "source": "gemini-cli",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": true,
+    "cache_read": true,
+    "cache_write": false,
+    "reasoning": true,
+    "cost": false,
+    "conversation_id": true,
+    "tools": true,
+    "failed_calls": true,
+    "tokens": true
+  },
+  "records": {
+    "spans": 36,
+    "log_records": 71,
+    "metric_points": 20,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": "b36e12dc-999b-489e-9ea4-14a7a0ac3823",
+      "traces": 2,
+      "llm_calls": 17,
+      "failed_llm_calls": 0,
+      "tool_calls": 16,
+      "failed_tool_calls": 0,
+      "agent_runs": 3,
+      "tokens": {
+        "input": 80259,
+        "output": 12758,
+        "cache_read": 64768,
+        "cache_write": null,
+        "reasoning": 11654
+      },
+      "cost_usd": null,
+      "models": [
+        "gemini-2.5-pro"
+      ],
+      "unique_messages": 38,
+      "message_sends": 194
+    }
+  ],
+  "notes": [
+    "Gemini CLI telemetry (default gRPC transport; payloads are the same messages). logPrompts defaults to true once telemetry is on.",
+    "api_response input_token_count INCLUDES cached_content_token_count; output_token_count EXCLUDES thoughts_token_count (output = output + thoughts). No cost and no cache write.",
+    "gen_ai.client.inference.operation.details log repeats the call in semconv form: count each call once (by prompt_id and time). Span names are UNVERIFIED."
+  ]
+}

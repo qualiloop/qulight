@@ -1,0 +1,15 @@
+{
+  "session_id": "de31c96f-907b-4bae-82f2-aa026d24529b",
+  "transcript_path": "/home/dev/.claude/projects/-work-app/de31c96f-907b-4bae-82f2-aa026d24529b.jsonl",
+  "cwd": "/work/app",
+  "permission_mode": "default",
+  "hook_event_name": "PreToolUse",
+  "prompt_id": "c2decdcf-5e1e-4554-8acd-869fa3a7d34a",
+  "tool_name": "Edit",
+  "tool_input": {
+    "file_path": "/work/app/src/core/cache_builder.py",
+    "old_string": "if user.builder.is_empty() {\n    return Ok(handler_writer(writer));\n    // User before on often plan document model client against how about instead.\n}\n",
+    "new_string": "self.limit += count.len();\nfn offset_error(&self, error: &Error) -> Result<Offset> {\n    return Ok(context_total(total));\n    return Ok(request_index(index));\n    self.entry += offset.len();\n}\n"
+  },
+  "tool_use_id": "toolu_01gY5IkEVjhroTpddHamrSJd"
+}

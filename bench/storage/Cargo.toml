@@ -1,0 +1,84 @@
+[package]
+name = "qulight-storage-bench"
+description = "Qulight Observability storage bake-off: the custom span format against Parquet, SQLite and Vortex on the synthetic corpus"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "Apache-2.0"
+authors = ["Qulight Observability contributors"]
+publish = false
+
+# Its own workspace, on purpose: the bake-off pulls in arrow, parquet and vortex, which
+# must stay out of the qulight binary's dependency tree, out of the main Cargo.lock and
+# out of every workspace build and lint run.
+[workspace]
+members = [".", "probe"]
+
+[[bin]]
+name = "qulight-storage-bench"
+path = "src/main.rs"
+
+# SQLite and Vortex are on by default (the full bake-off). The RAM and size gate between
+# Parquet and the custom format builds with `--no-default-features`, which keeps the
+# container build short.
+[features]
+default = ["sqlite", "vortex"]
+sqlite = ["dep:rusqlite"]
+vortex = ["dep:vortex"]
+
+[dependencies]
+qulight-corpus = { path = "../../crates/qulight-corpus" }
+qulight-normalise = { path = "../../crates/qulight-normalise" }
+qulight-store = { path = "../../crates/qulight-store" }
+arrow-array = "60"
+arrow-schema = "60"
+blake3 = "1"
+parquet = { version = "60", default-features = false, features = ["arrow", "zstd"] }
+prost = { version = "0.14", default-features = false, features = ["std"] }
+rusqlite = { version = "0.43", features = ["bundled"], optional = true }
+serde_json = "1"
+xorf = { version = "0.13", default-features = false, features = ["binary-fuse"] }
+zstd = { version = "0.13", default-features = false, features = ["zdict_builder"] }
+vortex = { version = "0.96", default-features = false, features = ["files", "zstd"], optional = true }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_System_ProcessStatus", "Win32_System_Threading"] }
+
+[lints.rust]
+unsafe_code = "deny"
+rust_2018_idioms = { level = "warn", priority = -1 }
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+unwrap_used = "warn"
+dbg_macro = "warn"
+# A measurement tool: casts between counts, byte sizes and floats are everywhere and
+# the values are far below the precision limits.
+cast_precision_loss = "allow"
+cast_possible_truncation = "allow"
+cast_sign_loss = "allow"
+cast_possible_wrap = "allow"
+too_many_lines = "allow"
+# Short names (f, r, b, n) for file, reader, buffer and count are the clearest in codec code.
+many_single_char_names = "allow"
+similar_names = "allow"
+
+# Same settings as the main workspace release profile, so the size probe measures what the
+# qulight binary would gain.
+[profile.release]
+opt-level = "s"
+lto = "fat"
+codegen-units = 1
+panic = "unwind"
+strip = "symbols"
+debug = false
+incremental = false
+
+# The harness itself: fast code, quick to build.
+[profile.bench-run]
+inherits = "release"
+opt-level = 3
+lto = "thin"
+codegen-units = 16
+incremental = true

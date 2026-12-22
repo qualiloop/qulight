@@ -1,0 +1,49 @@
+{
+  "source": "google-adk-v1",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": true,
+    "cache_read": true,
+    "cache_write": false,
+    "reasoning": false,
+    "cost": false,
+    "conversation_id": true,
+    "tools": true,
+    "failed_calls": true,
+    "tokens": true
+  },
+  "records": {
+    "spans": 11,
+    "log_records": 0,
+    "metric_points": 0,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": "5395f37a-111c-4fab-afa8-2dd7000a5f2f",
+      "traces": 1,
+      "llm_calls": 3,
+      "failed_llm_calls": 0,
+      "tool_calls": 1,
+      "failed_tool_calls": 0,
+      "agent_runs": 3,
+      "tokens": {
+        "input": 1603,
+        "output": 73,
+        "cache_read": 0,
+        "cache_write": null,
+        "reasoning": null
+      },
+      "cost_usd": null,
+      "models": [
+        "gemini-2.5-flash"
+      ],
+      "unique_messages": 7,
+      "message_sends": 8
+    }
+  ],
+  "notes": [
+    "Google ADK legacy schema v1: invocation > invoke_agent > call_llm (gcp.vertex.agent.llm_request / llm_response JSON) > generate_content {model}; tool content in gcp.vertex.agent.tool_call_args / tool_response.",
+    "Tokens on generate_content spans (input/output); cache read only inside llm_response.usage_metadata.cached_content_token_count."
+  ]
+}

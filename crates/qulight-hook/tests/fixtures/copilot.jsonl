@@ -1,0 +1,6 @@
+{"sessionId":"a1b2c3","timestamp":1764849600000,"cwd":"/work/app","source":"new","initialPrompt":"run the tests"}
+{"sessionId":"a1b2c3","timestamp":1764849600050,"cwd":"/work/app","prompt":"run the tests"}
+{"sessionId":"a1b2c3","timestamp":1764849600100,"cwd":"/work/app","toolName":"bash","toolArgs":"{\"command\":\"npm test\"}"}
+{"sessionId":"a1b2c3","timestamp":1764849600123,"cwd":"/work/app","toolName":"bash","toolArgs":"{\"command\":\"npm test\"}","toolResult":{"resultType":"success","textResultForLlm":"All tests passed"}}
+{"sessionId":"a1b2c3","timestamp":1764849601000,"cwd":"/work/app","transcriptPath":"/home/u/.copilot/session-state/a1b2c3/events.jsonl","stopReason":"end_turn","stop_hook_active":false}
+{"sessionId":"a1b2c3","timestamp":1764849660000,"cwd":"/work/app","reason":"complete"}

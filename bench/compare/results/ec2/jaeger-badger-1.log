@@ -1,0 +1,15 @@
+== jaeger-badger: start
+{"step":"start","stack":"jaeger-badger","ready_secs":0.7,"containers":1}
+== jaeger-badger: settle 120 s, idle 60 s
+{"step":"idle","stack":"jaeger-badger","memory":{"samples": 30, "total": {"mean_mib": 18.1, "peak_mib": 18.9}, "total_cpu_pct": {"mean": 1.6, "peak": 1.7}, "containers": {"plcmp-jaeger": {"mean_mib": 18.1, "peak_mib": 18.9, "cpu_mean_pct": 1.6}}}}
+== jaeger-badger: send 100000 spans at 500/s
+{"step":"load","stack":"jaeger-badger","send":{"step":"send","label":"jaeger-badger","proto":"http","conns":4,"rate_target_spans_per_s":500.0,"requests_ok":21577,"requests_retried_429_503":0,"requests_failed":0,"first_failure":null,"span_equivalents":100003,"bytes":408468156,"secs":199.96,"spans_per_s":500.0,"mb_per_s":2.04,"latency":{"n":21577,"p50_ms":0.36,"p95_ms":0.6,"p99_ms":0.79,"max_ms":73.16041},"memory":null,"feed":{"source":"generated","stopped_early":true}},"stored_count":100086,"drain_secs":0.5,"memory":{"samples": 129, "total": {"mean_mib": 1315.0, "peak_mib": 2039.8}, "total_cpu_pct": {"mean": 14.0, "peak": 219.2}, "containers": {"plcmp-jaeger": {"mean_mib": 1315.0, "peak_mib": 2039.8, "cpu_mean_pct": 14.0}}}}
+== jaeger-badger: idle after load
+{"step":"after","stack":"jaeger-badger","memory":{"samples": 30, "total": {"mean_mib": 1675.3, "peak_mib": 1727.5}, "total_cpu_pct": {"mean": 1.6, "peak": 3.8}, "containers": {"plcmp-jaeger": {"mean_mib": 1675.3, "peak_mib": 1727.5, "cpu_mean_pct": 1.6}}}}
+== jaeger-badger: disk
+{"step":"disk_after_drain","stack":"jaeger-badger","volumes":{"plcmp-jaeger-badger":5174649212},"subdirs":{"plcmp-jaeger-badger/jaeger":2891891024,"plcmp-jaeger-badger/jaeger_archive":2282754092},"storage":null,"count":100086}
+== jaeger-badger: wait 900 s, then disk again
+{"step":"late","stack":"jaeger-badger","waited_secs":902,"memory":{"samples": 446, "total": {"mean_mib": 863.9, "peak_mib": 1386.5}, "total_cpu_pct": {"mean": 1.4, "peak": 1.9}, "containers": {"plcmp-jaeger": {"mean_mib": 863.9, "peak_mib": 1386.5, "cpu_mean_pct": 1.4}}}}
+{"step":"disk_detail","stack":"jaeger-badger","subdirs":{"plcmp-jaeger-badger/jaeger":2891891024,"plcmp-jaeger-badger/jaeger_archive":2282754092},"storage":null}
+{"step":"disk","count":100086,"stack":"jaeger-badger","volumes":{"plcmp-jaeger-badger":5174649212},"volumes_allocated":{"plcmp-jaeger-badger":646234112},"clickhouse_tables":null,"tempo_metrics":null}
+== jaeger-badger: done, /home/ubuntu/qulight-bench/results-ec2/jaeger-badger-1.json

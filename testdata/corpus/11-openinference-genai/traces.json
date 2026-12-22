@@ -1,0 +1,898 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "rag-service"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          },
+          {
+            "key": "openinference.project.name",
+            "value": {
+              "stringValue": "default"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "openinference.instrumentation.openai",
+            "version": "0.1.30"
+          },
+          "spans": [
+            {
+              "traceId": "0eb0109451f43760f2b49a381e6e2c18",
+              "spanId": "5d0cc670df2c8cab",
+              "parentSpanId": "7872db3c7daf3db0",
+              "flags": 257,
+              "name": "ChatCompletion",
+              "kind": 1,
+              "startTimeUnixNano": "1796191200000000000",
+              "endTimeUnixNano": "1796191201686000000",
+              "attributes": [
+                {
+                  "key": "openinference.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "llm.system",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "llm.provider",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "llm.model_name",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "llm.invocation_parameters",
+                  "value": {
+                    "stringValue": "{\"model\":\"gpt-4.1\",\"temperature\":0.2,\"max_tokens\":32000}"
+                  }
+                },
+                {
+                  "key": "input.value",
+                  "value": {
+                    "stringValue": "{\"messages\":[{\"role\":\"system\",\"content\":\"You are rag-service, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. These each need new the plan.\\n2. Nearly again, the to also of it how, to the, batch current error file your make?\\n3. Often it previous client describe on one and of time file.\\n4. By is so response but is other so done describe it again the with make early we just event write.\\n5. The to on is header page one goal is of.\\n6. Region a at will with error, send in, default a with, from you we.\\n\"},{\"role\":\"user\",\"content\":\"What is the status of my release notes?\"}],\"model\":\"gpt-4.1\"}"
+                  }
+                },
+                {
+                  "key": "input.mime_type",
+                  "value": {
+                    "stringValue": "application/json"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.0.message.role",
+                  "value": {
+                    "stringValue": "system"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.0.message.content",
+                  "value": {
+                    "stringValue": "You are rag-service, a helpful assistant. Follow the rules below.\n\n# Rules\n1. These each need new the plan.\n2. Nearly again, the to also of it how, to the, batch current error file your make?\n3. Often it previous client describe on one and of time file.\n4. By is so response but is other so done describe it again the with make early we just event write.\n5. The to on is header page one goal is of.\n6. Region a at will with error, send in, default a with, from you we.\n"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.1.message.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.1.message.content",
+                  "value": {
+                    "stringValue": "What is the status of my release notes?"
+                  }
+                },
+                {
+                  "key": "llm.tools.0.tool.name",
+                  "value": {
+                    "stringValue": "get_weather"
+                  }
+                },
+                {
+                  "key": "llm.tools.0.tool.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"function\",\"function\":{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}}}"
+                  }
+                },
+                {
+                  "key": "llm.tools.1.tool.name",
+                  "value": {
+                    "stringValue": "lookup_order"
+                  }
+                },
+                {
+                  "key": "llm.tools.1.tool.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"function\",\"function\":{\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}}}"
+                  }
+                },
+                {
+                  "key": "llm.tools.2.tool.name",
+                  "value": {
+                    "stringValue": "search_docs"
+                  }
+                },
+                {
+                  "key": "llm.tools.2.tool.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"function\",\"function\":{\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}}}"
+                  }
+                },
+                {
+                  "key": "llm.tools.3.tool.name",
+                  "value": {
+                    "stringValue": "create_ticket"
+                  }
+                },
+                {
+                  "key": "llm.tools.3.tool.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"function\",\"function\":{\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}}"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.tool_calls.0.tool_call.id",
+                  "value": {
+                    "stringValue": "call_DSL0owz7Ut9XjlfKt2aNlvYi"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.tool_calls.0.tool_call.function.name",
+                  "value": {
+                    "stringValue": "create_ticket"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments",
+                  "value": {
+                    "stringValue": "{\"title\":\"Session one be the the we but there a.\",\"priority\":\"high\"}"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.tool_calls.1.tool_call.id",
+                  "value": {
+                    "stringValue": "call_p4eHVmAvKAwft427ovbRz7SV"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.tool_calls.1.tool_call.function.name",
+                  "value": {
+                    "stringValue": "create_ticket"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.tool_calls.1.tool_call.function.arguments",
+                  "value": {
+                    "stringValue": "{\"title\":\"This by there session safe this version and value test agent with invoice use from all still.\",\"priority\":\"high\"}"
+                  }
+                },
+                {
+                  "key": "output.value",
+                  "value": {
+                    "stringValue": "{\"id\":\"chatcmpl-y6pY9ivIUylMcvIPOt5I2jqBl92vh\",\"object\":\"chat.completion\",\"model\":\"gpt-4.1\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":null,\"tool_calls\":[{\"id\":\"call_DSL0owz7Ut9XjlfKt2aNlvYi\",\"type\":\"function\",\"function\":{\"name\":\"create_ticket\",\"arguments\":\"{\\\"title\\\":\\\"Session one be the the we but there a.\\\",\\\"priority\\\":\\\"high\\\"}\"}},{\"id\":\"call_p4eHVmAvKAwft427ovbRz7SV\",\"type\":\"function\",\"function\":{\"name\":\"create_ticket\",\"arguments\":\"{\\\"title\\\":\\\"This by there session safe this version and value test agent with invoice use from all still.\\\",\\\"priority\\\":\\\"high\\\"}\"}}]},\"finish_reason\":\"tool_calls\"}],\"usage\":{\"prompt_tokens\":287,\"completion_tokens\":67,\"total_tokens\":354,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens_details\":{\"reasoning_tokens\":0}}}"
+                  }
+                },
+                {
+                  "key": "output.mime_type",
+                  "value": {
+                    "stringValue": "application/json"
+                  }
+                },
+                {
+                  "key": "llm.finish_reason",
+                  "value": {
+                    "stringValue": "tool_calls"
+                  }
+                },
+                {
+                  "key": "llm.token_count.prompt",
+                  "value": {
+                    "intValue": "287"
+                  }
+                },
+                {
+                  "key": "llm.token_count.completion",
+                  "value": {
+                    "intValue": "67"
+                  }
+                },
+                {
+                  "key": "llm.token_count.total",
+                  "value": {
+                    "intValue": "354"
+                  }
+                },
+                {
+                  "key": "llm.cost.prompt",
+                  "value": {
+                    "doubleValue": 0.00035875
+                  }
+                },
+                {
+                  "key": "llm.cost.completion",
+                  "value": {
+                    "doubleValue": 0.00067
+                  }
+                },
+                {
+                  "key": "llm.cost.total",
+                  "value": {
+                    "doubleValue": 0.00102875
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "4f560c1c-9291-4c51-8409-cd872990e203"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_qlufEhiy"
+                  }
+                },
+                {
+                  "key": "metadata",
+                  "value": {
+                    "stringValue": "{\"tenant\":\"acme\"}"
+                  }
+                },
+                {
+                  "key": "tag.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "production"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "287"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "67"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"system\",\"parts\":[{\"type\":\"text\",\"content\":\"You are rag-service, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. These each need new the plan.\\n2. Nearly again, the to also of it how, to the, batch current error file your make?\\n3. Often it previous client describe on one and of time file.\\n4. By is so response but is other so done describe it again the with make early we just event write.\\n5. The to on is header page one goal is of.\\n6. Region a at will with error, send in, default a with, from you we.\\n\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my release notes?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_DSL0owz7Ut9XjlfKt2aNlvYi\",\"name\":\"create_ticket\",\"arguments\":{\"title\":\"Session one be the the we but there a.\",\"priority\":\"high\"}},{\"type\":\"tool_call\",\"id\":\"call_p4eHVmAvKAwft427ovbRz7SV\",\"name\":\"create_ticket\",\"arguments\":{\"title\":\"This by there session safe this version and value test agent with invoice use from all still.\",\"priority\":\"high\"}}]}]"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1
+              }
+            },
+            {
+              "traceId": "0eb0109451f43760f2b49a381e6e2c18",
+              "spanId": "4bb930aacedc9fec",
+              "parentSpanId": "7872db3c7daf3db0",
+              "flags": 257,
+              "name": "create_ticket",
+              "kind": 1,
+              "startTimeUnixNano": "1796191201711000000",
+              "endTimeUnixNano": "1796191203238000000",
+              "attributes": [
+                {
+                  "key": "openinference.span.kind",
+                  "value": {
+                    "stringValue": "TOOL"
+                  }
+                },
+                {
+                  "key": "tool.name",
+                  "value": {
+                    "stringValue": "create_ticket"
+                  }
+                },
+                {
+                  "key": "tool.id",
+                  "value": {
+                    "stringValue": "call_DSL0owz7Ut9XjlfKt2aNlvYi"
+                  }
+                },
+                {
+                  "key": "tool.description",
+                  "value": {
+                    "stringValue": "Create a support ticket."
+                  }
+                },
+                {
+                  "key": "input.value",
+                  "value": {
+                    "stringValue": "{\"title\":\"Session one be the the we but there a.\",\"priority\":\"high\"}"
+                  }
+                },
+                {
+                  "key": "input.mime_type",
+                  "value": {
+                    "stringValue": "application/json"
+                  }
+                },
+                {
+                  "key": "output.value",
+                  "value": {
+                    "stringValue": "{\"ticket_id\":\"T-93472\",\"created\":true}"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "4f560c1c-9291-4c51-8409-cd872990e203"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1
+              }
+            },
+            {
+              "traceId": "0eb0109451f43760f2b49a381e6e2c18",
+              "spanId": "45b3aa9fb0ce71bd",
+              "parentSpanId": "7872db3c7daf3db0",
+              "flags": 257,
+              "name": "create_ticket",
+              "kind": 1,
+              "startTimeUnixNano": "1796191203245000000",
+              "endTimeUnixNano": "1796191204978000000",
+              "attributes": [
+                {
+                  "key": "openinference.span.kind",
+                  "value": {
+                    "stringValue": "TOOL"
+                  }
+                },
+                {
+                  "key": "tool.name",
+                  "value": {
+                    "stringValue": "create_ticket"
+                  }
+                },
+                {
+                  "key": "tool.id",
+                  "value": {
+                    "stringValue": "call_p4eHVmAvKAwft427ovbRz7SV"
+                  }
+                },
+                {
+                  "key": "tool.description",
+                  "value": {
+                    "stringValue": "Create a support ticket."
+                  }
+                },
+                {
+                  "key": "input.value",
+                  "value": {
+                    "stringValue": "{\"title\":\"This by there session safe this version and value test agent with invoice use from all still.\",\"priority\":\"high\"}"
+                  }
+                },
+                {
+                  "key": "input.mime_type",
+                  "value": {
+                    "stringValue": "application/json"
+                  }
+                },
+                {
+                  "key": "output.value",
+                  "value": {
+                    "stringValue": "{\"ticket_id\":\"T-35595\",\"created\":true}"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "4f560c1c-9291-4c51-8409-cd872990e203"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1
+              }
+            },
+            {
+              "traceId": "0eb0109451f43760f2b49a381e6e2c18",
+              "spanId": "fe5f65196dbf162a",
+              "parentSpanId": "7872db3c7daf3db0",
+              "flags": 257,
+              "name": "ChatCompletion",
+              "kind": 1,
+              "startTimeUnixNano": "1796191204988000000",
+              "endTimeUnixNano": "1796191208545000000",
+              "attributes": [
+                {
+                  "key": "openinference.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "llm.system",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "llm.provider",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "llm.model_name",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "llm.invocation_parameters",
+                  "value": {
+                    "stringValue": "{\"model\":\"gpt-4.1\",\"temperature\":1.0,\"max_tokens\":1024}"
+                  }
+                },
+                {
+                  "key": "input.value",
+                  "value": {
+                    "stringValue": "{\"messages\":[{\"role\":\"system\",\"content\":\"You are rag-service, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. These each need new the plan.\\n2. Nearly again, the to also of it how, to the, batch current error file your make?\\n3. Often it previous client describe on one and of time file.\\n4. By is so response but is other so done describe it again the with make early we just event write.\\n5. The to on is header page one goal is of.\\n6. Region a at will with error, send in, default a with, from you we.\\n\"},{\"role\":\"user\",\"content\":\"What is the status of my release notes?\"},{\"role\":\"assistant\",\"content\":null,\"tool_calls\":[{\"id\":\"call_DSL0owz7Ut9XjlfKt2aNlvYi\",\"type\":\"function\",\"function\":{\"name\":\"create_ticket\",\"arguments\":\"{\\\"title\\\":\\\"Session one be the the we but there a.\\\",\\\"priority\\\":\\\"high\\\"}\"}},{\"id\":\"call_p4eHVmAvKAwft427ovbRz7SV\",\"type\":\"function\",\"function\":{\"name\":\"create_ticket\",\"arguments\":\"{\\\"title\\\":\\\"This by there session safe this version and value test agent with invoice use from all still.\\\",\\\"priority\\\":\\\"high\\\"}\"}}]},{\"role\":\"tool\",\"tool_call_id\":\"call_DSL0owz7Ut9XjlfKt2aNlvYi\",\"content\":\"{\\\"ticket_id\\\":\\\"T-93472\\\",\\\"created\\\":true}\"},{\"role\":\"tool\",\"tool_call_id\":\"call_p4eHVmAvKAwft427ovbRz7SV\",\"content\":\"{\\\"ticket_id\\\":\\\"T-35595\\\",\\\"created\\\":true}\"}],\"model\":\"gpt-4.1\"}"
+                  }
+                },
+                {
+                  "key": "input.mime_type",
+                  "value": {
+                    "stringValue": "application/json"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.0.message.role",
+                  "value": {
+                    "stringValue": "system"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.0.message.content",
+                  "value": {
+                    "stringValue": "You are rag-service, a helpful assistant. Follow the rules below.\n\n# Rules\n1. These each need new the plan.\n2. Nearly again, the to also of it how, to the, batch current error file your make?\n3. Often it previous client describe on one and of time file.\n4. By is so response but is other so done describe it again the with make early we just event write.\n5. The to on is header page one goal is of.\n6. Region a at will with error, send in, default a with, from you we.\n"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.1.message.role",
+                  "value": {
+                    "stringValue": "user"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.1.message.content",
+                  "value": {
+                    "stringValue": "What is the status of my release notes?"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.2.message.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.2.message.tool_calls.0.tool_call.id",
+                  "value": {
+                    "stringValue": "call_DSL0owz7Ut9XjlfKt2aNlvYi"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.2.message.tool_calls.0.tool_call.function.name",
+                  "value": {
+                    "stringValue": "create_ticket"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments",
+                  "value": {
+                    "stringValue": "{\"title\":\"Session one be the the we but there a.\",\"priority\":\"high\"}"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.2.message.tool_calls.1.tool_call.id",
+                  "value": {
+                    "stringValue": "call_p4eHVmAvKAwft427ovbRz7SV"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.2.message.tool_calls.1.tool_call.function.name",
+                  "value": {
+                    "stringValue": "create_ticket"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.2.message.tool_calls.1.tool_call.function.arguments",
+                  "value": {
+                    "stringValue": "{\"title\":\"This by there session safe this version and value test agent with invoice use from all still.\",\"priority\":\"high\"}"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.3.message.role",
+                  "value": {
+                    "stringValue": "tool"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.3.message.content",
+                  "value": {
+                    "stringValue": "{\"ticket_id\":\"T-93472\",\"created\":true}"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.3.message.tool_call_id",
+                  "value": {
+                    "stringValue": "call_DSL0owz7Ut9XjlfKt2aNlvYi"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.4.message.role",
+                  "value": {
+                    "stringValue": "tool"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.4.message.content",
+                  "value": {
+                    "stringValue": "{\"ticket_id\":\"T-35595\",\"created\":true}"
+                  }
+                },
+                {
+                  "key": "llm.input_messages.4.message.tool_call_id",
+                  "value": {
+                    "stringValue": "call_p4eHVmAvKAwft427ovbRz7SV"
+                  }
+                },
+                {
+                  "key": "llm.tools.0.tool.name",
+                  "value": {
+                    "stringValue": "get_weather"
+                  }
+                },
+                {
+                  "key": "llm.tools.0.tool.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"function\",\"function\":{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}}}"
+                  }
+                },
+                {
+                  "key": "llm.tools.1.tool.name",
+                  "value": {
+                    "stringValue": "lookup_order"
+                  }
+                },
+                {
+                  "key": "llm.tools.1.tool.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"function\",\"function\":{\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}}}"
+                  }
+                },
+                {
+                  "key": "llm.tools.2.tool.name",
+                  "value": {
+                    "stringValue": "search_docs"
+                  }
+                },
+                {
+                  "key": "llm.tools.2.tool.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"function\",\"function\":{\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}}}"
+                  }
+                },
+                {
+                  "key": "llm.tools.3.tool.name",
+                  "value": {
+                    "stringValue": "create_ticket"
+                  }
+                },
+                {
+                  "key": "llm.tools.3.tool.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"function\",\"function\":{\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}}"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.role",
+                  "value": {
+                    "stringValue": "assistant"
+                  }
+                },
+                {
+                  "key": "llm.output_messages.0.message.content",
+                  "value": {
+                    "stringValue": "Fast change, this system we this also if about. A file should then query table retry to region previous quick that not an run commit have a. Function not across have of should output? The from then schema which type the this with handle region early is which also save tool fast the new city address?\n\nYour we payment data response from change across these batch an plan error time build in in of of value. Around output that will of a can, be body file about they summary should so.\n\nAs from, to branch weather you time a a section invoice number in."
+                  }
+                },
+                {
+                  "key": "output.value",
+                  "value": {
+                    "stringValue": "{\"id\":\"chatcmpl-qRyixYhQYzwu36zeqJXPQN3xwQgKP\",\"object\":\"chat.completion\",\"model\":\"gpt-4.1\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"Fast change, this system we this also if about. A file should then query table retry to region previous quick that not an run commit have a. Function not across have of should output? The from then schema which type the this with handle region early is which also save tool fast the new city address?\\n\\nYour we payment data response from change across these batch an plan error time build in in of of value. Around output that will of a can, be body file about they summary should so.\\n\\nAs from, to branch weather you time a a section invoice number in.\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":398,\"completion_tokens\":138,\"total_tokens\":536,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens_details\":{\"reasoning_tokens\":0}}}"
+                  }
+                },
+                {
+                  "key": "output.mime_type",
+                  "value": {
+                    "stringValue": "application/json"
+                  }
+                },
+                {
+                  "key": "llm.finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "llm.token_count.prompt",
+                  "value": {
+                    "intValue": "398"
+                  }
+                },
+                {
+                  "key": "llm.token_count.completion",
+                  "value": {
+                    "intValue": "138"
+                  }
+                },
+                {
+                  "key": "llm.token_count.total",
+                  "value": {
+                    "intValue": "536"
+                  }
+                },
+                {
+                  "key": "llm.cost.prompt",
+                  "value": {
+                    "doubleValue": 0.0004975
+                  }
+                },
+                {
+                  "key": "llm.cost.completion",
+                  "value": {
+                    "doubleValue": 0.00138
+                  }
+                },
+                {
+                  "key": "llm.cost.total",
+                  "value": {
+                    "doubleValue": 0.0018775
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "4f560c1c-9291-4c51-8409-cd872990e203"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_qlufEhiy"
+                  }
+                },
+                {
+                  "key": "metadata",
+                  "value": {
+                    "stringValue": "{\"tenant\":\"acme\"}"
+                  }
+                },
+                {
+                  "key": "tag.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "production"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "398"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "138"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"system\",\"parts\":[{\"type\":\"text\",\"content\":\"You are rag-service, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. These each need new the plan.\\n2. Nearly again, the to also of it how, to the, batch current error file your make?\\n3. Often it previous client describe on one and of time file.\\n4. By is so response but is other so done describe it again the with make early we just event write.\\n5. The to on is header page one goal is of.\\n6. Region a at will with error, send in, default a with, from you we.\\n\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my release notes?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_DSL0owz7Ut9XjlfKt2aNlvYi\",\"name\":\"create_ticket\",\"arguments\":{\"title\":\"Session one be the the we but there a.\",\"priority\":\"high\"}},{\"type\":\"tool_call\",\"id\":\"call_p4eHVmAvKAwft427ovbRz7SV\",\"name\":\"create_ticket\",\"arguments\":{\"title\":\"This by there session safe this version and value test agent with invoice use from all still.\",\"priority\":\"high\"}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"call_DSL0owz7Ut9XjlfKt2aNlvYi\",\"response\":{\"ticket_id\":\"T-93472\",\"created\":true}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"call_p4eHVmAvKAwft427ovbRz7SV\",\"response\":{\"ticket_id\":\"T-35595\",\"created\":true}}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Fast change, this system we this also if about. A file should then query table retry to region previous quick that not an run commit have a. Function not across have of should output? The from then schema which type the this with handle region early is which also save tool fast the new city address?\\n\\nYour we payment data response from change across these batch an plan error time build in in of of value. Around output that will of a can, be body file about they summary should so.\\n\\nAs from, to branch weather you time a a section invoice number in.\"}]}]"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1
+              }
+            },
+            {
+              "traceId": "0eb0109451f43760f2b49a381e6e2c18",
+              "spanId": "7872db3c7daf3db0",
+              "flags": 257,
+              "name": "support_agent",
+              "kind": 1,
+              "startTimeUnixNano": "1796191200000000000",
+              "endTimeUnixNano": "1796191208562000000",
+              "attributes": [
+                {
+                  "key": "openinference.span.kind",
+                  "value": {
+                    "stringValue": "AGENT"
+                  }
+                },
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "graph.node.id",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "input.value",
+                  "value": {
+                    "stringValue": "What is the status of my release notes?"
+                  }
+                },
+                {
+                  "key": "input.mime_type",
+                  "value": {
+                    "stringValue": "text/plain"
+                  }
+                },
+                {
+                  "key": "output.value",
+                  "value": {
+                    "stringValue": "Fast change, this system we this also if about. A file should then query table retry to region previous quick that not an run commit have a. Function not across have of should output? The from then schema which type the this with handle region early is which also save tool fast the new city address?\n\nYour we payment data response from change across these batch an plan error time build in in of of value. Around output that will of a can, be body file about they summary should so.\n\nAs from, to branch weather you time a a section invoice number in."
+                  }
+                },
+                {
+                  "key": "output.mime_type",
+                  "value": {
+                    "stringValue": "text/plain"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "4f560c1c-9291-4c51-8409-cd872990e203"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_qlufEhiy"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

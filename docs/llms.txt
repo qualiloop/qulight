@@ -1,0 +1,18 @@
+# Qulight Observability
+
+> Qulight Observability is an open source LLM tracing server: one small binary that takes
+> OpenTelemetry data from LLM SDKs, agent frameworks and coding agents, stores it on disk,
+> and serves it through a web UI, a query API, a command line and an MCP server.
+
+## For agents
+
+- [Setup skill](https://github.com/qualiloop/qulight/blob/main/skills/qulight-setup/SKILL.md): install Qulight if it is missing and add tracing to a project with `qulight init --json`.
+- [Qulight for agents](https://github.com/qualiloop/qulight/blob/main/docs/agents.md): `qulight init`, the read commands, and the MCP server (`qulight mcp`, read-only unless `--allow-write`).
+
+## Docs
+
+- [Send data](https://github.com/qualiloop/qulight/blob/main/docs/send-data.md): setup for each SDK and framework, and what each was checked against.
+- [Query and export](https://github.com/qualiloop/qulight/blob/main/docs/query-api.md): the HTTP query API.
+- [OpenAPI document](https://github.com/qualiloop/qulight/blob/main/docs/openapi.json): every query API route.
+- [Configuration](https://github.com/qualiloop/qulight/blob/main/docs/configuration.md): every setting.
+- [Quickstart](https://github.com/qualiloop/qulight/blob/main/docs/quickstart.md)

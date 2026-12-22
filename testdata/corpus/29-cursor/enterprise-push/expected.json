@@ -1,0 +1,50 @@
+{
+  "source": "cursor-enterprise",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": false,
+    "cache_read": true,
+    "cache_write": true,
+    "reasoning": false,
+    "cost": true,
+    "conversation_id": true,
+    "tools": true,
+    "failed_calls": false,
+    "tokens": true
+  },
+  "records": {
+    "spans": 0,
+    "log_records": 13,
+    "metric_points": 18,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": "d26d42a8-6aa8-48c5-820a-e80781b5e05a",
+      "traces": 2,
+      "llm_calls": 13,
+      "failed_llm_calls": null,
+      "tool_calls": 11,
+      "failed_tool_calls": 0,
+      "agent_runs": 3,
+      "tokens": {
+        "input": 45131,
+        "output": 695,
+        "cache_read": 36735,
+        "cache_write": 8140,
+        "reasoning": null
+      },
+      "cost_usd": 0.0527385,
+      "models": [
+        "claude-sonnet-4-5"
+      ],
+      "unique_messages": null,
+      "message_sends": null
+    }
+  ],
+  "notes": [
+    "Cursor Enterprise server-side OTLP push: HTTP protobuf only (the .pb files are the wire form; .json is for reading). Logs at-least-once (dedupe on cursor.event.id), metrics DELTA at-most-once.",
+    "cursor.api.request.input_tokens assumed to EXCLUDE cache (UNVERIFIED). Cost only on the cursor.cost.usage metric (an estimate). Content logs are off by default and not shown.",
+    "Task sub-agents report under their own cursor.conversation.id with cursor.subagent.id. Whether the event name sits in the body or an attribute is UNVERIFIED."
+  ]
+}

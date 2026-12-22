@@ -1,0 +1,17 @@
+{"data":[
+ {"object":"trace","id":"trace_4f1c0e2a9b7d4c11a2e3f4a5b6c7d8e9","workflow_name":"Customer service","group_id":"thread_8812","metadata":{"user":"u_42"}},
+ {"object":"trace.span","id":"span_0f9e8d7c6b5a4f3e2d1c0b9a","trace_id":"trace_4f1c0e2a9b7d4c11a2e3f4a5b6c7d8e9","parent_id":null,"started_at":"2026-12-04T10:00:01.000Z","ended_at":"2026-12-04T10:00:05.000Z",
+  "span_data":{"type":"agent","name":"Triage","handoffs":["Refunds"],"tools":["lookup_order"],"output_type":"str"},"error":null},
+ {"object":"trace.span","id":"span_a1b2c3d4e5f6a7b8c9d0e1f2","trace_id":"trace_4f1c0e2a9b7d4c11a2e3f4a5b6c7d8e9","parent_id":"span_0f9e8d7c6b5a4f3e2d1c0b9a","started_at":"2026-12-04T10:00:01.120Z","ended_at":"2026-12-04T10:00:02.410Z",
+  "span_data":{"type":"generation","model":"gpt-5.4-mini","model_config":{"temperature":0.2},
+   "input":[{"role":"user","content":"Where is my order?"}],
+   "output":[{"role":"assistant","content":null,"tool_calls":[{"id":"call_1","type":"function","function":{"name":"lookup_order","arguments":"{\"id\":\"A17\"}"}}]}],
+   "usage":{"input_tokens":812,"output_tokens":41,"details":{"requests":1,"total_tokens":853,"input_tokens_details":{"cached_tokens":768},"output_tokens_details":{"reasoning_tokens":0}}}},
+  "error":null},
+ {"object":"trace.span","id":"span_c3d4e5f6a7b8c9d0e1f2a3b4","trace_id":"trace_4f1c0e2a9b7d4c11a2e3f4a5b6c7d8e9","parent_id":"span_0f9e8d7c6b5a4f3e2d1c0b9a","started_at":"2026-12-04T10:00:02.500Z","ended_at":"2026-12-04T10:00:02.700Z",
+  "span_data":{"type":"function","name":"lookup_order","input":"{\"id\":\"A17\"}","output":"shipped","mcp_data":null},"error":null},
+ {"object":"trace.span","id":"span_b2b2b2b2b2b2b2b2b2b2b2b2","trace_id":"trace_4f1c0e2a9b7d4c11a2e3f4a5b6c7d8e9","parent_id":"span_0f9e8d7c6b5a4f3e2d1c0b9a","started_at":"2026-12-04T10:00:03.000Z","ended_at":"2026-12-04T10:00:03.001Z",
+  "span_data":{"type":"handoff","from_agent":"Triage","to_agent":"Refunds"},"error":null},
+ {"object":"trace.span","id":"span_d4d4d4d4d4d4d4d4d4d4d4d4","trace_id":"trace_4f1c0e2a9b7d4c11a2e3f4a5b6c7d8e9","parent_id":"span_0f9e8d7c6b5a4f3e2d1c0b9a","started_at":"2026-12-04T10:00:03.100Z","ended_at":"2026-12-04T10:00:03.200Z",
+  "span_data":{"type":"guardrail","name":"no_pii","triggered":false},"error":{"message":"guardrail failed","data":{}}}
+]}

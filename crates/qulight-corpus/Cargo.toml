@@ -1,0 +1,30 @@
+[package]
+name = "qulight-corpus"
+description = "Qulight Observability test corpus: deterministic synthetic OTLP traces, logs and metrics from AI sources"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "qulight-corpus"
+path = "src/main.rs"
+required-features = ["fixtures"]
+
+[features]
+default = ["fixtures"]
+# Key order and exact float text keep the committed fixtures byte-stable. Off when the
+# generator is linked into `qulight-demo`, which sends protobuf only, so the server's own
+# JSON handling is not changed by these serde_json features.
+fixtures = ["serde_json/preserve_order", "serde_json/float_roundtrip"]
+
+[dependencies]
+base64.workspace = true
+flate2.workspace = true
+prost.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

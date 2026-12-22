@@ -1,0 +1,29 @@
+[package]
+name = "qulight-wal"
+description = "Qulight Observability: CRC-framed write-ahead log with group commit and torn-tail recovery"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[dependencies]
+bytes.workspace = true
+crc32fast.workspace = true
+tokio = { workspace = true, features = ["sync"] }
+
+# Free disk space (statvfs / GetDiskFreeSpaceExW); both are already in the build through
+# tokio and mio.
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Storage_FileSystem"] }
+
+[dev-dependencies]
+tempfile.workspace = true
+tokio = { workspace = true, features = ["rt"] }
+
+[lints]
+workspace = true

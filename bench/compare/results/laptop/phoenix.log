@@ -1,0 +1,15 @@
+== phoenix: start
+{"step":"start","stack":"phoenix","ready_secs":79.1,"containers":1}
+== phoenix: settle 120 s, idle 60 s
+{"step":"idle","stack":"phoenix","memory":{"samples": 21, "total": {"mean_mib": 486.8, "peak_mib": 487.0}, "total_cpu_pct": {"mean": 1.7, "peak": 6.5}, "containers": {"plcmp-phoenix": {"mean_mib": 486.8, "peak_mib": 487.0, "cpu_mean_pct": 1.7}}}}
+== phoenix: send 100000 spans at 500/s
+{"step":"load","stack":"phoenix","send":{"step":"send","label":"phoenix","proto":"http","conns":4,"rate_target_spans_per_s":500.0,"requests_ok":21082,"requests_retried_429_503":136827,"requests_failed":495,"first_failure":"503: HTTP/1.1 503 Service Unavailable\r\ndate: Tue, 08 Dec 2026 15:35:43 GMT\r\nserver: uvicorn\r\ncontent-length: 54\r\ncontent-type: text/plain; charset=utf-8\r\nx-colab-notebook-cache-control: no-cache\r\nx-phoenix-server-version: 22.2.0\r\nvary: Accept-Encoding\r\n\r\nServer is at capacity and cannot process more requ","span_equivalents":96846,"bytes":397082999,"secs":2818.44,"spans_per_s":34.0,"mb_per_s":0.14,"latency":{"n":21577,"p50_ms":56.19,"p95_ms":3368.12,"p99_ms":4777.14,"max_ms":11100.712537},"memory":null,"feed":{"source":"generated","stopped_early":true}},"stored_count":95356,"drain_secs":288.5,"memory":{"samples": 1147, "total": {"mean_mib": 869.9, "peak_mib": 905.6}, "total_cpu_pct": {"mean": 99.1, "peak": 123.2}, "containers": {"plcmp-phoenix": {"mean_mib": 869.9, "peak_mib": 905.6, "cpu_mean_pct": 99.1}}}}
+== phoenix: idle after load
+{"step":"after","stack":"phoenix","memory":{"samples": 22, "total": {"mean_mib": 905.2, "peak_mib": 905.4}, "total_cpu_pct": {"mean": 2.2, "peak": 10.6}, "containers": {"plcmp-phoenix": {"mean_mib": 905.2, "peak_mib": 905.4, "cpu_mean_pct": 2.2}}}}
+== phoenix: disk
+{"step":"disk_after_drain","stack":"phoenix","volumes":{"plcmp-phoenix-data":773787416},"subdirs":{"plcmp-phoenix-data/inferences":4096,"plcmp-phoenix-data/phoenix.db":765345792,"plcmp-phoenix-data/phoenix.db-shm":32768,"plcmp-phoenix-data/phoenix.db-wal":8392472,"plcmp-phoenix-data/trace_datasets":4096,"plcmp-phoenix-data/wasm":4096},"storage":null,"count":95356}
+== phoenix: wait 900 s, then disk again
+{"step":"late","stack":"phoenix","waited_secs":902,"memory":{"samples": 362, "total": {"mean_mib": 905.2, "peak_mib": 905.4}, "total_cpu_pct": {"mean": 1.2, "peak": 4.1}, "containers": {"plcmp-phoenix": {"mean_mib": 905.2, "peak_mib": 905.4, "cpu_mean_pct": 1.2}}}}
+{"step":"disk_detail","stack":"phoenix","subdirs":{"plcmp-phoenix-data/inferences":4096,"plcmp-phoenix-data/phoenix.db":765345792,"plcmp-phoenix-data/phoenix.db-shm":32768,"plcmp-phoenix-data/phoenix.db-wal":8392472,"plcmp-phoenix-data/trace_datasets":4096,"plcmp-phoenix-data/wasm":4096},"storage":null}
+{"step":"disk","count":95356,"stack":"phoenix","volumes":{"plcmp-phoenix-data":773787416},"clickhouse_tables":null}
+== phoenix: done, /c/dev/qulight/.claude/worktrees/queue-comparison-pages/bench/compare/results/phoenix.json

@@ -1,0 +1,539 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "fastapi-app"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          },
+          {
+            "key": "deployment.environment.name",
+            "value": {
+              "stringValue": "prod"
+            }
+          },
+          {
+            "key": "logfire.version",
+            "value": {
+              "stringValue": "6.1.0"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "logfire.anthropic",
+            "version": "6.1.0"
+          },
+          "spans": [
+            {
+              "traceId": "9e05c7820320fa00358997050d874677",
+              "spanId": "864add3571381715",
+              "flags": 257,
+              "name": "Message with {request_data[model]!r}",
+              "kind": 3,
+              "startTimeUnixNano": "1796245200000000000",
+              "endTimeUnixNano": "1796245201385000000",
+              "attributes": [
+                {
+                  "key": "logfire.msg_template",
+                  "value": {
+                    "stringValue": "Message with {request_data[model]!r}"
+                  }
+                },
+                {
+                  "key": "logfire.msg",
+                  "value": {
+                    "stringValue": "Message with 'claude-sonnet-4-5'"
+                  }
+                },
+                {
+                  "key": "logfire.span_type",
+                  "value": {
+                    "stringValue": "span"
+                  }
+                },
+                {
+                  "key": "logfire.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "LLM"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "async",
+                  "value": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "request_data",
+                  "value": {
+                    "stringValue": "{\"model\":\"claude-sonnet-4-5\"}"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are fastapi-app, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Weather they can service schema shipping at so so that be around string when it but early issue, of service, timeout convert?\\n2. Are message it order number of during with around, we the failed.\\n3. On when with response session tool be order that plan error need of to in so it will model there model more.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Why does the weather widget fail after the last value? Thanks server price test will all first should often load with that to one in if.\\n\\nPage budget there on for be to and when at from file query that you and it that. The context and previous also from again for. In input data by for each have of you, this nearly an a tool.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"toolu_01iLOqUdwLjeJjLfLA7MMWbt\",\"name\":\"lookup_order\",\"arguments\":{\"order_id\":\"A81993\"}},{\"type\":\"tool_call\",\"id\":\"toolu_01XlvqyLHTrlZ30bMdnagGnJ\",\"name\":\"create_ticket\",\"arguments\":{\"title\":\"File check at you forecast have of summary early task the tool history a need account into with so invoice to a.\",\"priority\":\"low\"}}],\"finish_reason\":\"tool_use\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_011vwB5mwBJh4488x9A8NReQ"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5-20250929"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_use"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "338"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "60"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.raw",
+                  "value": {
+                    "stringValue": "{\"input_tokens\":338,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":60}"
+                  }
+                },
+                {
+                  "key": "operation.cost",
+                  "value": {
+                    "doubleValue": 0.001914
+                  }
+                },
+                {
+                  "key": "logfire.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"object\",\"properties\":{\"request_data\":{\"type\":\"object\"},\"gen_ai.input.messages\":{\"type\":\"array\"},\"gen_ai.output.messages\":{\"type\":\"array\"},\"gen_ai.system_instructions\":{\"type\":\"array\"},\"gen_ai.usage.raw\":{\"type\":\"object\"}}}"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "9e05c7820320fa00358997050d874677",
+              "spanId": "f3378edfff30e4b1",
+              "flags": 257,
+              "name": "Message with {request_data[model]!r}",
+              "kind": 3,
+              "startTimeUnixNano": "1796245202055000000",
+              "endTimeUnixNano": "1796245203387000000",
+              "attributes": [
+                {
+                  "key": "logfire.msg_template",
+                  "value": {
+                    "stringValue": "Message with {request_data[model]!r}"
+                  }
+                },
+                {
+                  "key": "logfire.msg",
+                  "value": {
+                    "stringValue": "Message with 'claude-sonnet-4-5'"
+                  }
+                },
+                {
+                  "key": "logfire.span_type",
+                  "value": {
+                    "stringValue": "span"
+                  }
+                },
+                {
+                  "key": "logfire.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "LLM"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "async",
+                  "value": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "4096"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "request_data",
+                  "value": {
+                    "stringValue": "{\"model\":\"claude-sonnet-4-5\"}"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are fastapi-app, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Weather they can service schema shipping at so so that be around string when it but early issue, of service, timeout convert?\\n2. Are message it order number of during with around, we the failed.\\n3. On when with response session tool be order that plan error need of to in so it will model there model more.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Why does the weather widget fail after the last value? Thanks server price test will all first should often load with that to one in if.\\n\\nPage budget there on for be to and when at from file query that you and it that. The context and previous also from again for. In input data by for each have of you, this nearly an a tool.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"toolu_01iLOqUdwLjeJjLfLA7MMWbt\",\"name\":\"lookup_order\",\"arguments\":{\"order_id\":\"A81993\"}},{\"type\":\"tool_call\",\"id\":\"toolu_01XlvqyLHTrlZ30bMdnagGnJ\",\"name\":\"create_ticket\",\"arguments\":{\"title\":\"File check at you forecast have of summary early task the tool history a need account into with so invoice to a.\",\"priority\":\"low\"}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"toolu_01iLOqUdwLjeJjLfLA7MMWbt\",\"response\":{\"order_id\":\"A81993\",\"status\":\"shipped\",\"items\":1,\"total_usd\":410,\"eta\":\"2026-12-09\"}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"toolu_01XlvqyLHTrlZ30bMdnagGnJ\",\"response\":{\"ticket_id\":\"T-79036\",\"created\":true}}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"If to is to from are around the this?\"},{\"type\":\"tool_call\",\"id\":\"toolu_01GuZ3dxrhUv0GrGbtpPvnXX\",\"name\":\"create_ticket\",\"arguments\":{\"title\":\"With time and request more order from on test this document a time you version is agent request.\",\"priority\":\"low\"}}],\"finish_reason\":\"tool_use\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01YsPyTdIAI49ijx5hA6ni6G"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5-20250929"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_use"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "454"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "51"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.raw",
+                  "value": {
+                    "stringValue": "{\"input_tokens\":454,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":51}"
+                  }
+                },
+                {
+                  "key": "operation.cost",
+                  "value": {
+                    "doubleValue": 0.002127
+                  }
+                },
+                {
+                  "key": "logfire.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"object\",\"properties\":{\"request_data\":{\"type\":\"object\"},\"gen_ai.input.messages\":{\"type\":\"array\"},\"gen_ai.output.messages\":{\"type\":\"array\"},\"gen_ai.system_instructions\":{\"type\":\"array\"},\"gen_ai.usage.raw\":{\"type\":\"object\"}}}"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "9e05c7820320fa00358997050d874677",
+              "spanId": "1595b7eb33a961de",
+              "flags": 257,
+              "name": "Message with {request_data[model]!r}",
+              "kind": 3,
+              "startTimeUnixNano": "1796245204528000000",
+              "endTimeUnixNano": "1796245205528000000",
+              "attributes": [
+                {
+                  "key": "logfire.msg_template",
+                  "value": {
+                    "stringValue": "Message with {request_data[model]!r}"
+                  }
+                },
+                {
+                  "key": "logfire.msg",
+                  "value": {
+                    "stringValue": "Message with 'claude-sonnet-4-5'"
+                  }
+                },
+                {
+                  "key": "logfire.span_type",
+                  "value": {
+                    "stringValue": "span"
+                  }
+                },
+                {
+                  "key": "logfire.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "LLM"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "async",
+                  "value": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.7
+                  }
+                },
+                {
+                  "key": "request_data",
+                  "value": {
+                    "stringValue": "{\"model\":\"claude-sonnet-4-5\"}"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are fastapi-app, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Weather they can service schema shipping at so so that be around string when it but early issue, of service, timeout convert?\\n2. Are message it order number of during with around, we the failed.\\n3. On when with response session tool be order that plan error need of to in so it will model there model more.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Why does the weather widget fail after the last value? Thanks server price test will all first should often load with that to one in if.\\n\\nPage budget there on for be to and when at from file query that you and it that. The context and previous also from again for. In input data by for each have of you, this nearly an a tool.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"toolu_01iLOqUdwLjeJjLfLA7MMWbt\",\"name\":\"lookup_order\",\"arguments\":{\"order_id\":\"A81993\"}},{\"type\":\"tool_call\",\"id\":\"toolu_01XlvqyLHTrlZ30bMdnagGnJ\",\"name\":\"create_ticket\",\"arguments\":{\"title\":\"File check at you forecast have of summary early task the tool history a need account into with so invoice to a.\",\"priority\":\"low\"}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"toolu_01iLOqUdwLjeJjLfLA7MMWbt\",\"response\":{\"order_id\":\"A81993\",\"status\":\"shipped\",\"items\":1,\"total_usd\":410,\"eta\":\"2026-12-09\"}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"toolu_01XlvqyLHTrlZ30bMdnagGnJ\",\"response\":{\"ticket_id\":\"T-79036\",\"created\":true}}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"If to is to from are around the this?\"},{\"type\":\"tool_call\",\"id\":\"toolu_01GuZ3dxrhUv0GrGbtpPvnXX\",\"name\":\"create_ticket\",\"arguments\":{\"title\":\"With time and request more order from on test this document a time you version is agent request.\",\"priority\":\"low\"}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"toolu_01GuZ3dxrhUv0GrGbtpPvnXX\",\"response\":{\"ticket_id\":\"T-84558\",\"created\":true}}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"List system of, you on by make your of should across in return?\"}],\"finish_reason\":\"end_turn\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01zjDflzQ5b23af6UzclFbKP"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5-20250929"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "end_turn"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "529"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "16"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.raw",
+                  "value": {
+                    "stringValue": "{\"input_tokens\":529,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":16}"
+                  }
+                },
+                {
+                  "key": "operation.cost",
+                  "value": {
+                    "doubleValue": 0.001827
+                  }
+                },
+                {
+                  "key": "logfire.json_schema",
+                  "value": {
+                    "stringValue": "{\"type\":\"object\",\"properties\":{\"request_data\":{\"type\":\"object\"},\"gen_ai.input.messages\":{\"type\":\"array\"},\"gen_ai.output.messages\":{\"type\":\"array\"},\"gen_ai.system_instructions\":{\"type\":\"array\"},\"gen_ai.usage.raw\":{\"type\":\"object\"}}}"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

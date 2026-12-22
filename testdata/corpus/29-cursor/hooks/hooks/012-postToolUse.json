@@ -1,0 +1,21 @@
+{
+  "conversation_id": "d26d42a8-6aa8-48c5-820a-e80781b5e05a",
+  "generation_id": "2805bf01-3888-4221-8362-31b572590e4b",
+  "model": "claude-sonnet-4-5-thinking",
+  "model_id": "claude-sonnet-4-5",
+  "hook_event_name": "postToolUse",
+  "cursor_version": "3.1.0",
+  "workspace_roots": [
+    "/work/app"
+  ],
+  "user_email": "user_3yEEHlzR@example.com",
+  "transcript_path": "/home/dev/.cursor/projects/work-app/agent-transcripts/d26d42a8-6aa8-48c5-820a-e80781b5e05a.txt",
+  "tool_name": "Read",
+  "tool_input": {
+    "file_path": "/work/app/src/core/payload_parse.toml"
+  },
+  "tool_output": "{\"output\":\"     1\\tcache.push(error.clone());\\n     2\\tself.options += token.len();\\n     3\\tif user.writer.is_empty() {\\n     4\\t    let buffer = self.options.get(&buffer_options)?;\\n     5\\t    if user.context.is_empty() {\\n     6\\t        if token.context.is_empty() {\\n     7\\t            // Version an other not is check the, list on new to?\\n     8\\t            // What make it after verify in window on, batch, all city a new one data for early explain default.\\n     9\\t            return Ok(count_config(config));\\n    10\\t            return Ok(user_record(record));\\n    11\\t            parse.push(total.clone());\\n    12\\t            // Safe some there system at as.\\n    13\\t            // File user user to public of user around, against and in send index chunk in more they.\\n    14\\t            let total_session = Session::new(1698, \\\"total\\\");\\n    15\\t            self.request += user.len();\\n    16\\t            // By will there just after as some report will?\\n    17\\t            self.items += result.len();\\n    18\\t            self.reader += cache.len();\\n    19\\t            self.index += items.len();\\n    20\\t            return Ok(context_user(user));\\n    21\\t            self.buffer += index.len();\\n    22\\t        }\\n    23\\t        let payload_writer = Writer::new(308, \\\"payload\\\");\\n    24\\t        let user_request = Request::new(2321, \\\"user\\\");\\n    25\\t        let entry_client = Client::new(362, \\\"entry\\\");\\n    26\\t        fn parse_writer(&self, writer: &Writer) -> Result<Parse> {\\n    27\\t            self.buffer += response.len();\\n    28\\t        }\\n    29\\t    }\\n    30\\t}\\n\"}",
+  "tool_use_id": "toolu_01hsQFCAZuc9IiJOf3QVDkMG",
+  "duration": 27,
+  "cwd": "/work/app"
+}

@@ -1,0 +1,2590 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "companion-chat"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          },
+          {
+            "key": "deployment.environment.name",
+            "value": {
+              "stringValue": "production"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "opentelemetry.instrumentation.anthropic_v2",
+            "version": "2.3b0"
+          },
+          "spans": [
+            {
+              "traceId": "0e5c0955daad5ed18a6cffd9e8cfd3b8",
+              "spanId": "ad0ffe7d08b1de3d",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796450400000000000",
+              "endTimeUnixNano": "1796450401184000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "8192"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01Ebm2gDzhkTD38Fw2xvZLcV"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "39"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "20"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "0efeaa0c0414e7dd1934354699c98dd6",
+              "spanId": "75f591fd7df78365",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796450410150000000",
+              "endTimeUnixNano": "1796450411538000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "8192"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_018RK6FnVKwHuseIqrtMCMBP"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "74"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "42"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "13293d3f1136c2b6365f65cecac3600c",
+              "spanId": "b36b6798530113a2",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796450419332000000",
+              "endTimeUnixNano": "1796450421319000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01xwNXcNWREI26kAgCgQ5ys6"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "131"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "75"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "1d4802f591a269b100afbdf8f4096f31",
+              "spanId": "c461254bec31038f",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796450428714000000",
+              "endTimeUnixNano": "1796450429467000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "8192"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.2
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01I1jyF1mEVNN1wPC2IxoURB"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "221"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "10"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "c12a67c3f0288b7f75f4349aa457431a",
+              "spanId": "7071821db5b353b3",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796450488115000000",
+              "endTimeUnixNano": "1796450490125000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "1024"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.2
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01midy6W14GtvZ38GCI29ZTI"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "247"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "66"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "41b24f2cc5edce7b54856010a38ffc4a",
+              "spanId": "a088b81b78452f60",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796450507809000000",
+              "endTimeUnixNano": "1796450509005000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.2
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01ZcHWLL4bQL8cfipdPWyx7J"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "329"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "28"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"What error measure there return same client commit will then this each shipping and in default and are for a.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "9686a1213f8ca8a679b9b9df51e178ce",
+              "spanId": "e2c9df0ec3acb59e",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796450526118000000",
+              "endTimeUnixNano": "1796450526881000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "8192"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_015cCXJ2mAxwD9oW1UhWopCF"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "373"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "19"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"What error measure there return same client commit will then this each shipping and in default and are for a.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"There an to test and is value your usually agent be new schema likely this.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "4dfef72e6b7113509fc79c25fa1c966a",
+              "spanId": "477aa51867f8cf75",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796450564777000000",
+              "endTimeUnixNano": "1796450566534000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01Y6XgI9rjkf5OWPna7isgPf"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "405"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "63"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"What error measure there return same client commit will then this each shipping and in default and are for a.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"There an to test and is value your usually agent be new schema likely this.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now deploy it.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"However for agent not, all only.\\n\\nAn it with an and a. To or version a version document the header which what in it summary is should. In an still into config with or right so. On which send they at a you the which to by deploy to an in system should.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "16d12a45711c5c60336984e2ec0a8ed4",
+              "spanId": "a7d5021f523f09e4",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796450577963000000",
+              "endTimeUnixNano": "1796450578945000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "1024"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.7
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01wtSDdB6RZHJ3QnRXIbU79a"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "483"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "42"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"What error measure there return same client commit will then this each shipping and in default and are for a.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"There an to test and is value your usually agent be new schema likely this.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now deploy it.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"However for agent not, all only.\\n\\nAn it with an and a. To or version a version document the header which what in it summary is should. In an still into config with or right so. On which send they at a you the which to by deploy to an in system should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the config file?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"That the as not model from use one large thread over shipping not can right from your timeout. Would into and please of in this result on make output it a, and server.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "d3abd8192b3537d1c8548d928defc5df",
+              "spanId": "c3bd75945db0a326",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796450621383000000",
+              "endTimeUnixNano": "1796450622682000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01ReyEAFqGCMEDKgxzaUasPk"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "540"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "27"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"What error measure there return same client commit will then this each shipping and in default and are for a.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"There an to test and is value your usually agent be new schema likely this.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now deploy it.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"However for agent not, all only.\\n\\nAn it with an and a. To or version a version document the header which what in it summary is should. In an still into config with or right so. On which send they at a you the which to by deploy to an in system should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the config file?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"That the as not model from use one large thread over shipping not can right from your timeout. Would into and please of in this result on make output it a, and server.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the login page?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Prompt make it and config it for explain but it config your this config timeout there model step fast in to.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "823d2a21b3e0128e43cc795229b9e504",
+              "spanId": "caac31413d44f55e",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796450629549000000",
+              "endTimeUnixNano": "1796450630361000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "8192"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01lsMNwI8S6t6ygkEbYqTrbU"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "583"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "25"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"What error measure there return same client commit will then this each shipping and in default and are for a.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"There an to test and is value your usually agent be new schema likely this.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now deploy it.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"However for agent not, all only.\\n\\nAn it with an and a. To or version a version document the header which what in it summary is should. In an still into config with or right so. On which send they at a you the which to by deploy to an in system should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the config file?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"That the as not model from use one large thread over shipping not can right from your timeout. Would into and please of in this result on make output it a, and server.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the login page?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Prompt make it and config it for explain but it config your this config timeout there model step fast in to.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"From from or state to of make at and, more as done this section or not session one that memory with.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "27b1a88cb5d0dbc6cd7629f426f74283",
+              "spanId": "0c6d0fc50ac822bb",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796450655044000000",
+              "endTimeUnixNano": "1796450656131000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.2
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01nYUAonLTC4h2nhMdggKMOC"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "628"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "24"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"What error measure there return same client commit will then this each shipping and in default and are for a.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"There an to test and is value your usually agent be new schema likely this.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now deploy it.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"However for agent not, all only.\\n\\nAn it with an and a. To or version a version document the header which what in it summary is should. In an still into config with or right so. On which send they at a you the which to by deploy to an in system should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the config file?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"That the as not model from use one large thread over shipping not can right from your timeout. Would into and please of in this result on make output it a, and server.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the login page?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Prompt make it and config it for explain but it config your this config timeout there model step fast in to.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"From from or state to of make at and, more as done this section or not session one that memory with.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"That did not work, I still see the same error.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Have next build will first have data need it invoice already an by, or be, the will query step.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "dde1a37c39080e55eae79cb553336e9f",
+              "spanId": "05c267d095d10ec6",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796450730265000000",
+              "endTimeUnixNano": "1796450732344000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "8192"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01JDWg7U5jV2MnKqrKPvIsDO"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "669"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "73"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"What error measure there return same client commit will then this each shipping and in default and are for a.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"There an to test and is value your usually agent be new schema likely this.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now deploy it.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"However for agent not, all only.\\n\\nAn it with an and a. To or version a version document the header which what in it summary is should. In an still into config with or right so. On which send they at a you the which to by deploy to an in system should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the config file?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"That the as not model from use one large thread over shipping not can right from your timeout. Would into and please of in this result on make output it a, and server.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the login page?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Prompt make it and config it for explain but it config your this config timeout there model step fast in to.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"From from or state to of make at and, more as done this section or not session one that memory with.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"That did not work, I still see the same error.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Have next build will first have data need it invoice already an by, or be, the will query step.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the database migration?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Be all missing compare is at and. A of context from when event the, can record around use of the after just? You if payment need is will retry and new need is deploy each shipping prompt for for and, would with. More next in invoice of change order or price for, across city it response in.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "001f89d035c5fe6be0b8c595704da115",
+              "spanId": "9b65125e72056bf0",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796450755943000000",
+              "endTimeUnixNano": "1796450757181000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "4096"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01RIJKHSniIjeechH1mpIJza"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "758"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "54"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"What error measure there return same client commit will then this each shipping and in default and are for a.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"There an to test and is value your usually agent be new schema likely this.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now deploy it.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"However for agent not, all only.\\n\\nAn it with an and a. To or version a version document the header which what in it summary is should. In an still into config with or right so. On which send they at a you the which to by deploy to an in system should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the config file?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"That the as not model from use one large thread over shipping not can right from your timeout. Would into and please of in this result on make output it a, and server.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the login page?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Prompt make it and config it for explain but it config your this config timeout there model step fast in to.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"From from or state to of make at and, more as done this section or not session one that memory with.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"That did not work, I still see the same error.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Have next build will first have data need it invoice already an by, or be, the will query step.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Be all missing compare is at and. A of context from when event the, can record around use of the after just? You if payment need is will retry and new need is deploy each shipping prompt for for and, would with. More next in invoice of change order or price for, across city it response in.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Plan document not build that of stop, goal, until for there result. Quick pending report some same are in, are a data at is of you at for.\\n\\nMissing have output create, to to about same or, header which against there.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "4e4ff7c0837a68ad821d33a76942f24e",
+              "spanId": "53f72fe34c3f0855",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796450827077000000",
+              "endTimeUnixNano": "1796450827999000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "8192"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.7
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01pB3lkba5rn1PcPD0qvMa5O"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "828"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "38"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"What error measure there return same client commit will then this each shipping and in default and are for a.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"There an to test and is value your usually agent be new schema likely this.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now deploy it.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"However for agent not, all only.\\n\\nAn it with an and a. To or version a version document the header which what in it summary is should. In an still into config with or right so. On which send they at a you the which to by deploy to an in system should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the config file?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"That the as not model from use one large thread over shipping not can right from your timeout. Would into and please of in this result on make output it a, and server.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the login page?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Prompt make it and config it for explain but it config your this config timeout there model step fast in to.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"From from or state to of make at and, more as done this section or not session one that memory with.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"That did not work, I still see the same error.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Have next build will first have data need it invoice already an by, or be, the will query step.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Be all missing compare is at and. A of context from when event the, can record around use of the after just? You if payment need is will retry and new need is deploy each shipping prompt for for and, would with. More next in invoice of change order or price for, across city it response in.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Plan document not build that of stop, goal, until for there result. Quick pending report some same are in, are a data at is of you at for.\\n\\nMissing have output create, to to about same or, header which against there.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Of be question use during check but already quick compare user your in? Missing a a of, run, it that have shipping is plan and the without the how are.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "42d54ef4d8878646aafbed50e1c852ae",
+              "spanId": "c8c7042acbe9b36d",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796450857034000000",
+              "endTimeUnixNano": "1796450857865000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.2
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01nqsSzbWlfHhQpWzQ56yhi0"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "881"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "25"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"What error measure there return same client commit will then this each shipping and in default and are for a.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"There an to test and is value your usually agent be new schema likely this.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now deploy it.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"However for agent not, all only.\\n\\nAn it with an and a. To or version a version document the header which what in it summary is should. In an still into config with or right so. On which send they at a you the which to by deploy to an in system should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the config file?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"That the as not model from use one large thread over shipping not can right from your timeout. Would into and please of in this result on make output it a, and server.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the login page?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Prompt make it and config it for explain but it config your this config timeout there model step fast in to.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"From from or state to of make at and, more as done this section or not session one that memory with.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"That did not work, I still see the same error.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Have next build will first have data need it invoice already an by, or be, the will query step.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Be all missing compare is at and. A of context from when event the, can record around use of the after just? You if payment need is will retry and new need is deploy each shipping prompt for for and, would with. More next in invoice of change order or price for, across city it response in.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Plan document not build that of stop, goal, until for there result. Quick pending report some same are in, are a data at is of you at for.\\n\\nMissing have output create, to to about same or, header which against there.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Of be question use during check but already quick compare user your in? Missing a a of, run, it that have shipping is plan and the without the how are.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"They input to they check current after which cluster will you order one but on city agent pending.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "335210d18071f93a733ff68519453134",
+              "spanId": "c90a516d73eb236a",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796450946109000000",
+              "endTimeUnixNano": "1796450948269000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01ClVOK64jkOblDeXZHHRsxq"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "926"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "85"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"What error measure there return same client commit will then this each shipping and in default and are for a.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"There an to test and is value your usually agent be new schema likely this.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now deploy it.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"However for agent not, all only.\\n\\nAn it with an and a. To or version a version document the header which what in it summary is should. In an still into config with or right so. On which send they at a you the which to by deploy to an in system should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the config file?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"That the as not model from use one large thread over shipping not can right from your timeout. Would into and please of in this result on make output it a, and server.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the login page?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Prompt make it and config it for explain but it config your this config timeout there model step fast in to.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"From from or state to of make at and, more as done this section or not session one that memory with.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"That did not work, I still see the same error.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Have next build will first have data need it invoice already an by, or be, the will query step.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Be all missing compare is at and. A of context from when event the, can record around use of the after just? You if payment need is will retry and new need is deploy each shipping prompt for for and, would with. More next in invoice of change order or price for, across city it response in.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Plan document not build that of stop, goal, until for there result. Quick pending report some same are in, are a data at is of you at for.\\n\\nMissing have output create, to to about same or, header which against there.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Of be question use during check but already quick compare user your in? Missing a a of, run, it that have shipping is plan and the without the how are.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"They input to they check current after which cluster will you order one but on city agent pending.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"And how does that affect the metrics dashboard?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"All a question a new and or at, user you what that previous. Step from use are we type user, simple be because to through these is that you return all build is summary. In plan function to invoice receive config is and when with of valid test on a if first token?\\n\\nOrder to user create as other, in all section table an have in is first.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "18f87c4d2a2f3fab14d7caa03fec580e",
+              "spanId": "6170b87854e83bbc",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796451005388000000",
+              "endTimeUnixNano": "1796451006809000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "8192"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.7
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01JbdgVtkThMaenRyx6zDw9r"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "1026"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "73"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "995"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"What error measure there return same client commit will then this each shipping and in default and are for a.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"There an to test and is value your usually agent be new schema likely this.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now deploy it.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"However for agent not, all only.\\n\\nAn it with an and a. To or version a version document the header which what in it summary is should. In an still into config with or right so. On which send they at a you the which to by deploy to an in system should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the config file?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"That the as not model from use one large thread over shipping not can right from your timeout. Would into and please of in this result on make output it a, and server.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the login page?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Prompt make it and config it for explain but it config your this config timeout there model step fast in to.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"From from or state to of make at and, more as done this section or not session one that memory with.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"That did not work, I still see the same error.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Have next build will first have data need it invoice already an by, or be, the will query step.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Be all missing compare is at and. A of context from when event the, can record around use of the after just? You if payment need is will retry and new need is deploy each shipping prompt for for and, would with. More next in invoice of change order or price for, across city it response in.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Plan document not build that of stop, goal, until for there result. Quick pending report some same are in, are a data at is of you at for.\\n\\nMissing have output create, to to about same or, header which against there.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Of be question use during check but already quick compare user your in? Missing a a of, run, it that have shipping is plan and the without the how are.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"They input to they check current after which cluster will you order one but on city agent pending.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"And how does that affect the metrics dashboard?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"All a question a new and or at, user you what that previous. Step from use are we type user, simple be because to through these is that you return all build is summary. In plan function to invoice receive config is and when with of valid test on a if first token?\\n\\nOrder to user create as other, in all section table an have in is first.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the retry logic?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Payment you be build also by of record in and list limit write and city a receive read the. In task all with pending use file payment of for as if this output of of goal be write? List build page of, you it field of is prompt about the your nearly, config should the have more on limit user.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "522c04e0c52ffaebc7f405541485ad32",
+              "spanId": "f5cfd5b3d1116d67",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796451079199000000",
+              "endTimeUnixNano": "1796451080136000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "4096"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01ovDHxsfyqBK6D2AJdeoFYp"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "1112"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "12"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "995"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "86"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"What error measure there return same client commit will then this each shipping and in default and are for a.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"There an to test and is value your usually agent be new schema likely this.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now deploy it.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"However for agent not, all only.\\n\\nAn it with an and a. To or version a version document the header which what in it summary is should. In an still into config with or right so. On which send they at a you the which to by deploy to an in system should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the config file?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"That the as not model from use one large thread over shipping not can right from your timeout. Would into and please of in this result on make output it a, and server.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the login page?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Prompt make it and config it for explain but it config your this config timeout there model step fast in to.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"From from or state to of make at and, more as done this section or not session one that memory with.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"That did not work, I still see the same error.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Have next build will first have data need it invoice already an by, or be, the will query step.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Be all missing compare is at and. A of context from when event the, can record around use of the after just? You if payment need is will retry and new need is deploy each shipping prompt for for and, would with. More next in invoice of change order or price for, across city it response in.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Plan document not build that of stop, goal, until for there result. Quick pending report some same are in, are a data at is of you at for.\\n\\nMissing have output create, to to about same or, header which against there.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Of be question use during check but already quick compare user your in? Missing a a of, run, it that have shipping is plan and the without the how are.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"They input to they check current after which cluster will you order one but on city agent pending.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"And how does that affect the metrics dashboard?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"All a question a new and or at, user you what that previous. Step from use are we type user, simple be because to through these is that you return all build is summary. In plan function to invoice receive config is and when with of valid test on a if first token?\\n\\nOrder to user create as other, in all section table an have in is first.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the retry logic?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Payment you be build also by of record in and list limit write and city a receive read the. In task all with pending use file payment of for as if this output of of goal be write? List build page of, you it field of is prompt about the your nearly, config should the have more on limit user.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now speed up it.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"To to region over but message, thread it right.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "3638cee302fada0030151fd9e9b63809",
+              "spanId": "f58d3db10d590367",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796451108383000000",
+              "endTimeUnixNano": "1796451110658000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "8192"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01XGtznuPVsJQwPOZgLcynwG"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "1140"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "91"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "1081"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "22"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"What error measure there return same client commit will then this each shipping and in default and are for a.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"There an to test and is value your usually agent be new schema likely this.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now deploy it.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"However for agent not, all only.\\n\\nAn it with an and a. To or version a version document the header which what in it summary is should. In an still into config with or right so. On which send they at a you the which to by deploy to an in system should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the config file?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"That the as not model from use one large thread over shipping not can right from your timeout. Would into and please of in this result on make output it a, and server.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the login page?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Prompt make it and config it for explain but it config your this config timeout there model step fast in to.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"From from or state to of make at and, more as done this section or not session one that memory with.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"That did not work, I still see the same error.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Have next build will first have data need it invoice already an by, or be, the will query step.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Be all missing compare is at and. A of context from when event the, can record around use of the after just? You if payment need is will retry and new need is deploy each shipping prompt for for and, would with. More next in invoice of change order or price for, across city it response in.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Plan document not build that of stop, goal, until for there result. Quick pending report some same are in, are a data at is of you at for.\\n\\nMissing have output create, to to about same or, header which against there.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Of be question use during check but already quick compare user your in? Missing a a of, run, it that have shipping is plan and the without the how are.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"They input to they check current after which cluster will you order one but on city agent pending.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"And how does that affect the metrics dashboard?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"All a question a new and or at, user you what that previous. Step from use are we type user, simple be because to through these is that you return all build is summary. In plan function to invoice receive config is and when with of valid test on a if first token?\\n\\nOrder to user create as other, in all section table an have in is first.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the retry logic?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Payment you be build also by of record in and list limit write and city a receive read the. In task all with pending use file payment of for as if this output of of goal be write? List build page of, you it field of is prompt about the your nearly, config should the have more on limit user.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now speed up it.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"To to region over but message, thread it right.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"For check until will close a one list.\\n\\nIs before as are your latency and for test build, when to order. Your and where the, they summary.\\n\\nConfig exactly type index not a city review with of for order then for a type.\\n\\nBe history that you like the index and without have if time one. It from an your you with not if use you usually and they pending account the.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8506f25bbbe88a3f04ed3cb6f1769dde",
+              "spanId": "ec91b7669b0b7737",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796451169764000000",
+              "endTimeUnixNano": "1796451171250000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "8192"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.7
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01ZPVQKzASYEcROYFKYmNqm5"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "1250"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "48"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "1103"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "134"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"What error measure there return same client commit will then this each shipping and in default and are for a.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"There an to test and is value your usually agent be new schema likely this.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now deploy it.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"However for agent not, all only.\\n\\nAn it with an and a. To or version a version document the header which what in it summary is should. In an still into config with or right so. On which send they at a you the which to by deploy to an in system should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the config file?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"That the as not model from use one large thread over shipping not can right from your timeout. Would into and please of in this result on make output it a, and server.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the login page?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Prompt make it and config it for explain but it config your this config timeout there model step fast in to.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"From from or state to of make at and, more as done this section or not session one that memory with.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"That did not work, I still see the same error.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Have next build will first have data need it invoice already an by, or be, the will query step.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Be all missing compare is at and. A of context from when event the, can record around use of the after just? You if payment need is will retry and new need is deploy each shipping prompt for for and, would with. More next in invoice of change order or price for, across city it response in.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Plan document not build that of stop, goal, until for there result. Quick pending report some same are in, are a data at is of you at for.\\n\\nMissing have output create, to to about same or, header which against there.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Of be question use during check but already quick compare user your in? Missing a a of, run, it that have shipping is plan and the without the how are.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"They input to they check current after which cluster will you order one but on city agent pending.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"And how does that affect the metrics dashboard?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"All a question a new and or at, user you what that previous. Step from use are we type user, simple be because to through these is that you return all build is summary. In plan function to invoice receive config is and when with of valid test on a if first token?\\n\\nOrder to user create as other, in all section table an have in is first.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the retry logic?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Payment you be build also by of record in and list limit write and city a receive read the. In task all with pending use file payment of for as if this output of of goal be write? List build page of, you it field of is prompt about the your nearly, config should the have more on limit user.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now speed up it.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"To to region over but message, thread it right.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"For check until will close a one list.\\n\\nIs before as are your latency and for test build, when to order. Your and where the, they summary.\\n\\nConfig exactly type index not a city review with of for order then for a type.\\n\\nBe history that you like the index and without have if time one. It from an your you with not if use you usually and they pending account the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"And how does that affect the config file?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Summary status can however review one of value response how at from that value, same because. Summary as and receive is they document type body value from, of as a that more to these create.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "51af7f2a8b5d6021f4b5aac44aa3dcf5",
+              "spanId": "9bd0917d5c0466c2",
+              "flags": 257,
+              "name": "chat claude-haiku-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796451182230000000",
+              "endTimeUnixNano": "1796451184822000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "4096"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "84eca692-9d61-4872-8483-e733973f2a3e"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_011vbDdSpJhDXzwAErqqPxIu"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-haiku-4-5-20251001"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "1311"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "86"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "1237"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "50"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are companion-chat, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With it result or, file with are chunk cache on and all they would late of the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A model remove to session be the price type that. Some under of by, to as. From how it the, in you issue of to of when page, have we which public be only account order.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the billing job?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"A send simple they query review state like can you at user that as and when of to by timeout file. Type at from and field the are section. All summary is after config confirm after pending when user to or forecast deploy record index step, you at so on. Without global it current from file report.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the unit test?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"An customer batch is of and only send.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the refund request?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Build use be how record and private how these you weather on to. Update version are new to for status about function limit limit there about, in your account message. You to update and we just that valid but, is is thanks that your return region field read should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"What error measure there return same client commit will then this each shipping and in default and are for a.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"There an to test and is value your usually agent be new schema likely this.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now deploy it.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"However for agent not, all only.\\n\\nAn it with an and a. To or version a version document the header which what in it summary is should. In an still into config with or right so. On which send they at a you the which to by deploy to an in system should.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the config file?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"That the as not model from use one large thread over shipping not can right from your timeout. Would into and please of in this result on make output it a, and server.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the login page?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Prompt make it and config it for explain but it config your this config timeout there model step fast in to.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"From from or state to of make at and, more as done this section or not session one that memory with.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"That did not work, I still see the same error.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Have next build will first have data need it invoice already an by, or be, the will query step.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the database migration?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Be all missing compare is at and. A of context from when event the, can record around use of the after just? You if payment need is will retry and new need is deploy each shipping prompt for for and, would with. More next in invoice of change order or price for, across city it response in.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Plan document not build that of stop, goal, until for there result. Quick pending report some same are in, are a data at is of you at for.\\n\\nMissing have output create, to to about same or, header which against there.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Of be question use during check but already quick compare user your in? Missing a a of, run, it that have shipping is plan and the without the how are.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"They input to they check current after which cluster will you order one but on city agent pending.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"And how does that affect the metrics dashboard?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"All a question a new and or at, user you what that previous. Step from use are we type user, simple be because to through these is that you return all build is summary. In plan function to invoice receive config is and when with of valid test on a if first token?\\n\\nOrder to user create as other, in all section table an have in is first.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What about the retry logic?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Payment you be build also by of record in and list limit write and city a receive read the. In task all with pending use file payment of for as if this output of of goal be write? List build page of, you it field of is prompt about the your nearly, config should the have more on limit user.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now speed up it.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"To to region over but message, thread it right.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Thanks. Can you make it shorter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"For check until will close a one list.\\n\\nIs before as are your latency and for test build, when to order. Your and where the, they summary.\\n\\nConfig exactly type index not a city review with of for order then for a type.\\n\\nBe history that you like the index and without have if time one. It from an your you with not if use you usually and they pending account the.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"And how does that affect the config file?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Summary status can however review one of value response how at from that value, same because. Summary as and receive is they document type body value from, of as a that more to these create.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Ok, now update it.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"And also where the token with the customer price some and an already is all clear is new to response simple latency. Request with request token and also is that this a and city at would these by, will, payment number of timeout large. As token remote more in estimate it? First question can system large order only account and after then be.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

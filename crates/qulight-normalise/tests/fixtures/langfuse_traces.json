@@ -1,0 +1,23 @@
+{"resourceSpans":[{"resource":{"attributes":[
+  {"key":"service.name","value":{"stringValue":"support-bot"}},
+  {"key":"langfuse.environment","value":{"stringValue":"production"}},
+  {"key":"langfuse.release","value":{"stringValue":"v1.4.2"}}]},
+ "scopeSpans":[{"scope":{"name":"langfuse-sdk","version":"5.3.0"},
+  "spans":[{"traceId":"a3c1a3c1a3c1a3c1a3c1a3c1a3c1a3c1","spanId":"9f2e9f2e9f2e9f2e","parentSpanId":"11ab11ab11ab11ab","name":"llm-call","kind":1,
+   "attributes":[
+    {"key":"langfuse.observation.type","value":{"stringValue":"generation"}},
+    {"key":"langfuse.environment","value":{"stringValue":"production"}},
+    {"key":"session.id","value":{"stringValue":"chat_789"}},
+    {"key":"user.id","value":{"stringValue":"user_123"}},
+    {"key":"langfuse.trace.name","value":{"stringValue":"support-chat"}},
+    {"key":"langfuse.trace.tags","value":{"arrayValue":{"values":[{"stringValue":"beta"}]}}},
+    {"key":"langfuse.trace.metadata.tenant","value":{"stringValue":"\"acme\""}},
+    {"key":"langfuse.observation.model.name","value":{"stringValue":"gpt-4o"}},
+    {"key":"langfuse.observation.model.parameters","value":{"stringValue":"{\"temperature\":0.2}"}},
+    {"key":"langfuse.observation.input","value":{"stringValue":"[{\"role\":\"user\",\"content\":\"Hi\"}]"}},
+    {"key":"langfuse.observation.output","value":{"stringValue":"{\"role\":\"assistant\",\"content\":\"Hello!\"}"}},
+    {"key":"langfuse.observation.usage_details","value":{"stringValue":"{\"input\":120,\"output\":8,\"input_cached_tokens\":64}"}},
+    {"key":"langfuse.observation.cost_details","value":{"stringValue":"{\"total\":0.00042}"}},
+    {"key":"langfuse.observation.completion_start_time","value":{"stringValue":"\"2026-12-04T10:00:00.412000Z\""}},
+    {"key":"langfuse.observation.metadata.step","value":{"stringValue":"2"}},
+    {"key":"langfuse.version","value":{"stringValue":"agent-v3"}}]}]}]}]}

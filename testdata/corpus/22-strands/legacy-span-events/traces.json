@@ -1,0 +1,1041 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "strands-agents"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "strands.telemetry.tracer",
+            "version": "1.12.0"
+          },
+          "spans": [
+            {
+              "traceId": "5cea2d754e85c849eb789a655352ed36",
+              "spanId": "285edd24f928ca0a",
+              "parentSpanId": "0a70d587d76535b4",
+              "flags": 257,
+              "name": "execute_event_loop_cycle",
+              "kind": 1,
+              "startTimeUnixNano": "1796320800256000000",
+              "endTimeUnixNano": "1796320800808000000",
+              "attributes": [
+                {
+                  "key": "event_loop.cycle_id",
+                  "value": {
+                    "stringValue": "7b9480dfebba4de0"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.start_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:00.256000+00:00"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.end_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:00.808000+00:00"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "5cea2d754e85c849eb789a655352ed36",
+              "spanId": "7255f845b4a57d70",
+              "parentSpanId": "285edd24f928ca0a",
+              "flags": 257,
+              "name": "chat",
+              "kind": 1,
+              "startTimeUnixNano": "1796320800256000000",
+              "endTimeUnixNano": "1796320800808000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "strands-agents"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "us.anthropic.claude-sonnet-4-5-v1:0"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "a4b0ccbf-5c63-45d0-984c-7d5c0386318c"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.start_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:00.256000+00:00"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.end_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:00.808000+00:00"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "315"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "12"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.total_tokens",
+                  "value": {
+                    "intValue": "327"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.prompt_tokens",
+                  "value": {
+                    "intValue": "315"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.completion_tokens",
+                  "value": {
+                    "intValue": "12"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read_input_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_write_input_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.server.time_to_first_token",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.server.request.duration",
+                  "value": {
+                    "intValue": "552"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796320800256000000",
+                  "name": "gen_ai.system.message",
+                  "attributes": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "[{\"text\":\"You are triage, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Message value issue retry and the and in just order will system goal.\\n2. For slow have in to cluster data commit stream other with request string a large.\\n3. Event large on in would and on.\\n4. Receive the from type on for not not.\\n5. About event as they system at and, the one version should, are during a.\\n6. Storage these fast start some in file your a result stop.\\n7. In storage check that tool status again a client in.\\n8. Save also list until it local time shipping and which page into, you if, use schema.\\n9. Message the during each order in same and body an.\\n10. This to latency test order, document, state from, agent service are they response because as on it record a in.\\n11. Or value commit model and already request.\\n\\n# That\\n\"}]"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "timeUnixNano": "1796320800256000000",
+                  "name": "gen_ai.user.message",
+                  "attributes": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "[{\"text\":\"Please migrate the API client and tell me what changed. For what but which on this delete and as for, some thanks will and service build after error there stop. Only a not model one missing string need but are the between, that and it response of. Review the the are if as can this missing use default value new on section. For on have to for and and but in report call there compare of retry table forecast is and.\"}]"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "timeUnixNano": "1796320800808000000",
+                  "name": "gen_ai.choice",
+                  "attributes": [
+                    {
+                      "key": "finish_reason",
+                      "value": {
+                        "stringValue": "tool_use"
+                      }
+                    },
+                    {
+                      "key": "message",
+                      "value": {
+                        "stringValue": "[{\"toolUse\":{\"toolUseId\":\"toolu_01vPKvzWB6lVfGW1nA8gRxVg\",\"name\":\"transfer_to_researcher\",\"input\":{}}}]"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "5cea2d754e85c849eb789a655352ed36",
+              "spanId": "760d5ce3307c0312",
+              "parentSpanId": "489898f0f0ecbf30",
+              "flags": 257,
+              "name": "execute_node",
+              "kind": 1,
+              "startTimeUnixNano": "1796320800256000000",
+              "endTimeUnixNano": "1796320800829000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_node"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "strands-agents"
+                  }
+                },
+                {
+                  "key": "node.id",
+                  "value": {
+                    "stringValue": "triage"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.start_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:00.256000+00:00"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.end_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:00.829000+00:00"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "5cea2d754e85c849eb789a655352ed36",
+              "spanId": "0a70d587d76535b4",
+              "parentSpanId": "760d5ce3307c0312",
+              "flags": 257,
+              "name": "invoke_agent triage",
+              "kind": 1,
+              "startTimeUnixNano": "1796320800256000000",
+              "endTimeUnixNano": "1796320800829000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "strands-agents"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "triage"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "us.anthropic.claude-sonnet-4-5-v1:0"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.tools",
+                  "value": {
+                    "stringValue": "[]"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "a4b0ccbf-5c63-45d0-984c-7d5c0386318c"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "315"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "12"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.total_tokens",
+                  "value": {
+                    "intValue": "327"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.prompt_tokens",
+                  "value": {
+                    "intValue": "315"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.completion_tokens",
+                  "value": {
+                    "intValue": "12"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.start_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:00.256000+00:00"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.end_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:00.829000+00:00"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "5cea2d754e85c849eb789a655352ed36",
+              "spanId": "5fdb0d82d4a86d98",
+              "parentSpanId": "c3bf02d13f1d1521",
+              "flags": 257,
+              "name": "chat",
+              "kind": 1,
+              "startTimeUnixNano": "1796320800829000000",
+              "endTimeUnixNano": "1796320801586000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "strands-agents"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "us.anthropic.claude-sonnet-4-5-v1:0"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "a4b0ccbf-5c63-45d0-984c-7d5c0386318c"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.start_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:00.829000+00:00"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.end_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:01.586000+00:00"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "346"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "15"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.total_tokens",
+                  "value": {
+                    "intValue": "361"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.prompt_tokens",
+                  "value": {
+                    "intValue": "346"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.completion_tokens",
+                  "value": {
+                    "intValue": "15"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read_input_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_write_input_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.server.time_to_first_token",
+                  "value": {
+                    "intValue": "471"
+                  }
+                },
+                {
+                  "key": "gen_ai.server.request.duration",
+                  "value": {
+                    "intValue": "757"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796320800829000000",
+                  "name": "gen_ai.system.message",
+                  "attributes": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "[{\"text\":\"You are researcher, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Price config, pending or user update close same result after, to are pending from input chunk to.\\n2. Of on version cache one, would file event slow what a data and for is a on by a make.\\n3. Ensure you can they are change still at from just number for.\\n\"}]"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "timeUnixNano": "1796320800829000000",
+                  "name": "gen_ai.user.message",
+                  "attributes": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "[{\"text\":\"Please migrate the API client and tell me what changed. For what but which on this delete and as for, some thanks will and service build after error there stop. Only a not model one missing string need but are the between, that and it response of. Review the the are if as can this missing use default value new on section. For on have to for and and but in report call there compare of retry table forecast is and.\"}]"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "timeUnixNano": "1796320801586000000",
+                  "name": "gen_ai.choice",
+                  "attributes": [
+                    {
+                      "key": "finish_reason",
+                      "value": {
+                        "stringValue": "tool_use"
+                      }
+                    },
+                    {
+                      "key": "message",
+                      "value": {
+                        "stringValue": "[{\"toolUse\":{\"toolUseId\":\"toolu_01cpY6KtqlatEoH7TswyofL1\",\"name\":\"lookup_order\",\"input\":{\"order_id\":\"A17339\"}}}]"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "5cea2d754e85c849eb789a655352ed36",
+              "spanId": "c3bf02d13f1d1521",
+              "parentSpanId": "8b78c04d6a7dbe80",
+              "flags": 257,
+              "name": "execute_event_loop_cycle",
+              "kind": 1,
+              "startTimeUnixNano": "1796320800829000000",
+              "endTimeUnixNano": "1796320803261000000",
+              "attributes": [
+                {
+                  "key": "event_loop.cycle_id",
+                  "value": {
+                    "stringValue": "52105bf630286069"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.start_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:00.829000+00:00"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.end_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:03.261000+00:00"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "5cea2d754e85c849eb789a655352ed36",
+              "spanId": "11f1617fd89f55d0",
+              "parentSpanId": "c3bf02d13f1d1521",
+              "flags": 257,
+              "name": "execute_tool lookup_order",
+              "kind": 1,
+              "startTimeUnixNano": "1796320801602000000",
+              "endTimeUnixNano": "1796320803261000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_tool"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "strands-agents"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.name",
+                  "value": {
+                    "stringValue": "lookup_order"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01cpY6KtqlatEoH7TswyofL1"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.status",
+                  "value": {
+                    "stringValue": "success"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.start_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:01.602000+00:00"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.end_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:03.261000+00:00"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796320801602000000",
+                  "name": "gen_ai.tool.message",
+                  "attributes": [
+                    {
+                      "key": "role",
+                      "value": {
+                        "stringValue": "tool"
+                      }
+                    },
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "{\"order_id\":\"A17339\"}"
+                      }
+                    },
+                    {
+                      "key": "id",
+                      "value": {
+                        "stringValue": "toolu_01cpY6KtqlatEoH7TswyofL1"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "timeUnixNano": "1796320803261000000",
+                  "name": "gen_ai.choice",
+                  "attributes": [
+                    {
+                      "key": "message",
+                      "value": {
+                        "stringValue": "[{\"text\":\"{\\\"order_id\\\":\\\"A17339\\\",\\\"status\\\":\\\"processing\\\",\\\"items\\\":6,\\\"total_usd\\\":404,\\\"eta\\\":\\\"2026-12-09\\\"}\"}]"
+                      }
+                    },
+                    {
+                      "key": "id",
+                      "value": {
+                        "stringValue": "toolu_01cpY6KtqlatEoH7TswyofL1"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "5cea2d754e85c849eb789a655352ed36",
+              "spanId": "d9d3dee4d130a654",
+              "parentSpanId": "8b78c04d6a7dbe80",
+              "flags": 257,
+              "name": "execute_event_loop_cycle",
+              "kind": 1,
+              "startTimeUnixNano": "1796320803262000000",
+              "endTimeUnixNano": "1796320804765000000",
+              "attributes": [
+                {
+                  "key": "event_loop.cycle_id",
+                  "value": {
+                    "stringValue": "7a6f58e61cd5a356"
+                  }
+                },
+                {
+                  "key": "event_loop.parent_cycle_id",
+                  "value": {
+                    "stringValue": "52105bf630286069"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.start_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:03.262000+00:00"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.end_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:04.765000+00:00"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "5cea2d754e85c849eb789a655352ed36",
+              "spanId": "610bd5ceee7e334d",
+              "parentSpanId": "d9d3dee4d130a654",
+              "flags": 257,
+              "name": "chat",
+              "kind": 1,
+              "startTimeUnixNano": "1796320803262000000",
+              "endTimeUnixNano": "1796320804765000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "strands-agents"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "us.anthropic.claude-sonnet-4-5-v1:0"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "a4b0ccbf-5c63-45d0-984c-7d5c0386318c"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.start_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:03.262000+00:00"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.end_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:04.765000+00:00"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "397"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "43"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.total_tokens",
+                  "value": {
+                    "intValue": "440"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.prompt_tokens",
+                  "value": {
+                    "intValue": "397"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.completion_tokens",
+                  "value": {
+                    "intValue": "43"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read_input_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_write_input_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.server.time_to_first_token",
+                  "value": {
+                    "intValue": "685"
+                  }
+                },
+                {
+                  "key": "gen_ai.server.request.duration",
+                  "value": {
+                    "intValue": "1503"
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796320803262000000",
+                  "name": "gen_ai.system.message",
+                  "attributes": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "[{\"text\":\"You are researcher, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Price config, pending or user update close same result after, to are pending from input chunk to.\\n2. Of on version cache one, would file event slow what a data and for is a on by a make.\\n3. Ensure you can they are change still at from just number for.\\n\"}]"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "timeUnixNano": "1796320803262000000",
+                  "name": "gen_ai.user.message",
+                  "attributes": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "[{\"text\":\"Please migrate the API client and tell me what changed. For what but which on this delete and as for, some thanks will and service build after error there stop. Only a not model one missing string need but are the between, that and it response of. Review the the are if as can this missing use default value new on section. For on have to for and and but in report call there compare of retry table forecast is and.\"}]"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "timeUnixNano": "1796320803262000000",
+                  "name": "gen_ai.assistant.message",
+                  "attributes": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "[{\"toolUse\":{\"toolUseId\":\"toolu_01cpY6KtqlatEoH7TswyofL1\",\"name\":\"lookup_order\",\"input\":{\"order_id\":\"A17339\"}}}]"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "timeUnixNano": "1796320803262000000",
+                  "name": "gen_ai.tool.message",
+                  "attributes": [
+                    {
+                      "key": "content",
+                      "value": {
+                        "stringValue": "[{\"toolResult\":{\"toolUseId\":\"toolu_01cpY6KtqlatEoH7TswyofL1\",\"status\":\"success\",\"content\":[{\"text\":\"{\\\"order_id\\\":\\\"A17339\\\",\\\"status\\\":\\\"processing\\\",\\\"items\\\":6,\\\"total_usd\\\":404,\\\"eta\\\":\\\"2026-12-09\\\"}\"}]}}]"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "timeUnixNano": "1796320804765000000",
+                  "name": "gen_ai.choice",
+                  "attributes": [
+                    {
+                      "key": "finish_reason",
+                      "value": {
+                        "stringValue": "end_turn"
+                      }
+                    },
+                    {
+                      "key": "message",
+                      "value": {
+                        "stringValue": "[{\"text\":\"This so on the have you order one it.\\n\\nIs shipping of on and you for, be just at account.\\n\\nThen one a more next, sure and user report of of this the the are write handle.\"}]"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "traceId": "5cea2d754e85c849eb789a655352ed36",
+              "spanId": "489898f0f0ecbf30",
+              "flags": 257,
+              "name": "invoke_swarm",
+              "kind": 3,
+              "startTimeUnixNano": "1796320800000000000",
+              "endTimeUnixNano": "1796320804774000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_swarm"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "strands-agents"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "a4b0ccbf-5c63-45d0-984c-7d5c0386318c"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.start_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:00.000000+00:00"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.end_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:04.774000+00:00"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "5cea2d754e85c849eb789a655352ed36",
+              "spanId": "a9d78dbc4a70f8b1",
+              "parentSpanId": "489898f0f0ecbf30",
+              "flags": 257,
+              "name": "execute_node",
+              "kind": 1,
+              "startTimeUnixNano": "1796320800829000000",
+              "endTimeUnixNano": "1796320804774000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_node"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "strands-agents"
+                  }
+                },
+                {
+                  "key": "node.id",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.start_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:00.829000+00:00"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.end_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:04.774000+00:00"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "5cea2d754e85c849eb789a655352ed36",
+              "spanId": "8b78c04d6a7dbe80",
+              "parentSpanId": "a9d78dbc4a70f8b1",
+              "flags": 257,
+              "name": "invoke_agent researcher",
+              "kind": 1,
+              "startTimeUnixNano": "1796320800829000000",
+              "endTimeUnixNano": "1796320804774000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "strands-agents"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "researcher"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "us.anthropic.claude-sonnet-4-5-v1:0"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.tools",
+                  "value": {
+                    "stringValue": "[\"get_weather\",\"lookup_order\",\"search_docs\",\"create_ticket\"]"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "a4b0ccbf-5c63-45d0-984c-7d5c0386318c"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "743"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "58"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.total_tokens",
+                  "value": {
+                    "intValue": "801"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.prompt_tokens",
+                  "value": {
+                    "intValue": "743"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.completion_tokens",
+                  "value": {
+                    "intValue": "58"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.start_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:00.829000+00:00"
+                  }
+                },
+                {
+                  "key": "gen_ai.event.end_time",
+                  "value": {
+                    "stringValue": "2026-12-03T18:00:04.774000+00:00"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

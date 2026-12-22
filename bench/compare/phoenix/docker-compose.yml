@@ -1,0 +1,29 @@
+# Phoenix on Postgres, after the docker-compose.yml in Phoenix's repository
+# (https://github.com/Arize-ai/phoenix/blob/main/docker-compose.yml, read 9 December 2026).
+# Changed for the comparison run:
+# - the published image (the same one as the SQLite run) instead of a local build;
+# - no host ports: the load driver joins the stack's network;
+# - the same local admin secret, secret and telemetry setting as the SQLite run in run.sh.
+# Postgres 16, its user, password and volume are as upstream.
+services:
+  phoenix:
+    image: arizephoenix/phoenix:latest
+    depends_on:
+      - db
+    environment:
+      - PHOENIX_SQL_DATABASE_URL=postgresql://postgres:postgres@db:5432/postgres
+      - PHOENIX_SECRET=plcmp-local-phoenix-secret-0123456789abcdef
+      - PHOENIX_ADMIN_SECRET=plcmp-local-admin-secret-0123456789abcdef0123
+      - PHOENIX_TELEMETRY_ENABLED=false
+  db:
+    image: postgres:16
+    restart: always
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=postgres
+    volumes:
+      - database_data:/var/lib/postgresql/data
+volumes:
+  database_data:
+    driver: local

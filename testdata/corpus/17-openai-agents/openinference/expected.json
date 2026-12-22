@@ -1,0 +1,49 @@
+{
+  "source": "openai-agents-openinference",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": true,
+    "cache_read": true,
+    "cache_write": false,
+    "reasoning": true,
+    "cost": false,
+    "conversation_id": true,
+    "tools": true,
+    "failed_calls": true,
+    "tokens": true
+  },
+  "records": {
+    "spans": 9,
+    "log_records": 0,
+    "metric_points": 0,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": "11a62f44-5da3-47a0-985e-85a06dc3c763",
+      "traces": 1,
+      "llm_calls": 3,
+      "failed_llm_calls": 0,
+      "tool_calls": 1,
+      "failed_tool_calls": 0,
+      "agent_runs": 3,
+      "tokens": {
+        "input": 802,
+        "output": 218,
+        "cache_read": 0,
+        "cache_write": null,
+        "reasoning": 0
+      },
+      "cost_usd": null,
+      "models": [
+        "gpt-4.1"
+      ],
+      "unique_messages": 7,
+      "message_sends": 8
+    }
+  ],
+  "notes": [
+    "OpenAI Agents SDK through the OpenInference TracingProcessor: root span named after the workflow with session.id = group_id; agent spans with graph.node.id / graph.node.parent_id; handoff spans named \"handoff to {agent}\".",
+    "LLM spans named \"response\" (Responses API); tokens as llm.token_count.* (prompt includes cached tokens). Task and turn custom spans are not shown."
+  ]
+}

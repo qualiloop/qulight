@@ -1,0 +1,673 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "mastra-app"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "nodejs"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "2.2.0"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "@mastra/otel-exporter",
+            "version": "0.5.2"
+          },
+          "spans": [
+            {
+              "traceId": "1fd73795b3406005ae47f2f6d3e63a31",
+              "spanId": "52bacaf4303e7f17",
+              "parentSpanId": "1c3e9ca1a5e3684e",
+              "flags": 257,
+              "name": "chat gpt-4.1-mini",
+              "kind": 3,
+              "startTimeUnixNano": "1796331600098000000",
+              "endTimeUnixNano": "1796331600610000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "mastra.span.type",
+                  "value": {
+                    "stringValue": "model_inference"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1-mini"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.0
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1-mini"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "chatcmpl-sjuuyxB7d7RvsCNaJbdsb9xxMEGkz"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_calls"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "274"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "12"
+                  }
+                },
+                {
+                  "key": "mastra.completion_start_time",
+                  "value": {
+                    "stringValue": "2026-12-03T21:00:00.441Z"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are triage, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Message value issue retry and the and in just order will system goal.\\n2. For slow have in to cluster data commit stream other with request string a large.\\n3. Event large on in would and on.\\n4. Receive the from type on for not not.\\n5. About event as they system at and, the one version should, are during a.\\n6. Storage these fast start some in file your a result stop.\\n7. In storage check that tool status again a client in.\\n8. Save also list until it local time shipping and which page into, you if, use schema.\\n9. Message the during each order in same and body an.\\n10. This to latency test order, document, state from, agent service are they response because as on it record a in.\\n11. Or value commit model and already request.\\n\\n# That\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"I need to check our weather widget before Friday. Where do I start? And output more cluster to is. Type one call sure which it we status you to. At have they should your by is it it can deploy simple.\\n\\nIs user, the should what describe by need and is.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_ngvu81Xly9zYvfeONZQESBXW\",\"name\":\"transfer_to_researcher\",\"arguments\":{}}],\"finish_reason\":\"tool_calls\"}]"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.threadId",
+                  "value": {
+                    "stringValue": "f5b7a825-3ee9-4d99-9330-4b680bf8cc24"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.resourceId",
+                  "value": {
+                    "stringValue": "user_xmN9PE89"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "1fd73795b3406005ae47f2f6d3e63a31",
+              "spanId": "a12e100a8596b33b",
+              "parentSpanId": "2b578752d6cc734d",
+              "flags": 257,
+              "name": "workflow_step triage-step",
+              "kind": 1,
+              "startTimeUnixNano": "1796331600098000000",
+              "endTimeUnixNano": "1796331600626000000",
+              "attributes": [
+                {
+                  "key": "mastra.span.type",
+                  "value": {
+                    "stringValue": "workflow_step"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.threadId",
+                  "value": {
+                    "stringValue": "f5b7a825-3ee9-4d99-9330-4b680bf8cc24"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.resourceId",
+                  "value": {
+                    "stringValue": "user_xmN9PE89"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "1fd73795b3406005ae47f2f6d3e63a31",
+              "spanId": "1c3e9ca1a5e3684e",
+              "parentSpanId": "a12e100a8596b33b",
+              "flags": 257,
+              "name": "invoke_agent triageAgent",
+              "kind": 1,
+              "startTimeUnixNano": "1796331600098000000",
+              "endTimeUnixNano": "1796331600626000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "mastra.span.type",
+                  "value": {
+                    "stringValue": "agent_run"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.id",
+                  "value": {
+                    "stringValue": "triageAgent"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "Triage Agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "f5b7a825-3ee9-4d99-9330-4b680bf8cc24"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.threadId",
+                  "value": {
+                    "stringValue": "f5b7a825-3ee9-4d99-9330-4b680bf8cc24"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.resourceId",
+                  "value": {
+                    "stringValue": "user_xmN9PE89"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "1fd73795b3406005ae47f2f6d3e63a31",
+              "spanId": "48cb8068677c90fa",
+              "parentSpanId": "ad20231433ebb5ef",
+              "flags": 257,
+              "name": "chat gpt-4.1-mini",
+              "kind": 3,
+              "startTimeUnixNano": "1796331600626000000",
+              "endTimeUnixNano": "1796331601569000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "mastra.span.type",
+                  "value": {
+                    "stringValue": "model_inference"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1-mini"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.0
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1-mini"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "chatcmpl-44SnxUmz9lYBhOkKzkjIH0u4mPexv"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_calls"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "305"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "46"
+                  }
+                },
+                {
+                  "key": "mastra.completion_start_time",
+                  "value": {
+                    "stringValue": "2026-12-03T21:00:00.924Z"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are researcher, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Price config, pending or user update close same result after, to are pending from input chunk to.\\n2. Of on version cache one, would file event slow what a data and for is a on by a make.\\n3. Ensure you can they are change still at from just number for.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"I need to check our weather widget before Friday. Where do I start? And output more cluster to is. Type one call sure which it we status you to. At have they should your by is it it can deploy simple.\\n\\nIs user, the should what describe by need and is.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Quick is we, region just new that by this result call the.\"},{\"type\":\"tool_call\",\"id\":\"call_XDqNkuczSu3BVhu0omD8lUrr\",\"name\":\"search_docs\",\"arguments\":{\"query\":\"Verify cache from return we, so be of the timeout is thread one.\",\"top_k\":3}}],\"finish_reason\":\"tool_calls\"}]"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.threadId",
+                  "value": {
+                    "stringValue": "f5b7a825-3ee9-4d99-9330-4b680bf8cc24"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.resourceId",
+                  "value": {
+                    "stringValue": "user_xmN9PE89"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "1fd73795b3406005ae47f2f6d3e63a31",
+              "spanId": "4eb7512c6e35d1ec",
+              "parentSpanId": "ad20231433ebb5ef",
+              "flags": 257,
+              "name": "execute_tool search_docs",
+              "kind": 3,
+              "startTimeUnixNano": "1796331601587000000",
+              "endTimeUnixNano": "1796331602332000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_tool"
+                  }
+                },
+                {
+                  "key": "mastra.span.type",
+                  "value": {
+                    "stringValue": "tool_call"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.name",
+                  "value": {
+                    "stringValue": "search_docs"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "call_XDqNkuczSu3BVhu0omD8lUrr"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.arguments",
+                  "value": {
+                    "stringValue": "{\"query\":\"Verify cache from return we, so be of the timeout is thread one.\",\"top_k\":3}"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.result",
+                  "value": {
+                    "stringValue": "[{\"id\":\"doc-9860\",\"score\":0.9,\"text\":\"State which that one, schema order to by customer would about default it window.\\n\\nRequest to a so context private just client new with or this shipping be are first and shipping request to. Time that about like you model each instead reason there on in what confirm with not batch.\\n\\nAlso more of what the already an, what your context we be and value that but fast for run as are all. Other on from review you slow for how field open that into status use. Usually will each session the but payment previous by as test with. Goal address at plan, deploy when timeout status tool is will state service close the there convert the as valid and. Have more, the will maybe type value index if over on that issue simple deploy will address however customer it string confirm.\"},{\"id\":\"doc-8590\",\"score\":0.83,\"text\":\"At this summary the open document. Time stream not to one return simple over.\\n\\nUser and, to other with which, field event batch just input the through have retry?\"}]"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.threadId",
+                  "value": {
+                    "stringValue": "f5b7a825-3ee9-4d99-9330-4b680bf8cc24"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.resourceId",
+                  "value": {
+                    "stringValue": "user_xmN9PE89"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "1fd73795b3406005ae47f2f6d3e63a31",
+              "spanId": "242da1f1f4e9f0f3",
+              "parentSpanId": "ad20231433ebb5ef",
+              "flags": 257,
+              "name": "chat gpt-4.1-mini",
+              "kind": 3,
+              "startTimeUnixNano": "1796331602333000000",
+              "endTimeUnixNano": "1796331603188000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "mastra.span.type",
+                  "value": {
+                    "stringValue": "model_inference"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1-mini"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.7
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1-mini"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "chatcmpl-RF9tXzvweVSOlLkRdddgEPRdJ3D6N"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "620"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "20"
+                  }
+                },
+                {
+                  "key": "mastra.completion_start_time",
+                  "value": {
+                    "stringValue": "2026-12-03T21:00:03.025Z"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are researcher, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Price config, pending or user update close same result after, to are pending from input chunk to.\\n2. Of on version cache one, would file event slow what a data and for is a on by a make.\\n3. Ensure you can they are change still at from just number for.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"I need to check our weather widget before Friday. Where do I start? And output more cluster to is. Type one call sure which it we status you to. At have they should your by is it it can deploy simple.\\n\\nIs user, the should what describe by need and is.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Quick is we, region just new that by this result call the.\"},{\"type\":\"tool_call\",\"id\":\"call_XDqNkuczSu3BVhu0omD8lUrr\",\"name\":\"search_docs\",\"arguments\":{\"query\":\"Verify cache from return we, so be of the timeout is thread one.\",\"top_k\":3}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"call_XDqNkuczSu3BVhu0omD8lUrr\",\"response\":[{\"id\":\"doc-9860\",\"score\":0.9,\"text\":\"State which that one, schema order to by customer would about default it window.\\n\\nRequest to a so context private just client new with or this shipping be are first and shipping request to. Time that about like you model each instead reason there on in what confirm with not batch.\\n\\nAlso more of what the already an, what your context we be and value that but fast for run as are all. Other on from review you slow for how field open that into status use. Usually will each session the but payment previous by as test with. Goal address at plan, deploy when timeout status tool is will state service close the there convert the as valid and. Have more, the will maybe type value index if over on that issue simple deploy will address however customer it string confirm.\"},{\"id\":\"doc-8590\",\"score\":0.83,\"text\":\"At this summary the open document. Time stream not to one return simple over.\\n\\nUser and, to other with which, field event batch just input the through have retry?\"}]}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Issue all string should update the cache for as within by in they or and great.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.threadId",
+                  "value": {
+                    "stringValue": "f5b7a825-3ee9-4d99-9330-4b680bf8cc24"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.resourceId",
+                  "value": {
+                    "stringValue": "user_xmN9PE89"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "1fd73795b3406005ae47f2f6d3e63a31",
+              "spanId": "2b578752d6cc734d",
+              "flags": 257,
+              "name": "invoke_workflow triage_workflow",
+              "kind": 1,
+              "startTimeUnixNano": "1796331600000000000",
+              "endTimeUnixNano": "1796331603204000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_workflow"
+                  }
+                },
+                {
+                  "key": "mastra.span.type",
+                  "value": {
+                    "stringValue": "workflow_run"
+                  }
+                },
+                {
+                  "key": "gen_ai.workflow.name",
+                  "value": {
+                    "stringValue": "triage_workflow"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "f5b7a825-3ee9-4d99-9330-4b680bf8cc24"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.threadId",
+                  "value": {
+                    "stringValue": "f5b7a825-3ee9-4d99-9330-4b680bf8cc24"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.resourceId",
+                  "value": {
+                    "stringValue": "user_xmN9PE89"
+                  }
+                },
+                {
+                  "key": "mastra.tags",
+                  "value": {
+                    "stringValue": "[\"prod\"]"
+                  }
+                },
+                {
+                  "key": "mastra.workflow_run.input",
+                  "value": {
+                    "stringValue": "{\"message\":\"I need to check our weather widget before Friday. Where do I start? And output more cluster to is. Type one call sure which it we status you to. At have they should your by is it it can deploy simple.\\n\\nIs user, the should what describe by need and is.\"}"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "1fd73795b3406005ae47f2f6d3e63a31",
+              "spanId": "43777e3a92950856",
+              "parentSpanId": "2b578752d6cc734d",
+              "flags": 257,
+              "name": "workflow_step researcher-step",
+              "kind": 1,
+              "startTimeUnixNano": "1796331600626000000",
+              "endTimeUnixNano": "1796331603204000000",
+              "attributes": [
+                {
+                  "key": "mastra.span.type",
+                  "value": {
+                    "stringValue": "workflow_step"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.threadId",
+                  "value": {
+                    "stringValue": "f5b7a825-3ee9-4d99-9330-4b680bf8cc24"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.resourceId",
+                  "value": {
+                    "stringValue": "user_xmN9PE89"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "1fd73795b3406005ae47f2f6d3e63a31",
+              "spanId": "ad20231433ebb5ef",
+              "parentSpanId": "43777e3a92950856",
+              "flags": 257,
+              "name": "invoke_agent researcherAgent",
+              "kind": 1,
+              "startTimeUnixNano": "1796331600626000000",
+              "endTimeUnixNano": "1796331603204000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "mastra.span.type",
+                  "value": {
+                    "stringValue": "agent_run"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.id",
+                  "value": {
+                    "stringValue": "researcherAgent"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "Researcher Agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "f5b7a825-3ee9-4d99-9330-4b680bf8cc24"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.threadId",
+                  "value": {
+                    "stringValue": "f5b7a825-3ee9-4d99-9330-4b680bf8cc24"
+                  }
+                },
+                {
+                  "key": "mastra.metadata.resourceId",
+                  "value": {
+                    "stringValue": "user_xmN9PE89"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

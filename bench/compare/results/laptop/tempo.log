@@ -1,0 +1,15 @@
+== tempo: start
+{"step":"start","stack":"tempo","ready_secs":14.4,"containers":3}
+== tempo: settle 120 s, idle 60 s
+{"step":"idle","stack":"tempo","memory":{"samples": 14, "total": {"mean_mib": 523.9, "peak_mib": 539.6}, "total_cpu_pct": {"mean": 16.7, "peak": 28.2}, "containers": {"plcmp-tempo-grafana-1": {"mean_mib": 447.4, "peak_mib": 461.0, "cpu_mean_pct": 14.6}, "plcmp-tempo-prometheus-1": {"mean_mib": 40.7, "peak_mib": 41.9, "cpu_mean_pct": 1.3}, "plcmp-tempo-tempo-1": {"mean_mib": 35.8, "peak_mib": 37.8, "cpu_mean_pct": 0.7}}}}
+== tempo: send 100000 spans at 500/s
+{"step":"load","stack":"tempo","send":{"step":"send","label":"tempo","proto":"http","conns":4,"rate_target_spans_per_s":500.0,"requests_ok":21577,"requests_retried_429_503":0,"requests_failed":0,"first_failure":null,"span_equivalents":100003,"bytes":408468156,"secs":199.97,"spans_per_s":500.0,"mb_per_s":2.04,"latency":{"n":21577,"p50_ms":1.2,"p95_ms":5.52,"p99_ms":16.61,"max_ms":527.532714},"memory":null,"feed":{"source":"generated","stopped_early":true}},"stored_count":100003,"drain_secs":8.8,"memory":{"samples": 58, "total": {"mean_mib": 761.7, "peak_mib": 921.0}, "total_cpu_pct": {"mean": 37.5, "peak": 199.3}, "containers": {"plcmp-tempo-grafana-1": {"mean_mib": 508.9, "peak_mib": 521.2, "cpu_mean_pct": 10.0}, "plcmp-tempo-prometheus-1": {"mean_mib": 49.8, "peak_mib": 53.0, "cpu_mean_pct": 1.1}, "plcmp-tempo-tempo-1": {"mean_mib": 203.0, "peak_mib": 355.8, "cpu_mean_pct": 26.5}}}}
+== tempo: idle after load
+{"step":"after","stack":"tempo","memory":{"samples": 13, "total": {"mean_mib": 793.8, "peak_mib": 828.5}, "total_cpu_pct": {"mean": 7.1, "peak": 16.5}, "containers": {"plcmp-tempo-grafana-1": {"mean_mib": 487.1, "peak_mib": 518.9, "cpu_mean_pct": 4.4}, "plcmp-tempo-prometheus-1": {"mean_mib": 53.0, "peak_mib": 54.0, "cpu_mean_pct": 1.0}, "plcmp-tempo-tempo-1": {"mean_mib": 253.7, "peak_mib": 257.3, "cpu_mean_pct": 1.7}}}}
+== tempo: disk
+{"step":"disk_after_drain","stack":"tempo","volumes":{"plcmp-tempo_tempo-data":58913340},"subdirs":{"plcmp-tempo_tempo-data/blocks":28893482,"plcmp-tempo_tempo-data/generator":16384,"plcmp-tempo_tempo-data/live-store":29991186,"plcmp-tempo_tempo-data/wal":8192},"storage":null,"count":100003}
+== tempo: wait 900 s, then disk again
+{"step":"late","stack":"tempo","waited_secs":901,"memory":{"samples": 209, "total": {"mean_mib": 619.7, "peak_mib": 781.8}, "total_cpu_pct": {"mean": 6.3, "peak": 111.5}, "containers": {"plcmp-tempo-grafana-1": {"mean_mib": 477.9, "peak_mib": 478.5, "cpu_mean_pct": 3.8}, "plcmp-tempo-prometheus-1": {"mean_mib": 55.9, "peak_mib": 58.3, "cpu_mean_pct": 1.0}, "plcmp-tempo-tempo-1": {"mean_mib": 85.9, "peak_mib": 249.3, "cpu_mean_pct": 1.4}}}}
+{"step":"disk_detail","stack":"tempo","subdirs":{"plcmp-tempo_tempo-data/blocks":28893940,"plcmp-tempo_tempo-data/generator":16384,"plcmp-tempo_tempo-data/live-store":24576,"plcmp-tempo_tempo-data/wal":8192},"storage":null}
+{"step":"disk","count":100003,"stack":"tempo","volumes":{"plcmp-tempo_tempo-data":28947188},"clickhouse_tables":null}
+== tempo: done, /c/dev/qulight/.claude/worktrees/queue-comparison-pages/bench/compare/results/tempo.json

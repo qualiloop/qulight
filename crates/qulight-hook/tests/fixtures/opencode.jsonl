@@ -1,0 +1,6 @@
+{"event":"session.created","session_id":"ses_01JD","time_ms":1764849600000}
+{"event":"prompt","session_id":"ses_01JD","prompt":"run the tests","model":"anthropic/claude-sonnet-4-5","agent":"build","time_ms":1764849600050}
+{"event":"tool.execute.before","session_id":"ses_01JD","call_id":"call_1","tool":"bash","args":{"command":"npm test"},"time_ms":1764849600100}
+{"event":"tool.execute.after","session_id":"ses_01JD","call_id":"call_1","tool":"bash","args":{"command":"npm test"},"output":"All tests passed","time_ms":1764849605100}
+{"event":"session.idle","session_id":"ses_01JD","time_ms":1764849606000}
+{"event":"session.deleted","session_id":"ses_01JD","time_ms":1764849660000}

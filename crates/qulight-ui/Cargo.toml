@@ -1,0 +1,21 @@
+[package]
+name = "qulight-ui"
+description = "Qulight Observability: the built-in web UI (hand-written HTML, CSS and JS, gzipped and hashed at build time, embedded in the binary)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+build = "build.rs"
+include = ["src", "assets", "build.rs"]
+
+[dependencies]
+flate2.workspace = true
+
+[build-dependencies]
+blake3.workspace = true
+flate2.workspace = true
+
+[lints]
+workspace = true

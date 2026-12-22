@@ -1,0 +1,26 @@
+Wed Dec  9 16:58:40 UTC 2026
+Linux (host) 7.0.0-1021-aws #22~24.04.1-Ubuntu SMP PREEMPT Wed Dec  2 14:32:18 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+CPU(s):                                  8
+Model name:                              Intel(R) Xeon(R) Platinum 8488C
+Thread(s) per core:                      2
+Core(s) per socket:                      4
+Socket(s):                               1
+Hypervisor vendor:                       KVM
+               total        used        free      shared  buff/cache   available
+Mem:     33084788736  1015582720 19312459776     3272704 13246054400 32069206016
+Swap:              0           0           0
+Filesystem        1B-blocks        Used   Available Use% Mounted on
+/dev/root      102888095744 14214246400 88657072128  14% /
+NAME          SIZE TYPE MODEL
+loop0        28.4M loop 
+loop1          74M loop 
+loop2        32.5M loop 
+nvme0n1       100G disk Amazon Elastic Block Store
+├─nvme0n1p1    99G part 
+├─nvme0n1p14    4M part 
+├─nvme0n1p15  106M part 
+└─nvme0n1p16  913M part 
+docker 29.10.1 containerd Engine=29.10.1 containerd=v2.4.2 runc=1.5.3 docker-init=0.19.0 
+Docker Compose version v5.8.1
+storage overlayfs [[driver-type io.containerd.snapshotter.v1]] cgroup 2 cpus 8 mem 33084788736
+m7i.2xlarge

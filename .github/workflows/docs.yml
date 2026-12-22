@@ -1,0 +1,98 @@
+name: Docs
+
+# Builds the docs site from docs/, runs every code block marked `test` in the docs against a
+# freshly built qulight binary, and publishes the site to GitHub Pages. Runs on release tags
+# and by hand.
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: docs-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: "0"
+  RUSTFLAGS: "-D warnings"
+
+jobs:
+  build:
+    name: Build site
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # rustup reads rust-toolchain.toml and installs the pinned toolchain.
+      - run: rustup show active-toolchain
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+      # Fails when docs/configuration.md is stale, a link or anchor is broken, or a page in
+      # docs/ is missing from the site.
+      - name: Docs generator tests
+        run: cargo test --locked -p qulight-docs
+      - name: Build
+        run: |
+          cargo build --locked --release -p qulight-docs
+          start=$(date +%s%N)
+          target/release/qulight-docs build --out site | tee build.txt
+          end=$(date +%s%N)
+          {
+            echo "### Docs site"
+            echo ""
+            echo "Wall time of the build command: $(( (end - start) / 1000000 )) ms"
+            echo ""
+            echo '```'
+            cat build.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: site
+
+  snippets:
+    name: Test doc snippets
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup show active-toolchain
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      # The snippets install their own Python packages, as a reader would; the runner puts
+      # them in a throwaway virtual environment per page. This job has no secrets and no
+      # write access, and the site that gets published comes from the build job.
+      - name: Build qulight
+        run: cargo build --locked --release -p qulight -p qulight-docs
+      # Model calls go to a local stand-in that answers with fixed, synthetic replies: no API
+      # keys, nothing spent. --require-all fails a page instead of skipping it when a tool
+      # it needs (python) is missing.
+      - name: Run the snippets
+        run: target/release/qulight-docs test --bin target/release/qulight --require-all
+
+  deploy:
+    name: Publish to GitHub Pages
+    needs: [build, snippets]
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

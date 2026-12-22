@@ -1,0 +1,697 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "support-bot"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          },
+          {
+            "key": "deployment.environment.name",
+            "value": {
+              "stringValue": "production"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "opentelemetry.instrumentation.anthropic_v2",
+            "version": "2.3b0"
+          },
+          "spans": [
+            {
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "f12db8656b279474",
+              "parentSpanId": "147a0ea6ad287a41",
+              "flags": 257,
+              "name": "chat claude-sonnet-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796094000000000000",
+              "endTimeUnixNano": "1796094044645000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "8192"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "b39882d3-b3b5-4aae-8a4a-30d44cb601bd"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01Un886n0iq6cM4pKQhKaglY"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5-20250929"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_calls"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "585"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "2095"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.reasoning.output_tokens",
+                  "value": {
+                    "intValue": "2048"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are support-bot, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Not before this as here the the only change payment start should response result answer start is your and is table?\\n2. Not one payment, have convert this of when make as is is by the but this when for message agent thanks.\\n3. City with, from change of so request the same as be there of string as.\\n4. Then to that it chunk on retry when.\\n5. Through send under or which version to cache, is one cache and.\\n6. Window to result service question the, they about chunk a just the so it open again by it you have address what?\\n7. Field can more from maybe thread but or while for result order.\\n8. Time your schema retry the some, server where from.\\n9. That the update have section have, retry a this from new.\\n10. They table status but timeout, return string compare document check that how.\\n11. A more with goal what then context all delete schema around how store create of wrong but section before the.\\n\\n# This\\n12. But first budget in request time use not you batch, instead for price chunk of chunk new that.\\n13. Build also the the of then as.\\n14. Number account at start, from can send from and.\\n15. Thanks it region build into timeout an.\\n16. Query are check to for state history list?\\n17. Invoice as service to you the and user more what from, there and other is be would if.\\n18. The quick, is timeout it you.\\n19. Is it need missing they so invoice and when an from of the value latency to just new.\\n20. Forecast the the agent where until value from if only is to for index you by suggest city first state.\\n21. Model to but that that as with in.\\n22. Have payment slow string and a this each.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Help me refactor the API client.\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"reasoning\",\"content\":\"Page all this goal of a reason in file slow city. A on system should reason not answer it in of need new cache of the report to or index. Done is weather and new an if make after for batch request order. The for about to, have also. Time event not review it new by new it price account deploy of. In like across in to time for.\\n\\nQuestion and make how tool the it a but will through call a. It the for at more missing is load you we service in same question be region nearly the need which. So of with to agent at around model, output here, your answer. Compare we server, it when system handle done plan, your as new can this your as. An commit into be which stop or batch goal customer next about make or the status from value. Can of would should this make from and read event tool return the new. The run can it list will after value system string to? Between is change result some also in and list new schema but for here. Deploy number to plan, timeout an, around, as you when, of if or large they that of if that an add. While is it they receive at message by you in service they all request sure.\\n\\nThis in only within have only measure is have as, to context your a maybe of but around as address table answer. In other cache of the storage if it request in request. Invoice to test so summary have timeout the on forecast or and which make which commit also remote simple.\\n\\nIssue slow, all but will, will with field test. More the how have should it. Are the other only before a limit early small number that that update, number to storage remote in branch. Type open system delete will save the agent use cache, use already it question system then create have event pending.\"},{\"type\":\"text\",\"content\":\"About some change this it first an more from not it.\"},{\"type\":\"tool_call\",\"id\":\"toolu_01Kgm1oNomnFGwd9vYean8my\",\"name\":\"create_ticket\",\"arguments\":{\"title\":\"Message the are file index payment describe as will the table we list.\",\"priority\":\"low\"}}],\"finish_reason\":\"tool_calls\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"type\":\"function\",\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"type\":\"function\",\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"type\":\"function\",\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "f1660f6c7a3653bf",
+              "parentSpanId": "147a0ea6ad287a41",
+              "flags": 257,
+              "name": "execute_tool create_ticket",
+              "kind": 1,
+              "startTimeUnixNano": "1796094044647000000",
+              "endTimeUnixNano": "1796094045900000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_tool"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.name",
+                  "value": {
+                    "stringValue": "create_ticket"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.type",
+                  "value": {
+                    "stringValue": "function"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01Kgm1oNomnFGwd9vYean8my"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.description",
+                  "value": {
+                    "stringValue": "Create a support ticket."
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.arguments",
+                  "value": {
+                    "stringValue": "{\"title\":\"Message the are file index payment describe as will the table we list.\",\"priority\":\"low\"}"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.result",
+                  "value": {
+                    "stringValue": "{\"ticket_id\":\"T-69313\",\"created\":true}"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "4a65c0a6e3ff5298",
+              "parentSpanId": "147a0ea6ad287a41",
+              "flags": 257,
+              "name": "chat claude-sonnet-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796094045902000000",
+              "endTimeUnixNano": "1796094067683000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "8192"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.2
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "b39882d3-b3b5-4aae-8a4a-30d44cb601bd"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01Y72gavbs4buDa20S22Y9eq"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5-20250929"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_calls"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "1077"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "1177"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "1045"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.reasoning.output_tokens",
+                  "value": {
+                    "intValue": "1119"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are support-bot, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Not before this as here the the only change payment start should response result answer start is your and is table?\\n2. Not one payment, have convert this of when make as is is by the but this when for message agent thanks.\\n3. City with, from change of so request the same as be there of string as.\\n4. Then to that it chunk on retry when.\\n5. Through send under or which version to cache, is one cache and.\\n6. Window to result service question the, they about chunk a just the so it open again by it you have address what?\\n7. Field can more from maybe thread but or while for result order.\\n8. Time your schema retry the some, server where from.\\n9. That the update have section have, retry a this from new.\\n10. They table status but timeout, return string compare document check that how.\\n11. A more with goal what then context all delete schema around how store create of wrong but section before the.\\n\\n# This\\n12. But first budget in request time use not you batch, instead for price chunk of chunk new that.\\n13. Build also the the of then as.\\n14. Number account at start, from can send from and.\\n15. Thanks it region build into timeout an.\\n16. Query are check to for state history list?\\n17. Invoice as service to you the and user more what from, there and other is be would if.\\n18. The quick, is timeout it you.\\n19. Is it need missing they so invoice and when an from of the value latency to just new.\\n20. Forecast the the agent where until value from if only is to for index you by suggest city first state.\\n21. Model to but that that as with in.\\n22. Have payment slow string and a this each.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Help me refactor the API client.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"reasoning\",\"content\":\"Page all this goal of a reason in file slow city. A on system should reason not answer it in of need new cache of the report to or index. Done is weather and new an if make after for batch request order. The for about to, have also. Time event not review it new by new it price account deploy of. In like across in to time for.\\n\\nQuestion and make how tool the it a but will through call a. It the for at more missing is load you we service in same question be region nearly the need which. So of with to agent at around model, output here, your answer. Compare we server, it when system handle done plan, your as new can this your as. An commit into be which stop or batch goal customer next about make or the status from value. Can of would should this make from and read event tool return the new. The run can it list will after value system string to? Between is change result some also in and list new schema but for here. Deploy number to plan, timeout an, around, as you when, of if or large they that of if that an add. While is it they receive at message by you in service they all request sure.\\n\\nThis in only within have only measure is have as, to context your a maybe of but around as address table answer. In other cache of the storage if it request in request. Invoice to test so summary have timeout the on forecast or and which make which commit also remote simple.\\n\\nIssue slow, all but will, will with field test. More the how have should it. Are the other only before a limit early small number that that update, number to storage remote in branch. Type open system delete will save the agent use cache, use already it question system then create have event pending.\"},{\"type\":\"text\",\"content\":\"About some change this it first an more from not it.\"},{\"type\":\"tool_call\",\"id\":\"toolu_01Kgm1oNomnFGwd9vYean8my\",\"name\":\"create_ticket\",\"arguments\":{\"title\":\"Message the are file index payment describe as will the table we list.\",\"priority\":\"low\"}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"toolu_01Kgm1oNomnFGwd9vYean8my\",\"response\":{\"ticket_id\":\"T-69313\",\"created\":true}}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"reasoning\",\"content\":\"Against of latency global index your commit update query maybe order we run update that in private system the what. How a build field delete is, retry, just on. It limit all exactly on will first convert same token a value you update that document more have already. They you budget and payment the for, on are from task the need it as this at. Which nearly on test deploy you return invoice. Branch should which use, query the in a customer a page that be are around remote early client about and right not. In where, on, it more to latency is local thanks task how to to answer if window. Default like of need with the have if but session branch save. Send commit and, invoice to your it early. Then each have client wrong of. We in if not number have answer branch then number can to your you with. Local to cache already the store only for or to and for over in so estimate. A commit service you, server of config prompt will from a at valid likely what, response this. Session be payment into this prompt payment service of new of of will.\\n\\nNot the a tool issue for. One token to these they string query user but global.\\n\\nUse the a a message around cache as when with an here is of will have. Review in a thanks that we shipping of, have first in to and value in there? Delete model should a this wrong some with will on if. File list that the is can global in can the field, if type. Local an this we is this there record time we goal invoice in there have, not as task. Or with only retry until you, have what it they we if please are a have you forecast not as is. Server stream branch against the and you.\"},{\"type\":\"tool_call\",\"id\":\"toolu_01i6YEGpiISryLiifb8AhAVW\",\"name\":\"search_docs\",\"arguments\":{\"query\":\"Suggest review be, header retry with as table your as this.\",\"top_k\":3}},{\"type\":\"tool_call\",\"id\":\"toolu_01RYw7HVVfrUJsc0TpfcDHir\",\"name\":\"search_docs\",\"arguments\":{\"query\":\"And you, during to sure they and is the summary in system.\",\"top_k\":3}}],\"finish_reason\":\"tool_calls\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"type\":\"function\",\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"type\":\"function\",\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"type\":\"function\",\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "0cbf2e8b0fab5241",
+              "parentSpanId": "147a0ea6ad287a41",
+              "flags": 257,
+              "name": "execute_tool search_docs",
+              "kind": 1,
+              "startTimeUnixNano": "1796094067691000000",
+              "endTimeUnixNano": "1796094068947000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_tool"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.name",
+                  "value": {
+                    "stringValue": "search_docs"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.type",
+                  "value": {
+                    "stringValue": "function"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01i6YEGpiISryLiifb8AhAVW"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.description",
+                  "value": {
+                    "stringValue": "Search the knowledge base."
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.arguments",
+                  "value": {
+                    "stringValue": "{\"query\":\"Suggest review be, header retry with as table your as this.\",\"top_k\":3}"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.result",
+                  "value": {
+                    "stringValue": "[{\"id\":\"doc-5989\",\"score\":0.9,\"text\":\"Remote document an, stop by this. In thread, the need one of forecast and file and not small schema at same output, with budget sure update. To often where also these first of it new within a at type need the customer is.\\n\\nIt record, have by order summary and and customer same can client be.\\n\\nOn cache test your it there reason to order you late payment user retry if new wrong not explain test.\\n\\nError service thread for that just, cache of, data, we are suggest as usually at from but of are context. Data against also error and default be. As not for so result that into agent you be price a.\\n\\nType system with an, with pending we field and header. Of token message file version summary state it request of window of suggest data string the. Need if string that but all if all number the as failed string under value.\\n\\nAt it plan you is it. There is for goal test large the when so one memory which string will default in how section build the with. Config use on in be use is with at we, is summary in as by? Table an a model these, like at query version, check nearly make that payment. That by to of page be measure of would error this to timeout then but, cluster, order an of check send and. Be event and retry system by to issue summary an you, latency while. Which as not status will function on this a, limit and but but against a before payment all.\"},{\"id\":\"doc-5416\",\"score\":0.83,\"text\":\"Are only, state as deploy of summary is the client to response which first also around on which they early in. Handle update history to on while message.\\n\\nThat task shipping be, but response in global other this shipping they nearly update, with user. Header pending as need with again over a is deploy to current after the.\\n\\nIn which status at they and that as address for and or review that. Safe is have the request other again of of make have of context. Service you, not, the, the around not if be more of which as message a summary?\\n\\nYou context an in branch you there other. With you small some or a?\\n\\nThe message some account update with of, into prompt at would or into as after status string data of your if.\\n\\nOnly confirm still early on in and on if.\\n\\nAs need into a need clear, to file check all be describe need. Have forecast this to local budget answer send during of it of as have have at of the is for how.\\n\\nStorage with use each large same to of forecast limit by will function of be address.\"},{\"id\":\"doc-5108\",\"score\":0.76,\"text\":\"List which and or as token will a invoice and in only under storage more. From great, done, before result and convert storage task record it in time then be store, across describe you. It how next you customer if the the the around with commit thanks.\\n\\nThe the save that a build what or of make. Of and current on new with. By on it and you your shipping, suggest when cache of same with this and so. Is model that or there deploy please nearly new not for a in. Answer through receive output this only. Remote request then or and document need server fast of this as, exactly of. Confirm a number, with should you from, request thread as from we the.\\n\\nModel without all is at history how? State account answer error a the of service. Of or be in string function history in other as to. Which is clear failed there, response to this. Are and would stream window the the by same by model. Region for check at to the around to? For config convert remote an system and at first are have that client are return as this schema to it for. Open between, batch these history retry.\"},{\"id\":\"doc-6986\",\"score\":0.69,\"text\":\"File is measure you batch error build nearly that you however in value of. An next account by config of they first all like make from, the but maybe clear local across from config change question. Convert to region to of at this save the.\\n\\nAnd will is table data report as stop, a first but an to be issue or an and to there as.\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "a1b8871e81241e0a",
+              "parentSpanId": "147a0ea6ad287a41",
+              "flags": 257,
+              "name": "execute_tool search_docs",
+              "kind": 1,
+              "startTimeUnixNano": "1796094068953000000",
+              "endTimeUnixNano": "1796094069084000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_tool"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.name",
+                  "value": {
+                    "stringValue": "search_docs"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.type",
+                  "value": {
+                    "stringValue": "function"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01RYw7HVVfrUJsc0TpfcDHir"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.description",
+                  "value": {
+                    "stringValue": "Search the knowledge base."
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.arguments",
+                  "value": {
+                    "stringValue": "{\"query\":\"And you, during to sure they and is the summary in system.\",\"top_k\":3}"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.result",
+                  "value": {
+                    "stringValue": "[{\"id\":\"doc-8853\",\"score\":0.9,\"text\":\"History order these global but but to service as for great can header. Server at will in handle thread data they the one the same would each call. Not only for more each in, we you should check you city as compare is confirm clear city convert are. Your request at it branch event cache from about. File on a tool of you which from section with instead. Section will have question like read of first for you and it your user how of to you pending. Call a each agent, change the output a, not receive schema. At same not are value is config and function result plan safe field for report then latency with user other as.\\n\\nCluster how output a as maybe it shipping a be but check a at order, if, just the in there review. Need record each then when if already or over before are some we you more on from, of query it query release. You other, not deploy address, on we this body number. Write the service, deploy, is they public so send also your and as receive for token like forecast not.\"},{\"id\":\"doc-6391\",\"score\":0.83,\"text\":\"Time user against this the in plan request is would forecast or. Your session this client on so that only goal your clear. Not be input with which in.\\n\\nThe from is which there is we it document your this valid as an what and. Or on session will, send that should early. In batch your can from only version an and or the.\\n\\nWhere be the and page that after can. Request and and be page in as. File in for confirm have order have region load the from we of on?\"},{\"id\":\"doc-6041\",\"score\":0.76,\"text\":\"Config an not, how that how status review what in through a. Task be other with customer to? Usually other also more issue with use so about this after?\\n\\nOf only missing an or usually would weather. Not of the we, close the server account. Your and but, how as because to, value so early message there stream you time and only which. Address issue this input are in until during slow cache of is you order should chunk to that and. Same sure and have global great test at around the all have for likely branch. Early order an that not a answer by chunk be in which and are without is some with return?\\n\\nRun goal, file and the for to public that by response not not of. Which should or data is it for also previous document in of but of. Time but check region one session all server that by read price plan that have, by client new section section can token.\\n\\nRight and just in an open as be, will table under it your of.\\n\\nDescribe agent of save but make are.\\n\\nNot just to global output they to for or, there to the should what. Order within late sure then private at but. By what verify first time but are after of with and it convert done send would at remote. Is while and at a default thread use remote deploy payment into they just from?\"},{\"id\":\"doc-2738\",\"score\":0.69,\"text\":\"Goal also quick add of against in to likely state. About there config with about response, into of it new. It goal suggest batch on as or page which all we like to they it to the payment we they. Compare to of we it while a user data some, be and, value to schema a.\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "1d78da1f8d55d82f",
+              "parentSpanId": "147a0ea6ad287a41",
+              "flags": 257,
+              "name": "chat claude-sonnet-4-5",
+              "kind": 3,
+              "startTimeUnixNano": "1796094069090000000",
+              "endTimeUnixNano": "1796094089513000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.anthropic.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "b39882d3-b3b5-4aae-8a4a-30d44cb601bd"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_01jYlHIdUsctAx7mPY7QhhfI"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5-20250929"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "3338"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "1805"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "1045"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "2263"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.reasoning.output_tokens",
+                  "value": {
+                    "intValue": "1783"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are support-bot, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Not before this as here the the only change payment start should response result answer start is your and is table?\\n2. Not one payment, have convert this of when make as is is by the but this when for message agent thanks.\\n3. City with, from change of so request the same as be there of string as.\\n4. Then to that it chunk on retry when.\\n5. Through send under or which version to cache, is one cache and.\\n6. Window to result service question the, they about chunk a just the so it open again by it you have address what?\\n7. Field can more from maybe thread but or while for result order.\\n8. Time your schema retry the some, server where from.\\n9. That the update have section have, retry a this from new.\\n10. They table status but timeout, return string compare document check that how.\\n11. A more with goal what then context all delete schema around how store create of wrong but section before the.\\n\\n# This\\n12. But first budget in request time use not you batch, instead for price chunk of chunk new that.\\n13. Build also the the of then as.\\n14. Number account at start, from can send from and.\\n15. Thanks it region build into timeout an.\\n16. Query are check to for state history list?\\n17. Invoice as service to you the and user more what from, there and other is be would if.\\n18. The quick, is timeout it you.\\n19. Is it need missing they so invoice and when an from of the value latency to just new.\\n20. Forecast the the agent where until value from if only is to for index you by suggest city first state.\\n21. Model to but that that as with in.\\n22. Have payment slow string and a this each.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Help me refactor the API client.\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"reasoning\",\"content\":\"Page all this goal of a reason in file slow city. A on system should reason not answer it in of need new cache of the report to or index. Done is weather and new an if make after for batch request order. The for about to, have also. Time event not review it new by new it price account deploy of. In like across in to time for.\\n\\nQuestion and make how tool the it a but will through call a. It the for at more missing is load you we service in same question be region nearly the need which. So of with to agent at around model, output here, your answer. Compare we server, it when system handle done plan, your as new can this your as. An commit into be which stop or batch goal customer next about make or the status from value. Can of would should this make from and read event tool return the new. The run can it list will after value system string to? Between is change result some also in and list new schema but for here. Deploy number to plan, timeout an, around, as you when, of if or large they that of if that an add. While is it they receive at message by you in service they all request sure.\\n\\nThis in only within have only measure is have as, to context your a maybe of but around as address table answer. In other cache of the storage if it request in request. Invoice to test so summary have timeout the on forecast or and which make which commit also remote simple.\\n\\nIssue slow, all but will, will with field test. More the how have should it. Are the other only before a limit early small number that that update, number to storage remote in branch. Type open system delete will save the agent use cache, use already it question system then create have event pending.\"},{\"type\":\"text\",\"content\":\"About some change this it first an more from not it.\"},{\"type\":\"tool_call\",\"id\":\"toolu_01Kgm1oNomnFGwd9vYean8my\",\"name\":\"create_ticket\",\"arguments\":{\"title\":\"Message the are file index payment describe as will the table we list.\",\"priority\":\"low\"}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"toolu_01Kgm1oNomnFGwd9vYean8my\",\"response\":{\"ticket_id\":\"T-69313\",\"created\":true}}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"reasoning\",\"content\":\"Against of latency global index your commit update query maybe order we run update that in private system the what. How a build field delete is, retry, just on. It limit all exactly on will first convert same token a value you update that document more have already. They you budget and payment the for, on are from task the need it as this at. Which nearly on test deploy you return invoice. Branch should which use, query the in a customer a page that be are around remote early client about and right not. In where, on, it more to latency is local thanks task how to to answer if window. Default like of need with the have if but session branch save. Send commit and, invoice to your it early. Then each have client wrong of. We in if not number have answer branch then number can to your you with. Local to cache already the store only for or to and for over in so estimate. A commit service you, server of config prompt will from a at valid likely what, response this. Session be payment into this prompt payment service of new of of will.\\n\\nNot the a tool issue for. One token to these they string query user but global.\\n\\nUse the a a message around cache as when with an here is of will have. Review in a thanks that we shipping of, have first in to and value in there? Delete model should a this wrong some with will on if. File list that the is can global in can the field, if type. Local an this we is this there record time we goal invoice in there have, not as task. Or with only retry until you, have what it they we if please are a have you forecast not as is. Server stream branch against the and you.\"},{\"type\":\"tool_call\",\"id\":\"toolu_01i6YEGpiISryLiifb8AhAVW\",\"name\":\"search_docs\",\"arguments\":{\"query\":\"Suggest review be, header retry with as table your as this.\",\"top_k\":3}},{\"type\":\"tool_call\",\"id\":\"toolu_01RYw7HVVfrUJsc0TpfcDHir\",\"name\":\"search_docs\",\"arguments\":{\"query\":\"And you, during to sure they and is the summary in system.\",\"top_k\":3}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"toolu_01i6YEGpiISryLiifb8AhAVW\",\"response\":[{\"id\":\"doc-5989\",\"score\":0.9,\"text\":\"Remote document an, stop by this. In thread, the need one of forecast and file and not small schema at same output, with budget sure update. To often where also these first of it new within a at type need the customer is.\\n\\nIt record, have by order summary and and customer same can client be.\\n\\nOn cache test your it there reason to order you late payment user retry if new wrong not explain test.\\n\\nError service thread for that just, cache of, data, we are suggest as usually at from but of are context. Data against also error and default be. As not for so result that into agent you be price a.\\n\\nType system with an, with pending we field and header. Of token message file version summary state it request of window of suggest data string the. Need if string that but all if all number the as failed string under value.\\n\\nAt it plan you is it. There is for goal test large the when so one memory which string will default in how section build the with. Config use on in be use is with at we, is summary in as by? Table an a model these, like at query version, check nearly make that payment. That by to of page be measure of would error this to timeout then but, cluster, order an of check send and. Be event and retry system by to issue summary an you, latency while. Which as not status will function on this a, limit and but but against a before payment all.\"},{\"id\":\"doc-5416\",\"score\":0.83,\"text\":\"Are only, state as deploy of summary is the client to response which first also around on which they early in. Handle update history to on while message.\\n\\nThat task shipping be, but response in global other this shipping they nearly update, with user. Header pending as need with again over a is deploy to current after the.\\n\\nIn which status at they and that as address for and or review that. Safe is have the request other again of of make have of context. Service you, not, the, the around not if be more of which as message a summary?\\n\\nYou context an in branch you there other. With you small some or a?\\n\\nThe message some account update with of, into prompt at would or into as after status string data of your if.\\n\\nOnly confirm still early on in and on if.\\n\\nAs need into a need clear, to file check all be describe need. Have forecast this to local budget answer send during of it of as have have at of the is for how.\\n\\nStorage with use each large same to of forecast limit by will function of be address.\"},{\"id\":\"doc-5108\",\"score\":0.76,\"text\":\"List which and or as token will a invoice and in only under storage more. From great, done, before result and convert storage task record it in time then be store, across describe you. It how next you customer if the the the around with commit thanks.\\n\\nThe the save that a build what or of make. Of and current on new with. By on it and you your shipping, suggest when cache of same with this and so. Is model that or there deploy please nearly new not for a in. Answer through receive output this only. Remote request then or and document need server fast of this as, exactly of. Confirm a number, with should you from, request thread as from we the.\\n\\nModel without all is at history how? State account answer error a the of service. Of or be in string function history in other as to. Which is clear failed there, response to this. Are and would stream window the the by same by model. Region for check at to the around to? For config convert remote an system and at first are have that client are return as this schema to it for. Open between, batch these history retry.\"},{\"id\":\"doc-6986\",\"score\":0.69,\"text\":\"File is measure you batch error build nearly that you however in value of. An next account by config of they first all like make from, the but maybe clear local across from config change question. Convert to region to of at this save the.\\n\\nAnd will is table data report as stop, a first but an to be issue or an and to there as.\"}]}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"toolu_01RYw7HVVfrUJsc0TpfcDHir\",\"response\":[{\"id\":\"doc-8853\",\"score\":0.9,\"text\":\"History order these global but but to service as for great can header. Server at will in handle thread data they the one the same would each call. Not only for more each in, we you should check you city as compare is confirm clear city convert are. Your request at it branch event cache from about. File on a tool of you which from section with instead. Section will have question like read of first for you and it your user how of to you pending. Call a each agent, change the output a, not receive schema. At same not are value is config and function result plan safe field for report then latency with user other as.\\n\\nCluster how output a as maybe it shipping a be but check a at order, if, just the in there review. Need record each then when if already or over before are some we you more on from, of query it query release. You other, not deploy address, on we this body number. Write the service, deploy, is they public so send also your and as receive for token like forecast not.\"},{\"id\":\"doc-6391\",\"score\":0.83,\"text\":\"Time user against this the in plan request is would forecast or. Your session this client on so that only goal your clear. Not be input with which in.\\n\\nThe from is which there is we it document your this valid as an what and. Or on session will, send that should early. In batch your can from only version an and or the.\\n\\nWhere be the and page that after can. Request and and be page in as. File in for confirm have order have region load the from we of on?\"},{\"id\":\"doc-6041\",\"score\":0.76,\"text\":\"Config an not, how that how status review what in through a. Task be other with customer to? Usually other also more issue with use so about this after?\\n\\nOf only missing an or usually would weather. Not of the we, close the server account. Your and but, how as because to, value so early message there stream you time and only which. Address issue this input are in until during slow cache of is you order should chunk to that and. Same sure and have global great test at around the all have for likely branch. Early order an that not a answer by chunk be in which and are without is some with return?\\n\\nRun goal, file and the for to public that by response not not of. Which should or data is it for also previous document in of but of. Time but check region one session all server that by read price plan that have, by client new section section can token.\\n\\nRight and just in an open as be, will table under it your of.\\n\\nDescribe agent of save but make are.\\n\\nNot just to global output they to for or, there to the should what. Order within late sure then private at but. By what verify first time but are after of with and it convert done send would at remote. Is while and at a default thread use remote deploy payment into they just from?\"},{\"id\":\"doc-2738\",\"score\":0.69,\"text\":\"Goal also quick add of against in to likely state. About there config with about response, into of it new. It goal suggest batch on as or page which all we like to they it to the payment we they. Compare to of we it while a user data some, be and, value to schema a.\"}]}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"reasoning\",\"content\":\"Of time on more more reason it of of in, of tool a service, you same often.\\n\\nYou user where can one from at event order ensure, clear more, again with still write the.\\n\\nRequest from read the or this what have call have will, that the can for to and in, there review to. To the and and build in service the. One for table which so can number of at, one address in. It budget the change after type as from. Will then weather handle stream from thread in early the request you it there, or they next and. Parse this into it a is, one to the latency stop of and you limit current not use are, of early.\\n\\nBatch weather system a are each order is other region when that type or data answer in. So should we system again or token with nearly add task report under order valid. List of some value like in config remote from to timeout. Order from convert that between forecast they you or message plan as so one, which request when without order we. Is user report number it if that and, but a index your task config data by delete task. Is of is field service at to, document of by. With more be by, how, will and. Within so or status time convert user a each start from history at of address?\\n\\nTime can from payment by and when of system price your. By to as goal as, send more will the, estimate result string we are the for task when. Reason one, only would small at sure with data system.\\n\\nRun likely a receive missing for in to account. Default that token would type result list function clear system of maybe be to it you check by. In query client, thanks header it. And step and all suggest and and of which often there payment what of have or token make.\"},{\"type\":\"text\",\"content\":\"On and remote is how on only issue parse your in, all have is for, save other client.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"type\":\"function\",\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"type\":\"function\",\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"type\":\"function\",\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "2852dca564ddf2203493631842faeb03",
+              "spanId": "147a0ea6ad287a41",
+              "flags": 257,
+              "name": "invoke_agent support_agent",
+              "kind": 1,
+              "startTimeUnixNano": "1796094000000000000",
+              "endTimeUnixNano": "1796094089531000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "b39882d3-b3b5-4aae-8a4a-30d44cb601bd"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "5000"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "5077"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

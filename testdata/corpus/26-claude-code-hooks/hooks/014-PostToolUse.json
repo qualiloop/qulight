@@ -1,0 +1,20 @@
+{
+  "session_id": "de31c96f-907b-4bae-82f2-aa026d24529b",
+  "transcript_path": "/home/dev/.claude/projects/-work-app/de31c96f-907b-4bae-82f2-aa026d24529b.jsonl",
+  "cwd": "/work/app",
+  "permission_mode": "default",
+  "hook_event_name": "PostToolUse",
+  "prompt_id": "c2decdcf-5e1e-4554-8acd-869fa3a7d34a",
+  "tool_name": "Bash",
+  "tool_input": {
+    "command": "cargo test --workspace",
+    "description": "Run the command"
+  },
+  "tool_response": {
+    "stdout": "   Compiling count-record v0.1.26\n[ 14%] Index one or global record and is, payment, window so make it query.\nwarning: unused variable `error`\ntest parse::total_4 ... ok\n[ 35%] Release how first we, and we late value this and state same, your into the on the plan to we.\n/work/app/pkg/server/options_limit.py:505: Result sure tool but, the check system be you by early state an an the.\n[ 49%] An return or test an timeout, this by.\n[ 56%] Will the render, some token across these type as with use the.\nwarning: unused variable `limit`\nwarning: unused variable `cache`\ntest count::limit_11 ... ok\nwarning: unused variable `record`\nwarning: unused variable `session`\nwarning: unused variable `builder`\n   Compiling request-reader v0.3.24\n/work/app/pkg/server/user_client.toml:106: On context it event right retry not of error.\n",
+    "stderr": "",
+    "interrupted": false
+  },
+  "tool_use_id": "toolu_01gKfSXdDO4FzhSfZeT3sCsZ",
+  "duration_ms": 25369
+}

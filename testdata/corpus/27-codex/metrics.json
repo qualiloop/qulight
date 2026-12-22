@@ -1,0 +1,358 @@
+{
+  "resourceMetrics": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "codex_cli_rs"
+            }
+          },
+          {
+            "key": "service.version",
+            "value": {
+              "stringValue": "0.71.0"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "rust"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "env",
+            "value": {
+              "stringValue": "dev"
+            }
+          }
+        ]
+      },
+      "scopeMetrics": [
+        {
+          "scope": {
+            "name": "codex_otel",
+            "version": "0.71.0"
+          },
+          "metrics": [
+            {
+              "name": "codex.api_request",
+              "sum": {
+                "dataPoints": [
+                  {
+                    "startTimeUnixNano": "1796374800000000000",
+                    "timeUnixNano": "1796375358422000000",
+                    "asInt": "20"
+                  }
+                ],
+                "aggregationTemporality": 2,
+                "isMonotonic": true
+              }
+            },
+            {
+              "name": "codex.tool.call",
+              "sum": {
+                "dataPoints": [
+                  {
+                    "startTimeUnixNano": "1796374800000000000",
+                    "timeUnixNano": "1796375358422000000",
+                    "asInt": "18"
+                  }
+                ],
+                "aggregationTemporality": 2,
+                "isMonotonic": true
+              }
+            },
+            {
+              "name": "codex.turn.token_usage",
+              "sum": {
+                "dataPoints": [
+                  {
+                    "attributes": [
+                      {
+                        "key": "conversation.id",
+                        "value": {
+                          "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                        }
+                      },
+                      {
+                        "key": "token_type",
+                        "value": {
+                          "stringValue": "cached_input"
+                        }
+                      },
+                      {
+                        "key": "originator",
+                        "value": {
+                          "stringValue": "codex_cli_rs"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796374800000000000",
+                    "timeUnixNano": "1796375358422000000",
+                    "asInt": "98560"
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "conversation.id",
+                        "value": {
+                          "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                        }
+                      },
+                      {
+                        "key": "token_type",
+                        "value": {
+                          "stringValue": "input"
+                        }
+                      },
+                      {
+                        "key": "originator",
+                        "value": {
+                          "stringValue": "codex_cli_rs"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796374800000000000",
+                    "timeUnixNano": "1796375358422000000",
+                    "asInt": "112063"
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "conversation.id",
+                        "value": {
+                          "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                        }
+                      },
+                      {
+                        "key": "token_type",
+                        "value": {
+                          "stringValue": "output"
+                        }
+                      },
+                      {
+                        "key": "originator",
+                        "value": {
+                          "stringValue": "codex_cli_rs"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796374800000000000",
+                    "timeUnixNano": "1796375358422000000",
+                    "asInt": "18640"
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "conversation.id",
+                        "value": {
+                          "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                        }
+                      },
+                      {
+                        "key": "token_type",
+                        "value": {
+                          "stringValue": "reasoning_output"
+                        }
+                      },
+                      {
+                        "key": "originator",
+                        "value": {
+                          "stringValue": "codex_cli_rs"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796374800000000000",
+                    "timeUnixNano": "1796375358422000000",
+                    "asInt": "17726"
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "conversation.id",
+                        "value": {
+                          "stringValue": "8472b49a-876e-4745-87a2-df610996cda8"
+                        }
+                      },
+                      {
+                        "key": "token_type",
+                        "value": {
+                          "stringValue": "cached_input"
+                        }
+                      },
+                      {
+                        "key": "originator",
+                        "value": {
+                          "stringValue": "codex_cli_rs"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796374800000000000",
+                    "timeUnixNano": "1796375358422000000",
+                    "asInt": "9088"
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "conversation.id",
+                        "value": {
+                          "stringValue": "8472b49a-876e-4745-87a2-df610996cda8"
+                        }
+                      },
+                      {
+                        "key": "token_type",
+                        "value": {
+                          "stringValue": "input"
+                        }
+                      },
+                      {
+                        "key": "originator",
+                        "value": {
+                          "stringValue": "codex_cli_rs"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796374800000000000",
+                    "timeUnixNano": "1796375358422000000",
+                    "asInt": "14147"
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "conversation.id",
+                        "value": {
+                          "stringValue": "8472b49a-876e-4745-87a2-df610996cda8"
+                        }
+                      },
+                      {
+                        "key": "token_type",
+                        "value": {
+                          "stringValue": "output"
+                        }
+                      },
+                      {
+                        "key": "originator",
+                        "value": {
+                          "stringValue": "codex_cli_rs"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796374800000000000",
+                    "timeUnixNano": "1796375358422000000",
+                    "asInt": "1665"
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "conversation.id",
+                        "value": {
+                          "stringValue": "8472b49a-876e-4745-87a2-df610996cda8"
+                        }
+                      },
+                      {
+                        "key": "token_type",
+                        "value": {
+                          "stringValue": "reasoning_output"
+                        }
+                      },
+                      {
+                        "key": "originator",
+                        "value": {
+                          "stringValue": "codex_cli_rs"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796374800000000000",
+                    "timeUnixNano": "1796375358422000000",
+                    "asInt": "1381"
+                  }
+                ],
+                "aggregationTemporality": 2,
+                "isMonotonic": true
+              }
+            },
+            {
+              "name": "codex.turn.cost_microusd",
+              "sum": {
+                "dataPoints": [
+                  {
+                    "attributes": [
+                      {
+                        "key": "turn.id",
+                        "value": {
+                          "stringValue": "1"
+                        }
+                      },
+                      {
+                        "key": "conversation.id",
+                        "value": {
+                          "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                        }
+                      },
+                      {
+                        "key": "turn.interrupted",
+                        "value": {
+                          "stringValue": "false"
+                        }
+                      },
+                      {
+                        "key": "model",
+                        "value": {
+                          "stringValue": "gpt-5-codex"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796374800000000000",
+                    "timeUnixNano": "1796375093787000000",
+                    "asInt": "167538"
+                  },
+                  {
+                    "attributes": [
+                      {
+                        "key": "turn.id",
+                        "value": {
+                          "stringValue": "2"
+                        }
+                      },
+                      {
+                        "key": "conversation.id",
+                        "value": {
+                          "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                        }
+                      },
+                      {
+                        "key": "turn.interrupted",
+                        "value": {
+                          "stringValue": "false"
+                        }
+                      },
+                      {
+                        "key": "model",
+                        "value": {
+                          "stringValue": "gpt-5-codex"
+                        }
+                      }
+                    ],
+                    "startTimeUnixNano": "1796375187371000000",
+                    "timeUnixNano": "1796375357422000000",
+                    "asInt": "72171"
+                  }
+                ],
+                "aggregationTemporality": 2,
+                "isMonotonic": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,524 @@
+{
+ "resourceSpans": [
+  {
+   "resource": {
+    "attributes": [
+     {
+      "key": "telemetry.sdk.language",
+      "value": {
+       "stringValue": "python"
+      }
+     },
+     {
+      "key": "telemetry.sdk.name",
+      "value": {
+       "stringValue": "opentelemetry"
+      }
+     },
+     {
+      "key": "telemetry.sdk.version",
+      "value": {
+       "stringValue": "1.45.3"
+      }
+     },
+     {
+      "key": "service.instance.id",
+      "value": {
+       "stringValue": "8aa6d06d-d767-4b74-bfb7-6d0c009a19b4"
+      }
+     },
+     {
+      "key": "service.name",
+      "value": {
+       "stringValue": "local_ollama_traceloop_openai"
+      }
+     }
+    ]
+   },
+   "scopeSpans": [
+    {
+     "scope": {
+      "name": "opentelemetry.instrumentation.openai.v1",
+      "version": "0.64.1"
+     },
+     "spans": [
+      {
+       "traceId": "0f1a79f077986c27c341efcfd70973ff",
+       "spanId": "36206b8ca333720a",
+       "name": "openai.chat",
+       "kind": "SPAN_KIND_CLIENT",
+       "startTimeUnixNano": "1797344660060932691",
+       "endTimeUnixNano": "1797344660292682780",
+       "attributes": [
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "chat"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "openai"
+         }
+        },
+        {
+         "key": "gen_ai.request.model",
+         "value": {
+          "stringValue": "qwen2.5:0.5b"
+         }
+        },
+        {
+         "key": "gen_ai.request.max_tokens",
+         "value": {
+          "intValue": "40"
+         }
+        },
+        {
+         "key": "gen_ai.is_streaming",
+         "value": {
+          "boolValue": false
+         }
+        },
+        {
+         "key": "gen_ai.openai.api_base",
+         "value": {
+          "stringValue": "http://127.0.0.1:11434/v1/"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "[{\"role\": \"user\", \"parts\": [{\"content\": \"What is the capital of France? Answer in one short sentence.\", \"type\": \"text\"}]}]"
+         }
+        },
+        {
+         "key": "gen_ai.response.model",
+         "value": {
+          "stringValue": "qwen2.5:0.5b"
+         }
+        },
+        {
+         "key": "gen_ai.response.id",
+         "value": {
+          "stringValue": "chatcmpl-JJ2IDSFJWWWB5DOQC6DK6I4VM5"
+         }
+        },
+        {
+         "key": "gen_ai.response.finish_reasons",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "stop"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "gen_ai.openai.response.system_fingerprint",
+         "value": {
+          "stringValue": "fp_ollama"
+         }
+        },
+        {
+         "key": "gen_ai.usage.total_tokens",
+         "value": {
+          "intValue": "50"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "8"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "42"
+         }
+        },
+        {
+         "key": "gen_ai.usage.cache_read.input_tokens",
+         "value": {
+          "intValue": "41"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "[{\"role\": \"assistant\", \"parts\": [{\"content\": \"The capital of France is Paris.\", \"type\": \"text\"}], \"finish_reason\": \"stop\"}]"
+         }
+        }
+       ],
+       "status": {},
+       "flags": 256
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "resource": {
+    "attributes": [
+     {
+      "key": "telemetry.sdk.language",
+      "value": {
+       "stringValue": "python"
+      }
+     },
+     {
+      "key": "telemetry.sdk.name",
+      "value": {
+       "stringValue": "opentelemetry"
+      }
+     },
+     {
+      "key": "telemetry.sdk.version",
+      "value": {
+       "stringValue": "1.45.3"
+      }
+     },
+     {
+      "key": "service.instance.id",
+      "value": {
+       "stringValue": "8aa6d06d-d767-4b74-bfb7-6d0c009a19b4"
+      }
+     },
+     {
+      "key": "service.name",
+      "value": {
+       "stringValue": "local_ollama_traceloop_openai"
+      }
+     }
+    ]
+   },
+   "scopeSpans": [
+    {
+     "scope": {
+      "name": "opentelemetry.instrumentation.openai.v1",
+      "version": "0.64.1"
+     },
+     "spans": [
+      {
+       "traceId": "6f084cb26b4ef9e3f3e0618d8414158f",
+       "spanId": "53f43a72095d8bda",
+       "name": "openai.chat",
+       "kind": "SPAN_KIND_CLIENT",
+       "startTimeUnixNano": "1797344660300165386",
+       "endTimeUnixNano": "1797344660527883258",
+       "attributes": [
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "chat"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "openai"
+         }
+        },
+        {
+         "key": "gen_ai.request.model",
+         "value": {
+          "stringValue": "qwen2.5:0.5b"
+         }
+        },
+        {
+         "key": "gen_ai.request.max_tokens",
+         "value": {
+          "intValue": "40"
+         }
+        },
+        {
+         "key": "gen_ai.is_streaming",
+         "value": {
+          "boolValue": true
+         }
+        },
+        {
+         "key": "gen_ai.openai.api_base",
+         "value": {
+          "stringValue": "http://127.0.0.1:11434/v1/"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "[{\"role\": \"user\", \"parts\": [{\"content\": \"What is the capital of France? Answer in one short sentence.\", \"type\": \"text\"}]}]"
+         }
+        },
+        {
+         "key": "gen_ai.response.model",
+         "value": {
+          "stringValue": "qwen2.5:0.5b"
+         }
+        },
+        {
+         "key": "gen_ai.response.id",
+         "value": {
+          "stringValue": "chatcmpl-6IZAZCKLGM4H7E5DIMBAPH56V7"
+         }
+        },
+        {
+         "key": "gen_ai.response.finish_reasons",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "stop"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "gen_ai.usage.total_tokens",
+         "value": {
+          "intValue": "50"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "8"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "42"
+         }
+        },
+        {
+         "key": "gen_ai.usage.cache_read.input_tokens",
+         "value": {
+          "intValue": "41"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "[{\"role\": \"assistant\", \"parts\": [{\"content\": \"The capital of France is Paris.\", \"type\": \"text\"}], \"finish_reason\": \"stop\"}]"
+         }
+        }
+       ],
+       "events": [
+        {
+         "timeUnixNano": "1797344660338031653",
+         "name": "gen_ai.content.completion.chunk"
+        },
+        {
+         "timeUnixNano": "1797344660361994617",
+         "name": "gen_ai.content.completion.chunk"
+        },
+        {
+         "timeUnixNano": "1797344660389491023",
+         "name": "gen_ai.content.completion.chunk"
+        },
+        {
+         "timeUnixNano": "1797344660417114742",
+         "name": "gen_ai.content.completion.chunk"
+        },
+        {
+         "timeUnixNano": "1797344660444814558",
+         "name": "gen_ai.content.completion.chunk"
+        },
+        {
+         "timeUnixNano": "1797344660472320218",
+         "name": "gen_ai.content.completion.chunk"
+        },
+        {
+         "timeUnixNano": "1797344660499459472",
+         "name": "gen_ai.content.completion.chunk"
+        },
+        {
+         "timeUnixNano": "1797344660527059144",
+         "name": "gen_ai.content.completion.chunk"
+        },
+        {
+         "timeUnixNano": "1797344660527219770",
+         "name": "gen_ai.content.completion.chunk"
+        }
+       ],
+       "status": {
+        "code": "STATUS_CODE_OK"
+       },
+       "flags": 256
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "resource": {
+    "attributes": [
+     {
+      "key": "telemetry.sdk.language",
+      "value": {
+       "stringValue": "python"
+      }
+     },
+     {
+      "key": "telemetry.sdk.name",
+      "value": {
+       "stringValue": "opentelemetry"
+      }
+     },
+     {
+      "key": "telemetry.sdk.version",
+      "value": {
+       "stringValue": "1.45.3"
+      }
+     },
+     {
+      "key": "service.instance.id",
+      "value": {
+       "stringValue": "8aa6d06d-d767-4b74-bfb7-6d0c009a19b4"
+      }
+     },
+     {
+      "key": "service.name",
+      "value": {
+       "stringValue": "local_ollama_traceloop_openai"
+      }
+     }
+    ]
+   },
+   "scopeSpans": [
+    {
+     "scope": {
+      "name": "opentelemetry.instrumentation.openai.v1",
+      "version": "0.64.1"
+     },
+     "spans": [
+      {
+       "traceId": "8064563315c678ad66f758b6873db85b",
+       "spanId": "03e65d831103d0c5",
+       "name": "openai.chat",
+       "kind": "SPAN_KIND_CLIENT",
+       "startTimeUnixNano": "1797344660533471441",
+       "endTimeUnixNano": "1797344660759327256",
+       "attributes": [
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "chat"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "openai"
+         }
+        },
+        {
+         "key": "gen_ai.request.model",
+         "value": {
+          "stringValue": "qwen2.5:0.5b"
+         }
+        },
+        {
+         "key": "gen_ai.request.max_tokens",
+         "value": {
+          "intValue": "40"
+         }
+        },
+        {
+         "key": "gen_ai.is_streaming",
+         "value": {
+          "boolValue": true
+         }
+        },
+        {
+         "key": "gen_ai.openai.api_base",
+         "value": {
+          "stringValue": "http://127.0.0.1:11434/v1/"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "[{\"role\": \"user\", \"parts\": [{\"content\": \"What is the capital of France? Answer in one short sentence.\", \"type\": \"text\"}]}]"
+         }
+        },
+        {
+         "key": "gen_ai.response.model",
+         "value": {
+          "stringValue": "qwen2.5:0.5b"
+         }
+        },
+        {
+         "key": "gen_ai.response.id",
+         "value": {
+          "stringValue": "chatcmpl-TN464JS4OSMHOUUE6KN45ULW25"
+         }
+        },
+        {
+         "key": "gen_ai.response.finish_reasons",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "stop"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "[{\"role\": \"assistant\", \"parts\": [{\"content\": \"The capital of France is Paris.\", \"type\": \"text\"}], \"finish_reason\": \"stop\"}]"
+         }
+        }
+       ],
+       "events": [
+        {
+         "timeUnixNano": "1797344660568205699",
+         "name": "gen_ai.content.completion.chunk"
+        },
+        {
+         "timeUnixNano": "1797344660595455732",
+         "name": "gen_ai.content.completion.chunk"
+        },
+        {
+         "timeUnixNano": "1797344660622815324",
+         "name": "gen_ai.content.completion.chunk"
+        },
+        {
+         "timeUnixNano": "1797344660650189360",
+         "name": "gen_ai.content.completion.chunk"
+        },
+        {
+         "timeUnixNano": "1797344660677209204",
+         "name": "gen_ai.content.completion.chunk"
+        },
+        {
+         "timeUnixNano": "1797344660704245189",
+         "name": "gen_ai.content.completion.chunk"
+        },
+        {
+         "timeUnixNano": "1797344660731488827",
+         "name": "gen_ai.content.completion.chunk"
+        },
+        {
+         "timeUnixNano": "1797344660758855179",
+         "name": "gen_ai.content.completion.chunk"
+        }
+       ],
+       "status": {
+        "code": "STATUS_CODE_OK"
+       },
+       "flags": 256
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,348 @@
+{
+  "resourceLogs": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "opencode"
+            }
+          },
+          {
+            "key": "service.version",
+            "value": {
+              "stringValue": "2.0.4"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "js"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "deployment.environment.name",
+            "value": {
+              "stringValue": "local"
+            }
+          },
+          {
+            "key": "opencode.client",
+            "value": {
+              "stringValue": "tui"
+            }
+          },
+          {
+            "key": "opencode.run",
+            "value": {
+              "stringValue": "run_f8c8e5d665b2"
+            }
+          }
+        ]
+      },
+      "scopeLogs": [
+        {
+          "scope": {
+            "name": "opencode",
+            "version": "2.0.4"
+          },
+          "logRecords": [
+            {
+              "timeUnixNano": "1796439600735000000",
+              "observedTimeUnixNano": "1796439600735000000",
+              "severityNumber": 9,
+              "severityText": "INFO",
+              "body": {
+                "stringValue": "step finished"
+              },
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "bfea228337cb4c4d"
+            },
+            {
+              "timeUnixNano": "1796439601669000000",
+              "observedTimeUnixNano": "1796439601669000000",
+              "severityNumber": 9,
+              "severityText": "INFO",
+              "body": {
+                "stringValue": "step finished"
+              },
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "f8c07bda6feb126c"
+            },
+            {
+              "timeUnixNano": "1796439602512000000",
+              "observedTimeUnixNano": "1796439602512000000",
+              "severityNumber": 9,
+              "severityText": "INFO",
+              "body": {
+                "stringValue": "step finished"
+              },
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "bd3cfb34bf1b4c21"
+            },
+            {
+              "timeUnixNano": "1796439603601000000",
+              "observedTimeUnixNano": "1796439603601000000",
+              "severityNumber": 9,
+              "severityText": "INFO",
+              "body": {
+                "stringValue": "step finished"
+              },
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "ffa0a72ff1cb7b33"
+            },
+            {
+              "timeUnixNano": "1796439605452000000",
+              "observedTimeUnixNano": "1796439605452000000",
+              "severityNumber": 9,
+              "severityText": "INFO",
+              "body": {
+                "stringValue": "step finished"
+              },
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "8612e3341610a024"
+            },
+            {
+              "timeUnixNano": "1796439607505000000",
+              "observedTimeUnixNano": "1796439607505000000",
+              "severityNumber": 9,
+              "severityText": "INFO",
+              "body": {
+                "stringValue": "step finished"
+              },
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "bff000e935f6442c"
+            },
+            {
+              "timeUnixNano": "1796439608698000000",
+              "observedTimeUnixNano": "1796439608698000000",
+              "severityNumber": 9,
+              "severityText": "INFO",
+              "body": {
+                "stringValue": "step finished"
+              },
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "0995ec0fae8133f1"
+            },
+            {
+              "timeUnixNano": "1796439629217000000",
+              "observedTimeUnixNano": "1796439629217000000",
+              "severityNumber": 9,
+              "severityText": "INFO",
+              "body": {
+                "stringValue": "step finished"
+              },
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "b863cf1b28aabe52"
+            },
+            {
+              "timeUnixNano": "1796439697489000000",
+              "observedTimeUnixNano": "1796439697489000000",
+              "severityNumber": 9,
+              "severityText": "INFO",
+              "body": {
+                "stringValue": "step finished"
+              },
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "d1f260e1c6b4c01caa835f968e02c58d",
+              "spanId": "535812628d4768e3"
+            },
+            {
+              "timeUnixNano": "1796439698438000000",
+              "observedTimeUnixNano": "1796439698438000000",
+              "severityNumber": 9,
+              "severityText": "INFO",
+              "body": {
+                "stringValue": "step finished"
+              },
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "d1f260e1c6b4c01caa835f968e02c58d",
+              "spanId": "f0f472c366e74c7d"
+            },
+            {
+              "timeUnixNano": "1796439729389000000",
+              "observedTimeUnixNano": "1796439729389000000",
+              "severityNumber": 9,
+              "severityText": "INFO",
+              "body": {
+                "stringValue": "step finished"
+              },
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                }
+              ],
+              "flags": 1,
+              "traceId": "d1f260e1c6b4c01caa835f968e02c58d",
+              "spanId": "21b9fc9ab11048be"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

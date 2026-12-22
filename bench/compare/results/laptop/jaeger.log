@@ -1,0 +1,16 @@
+== jaeger: start
+{"step":"start","stack":"jaeger","ready_secs":23.0,"containers":1}
+== jaeger: settle 120 s, idle 60 s
+{"step":"idle","stack":"jaeger","memory":{"samples": 18, "total": {"mean_mib": 12.8, "peak_mib": 14.0}, "total_cpu_pct": {"mean": 0.2, "peak": 0.4}, "containers": {"plcmp-jaeger": {"mean_mib": 12.8, "peak_mib": 14.0, "cpu_mean_pct": 0.2}}}}
+== jaeger: send 100000 spans at 500/s
+{"step":"load","stack":"jaeger","send":{"step":"send","label":"jaeger","proto":"http","conns":4,"rate_target_spans_per_s":500.0,"requests_ok":21577,"requests_retried_429_503":0,"requests_failed":0,"first_failure":null,"span_equivalents":100003,"bytes":408468156,"secs":199.96,"spans_per_s":500.0,"mb_per_s":2.04,"latency":{"n":21577,"p50_ms":0.89,"p95_ms":2.85,"p99_ms":15.53,"max_ms":178.952182},"memory":null,"feed":{"source":"generated","stopped_early":true}},"stored_count":100004,"drain_secs":10.3,"memory":{"samples": 87, "total": {"mean_mib": 486.1, "peak_mib": 708.4}, "total_cpu_pct": {"mean": 12.7, "peak": 36.1}, "containers": {"plcmp-jaeger": {"mean_mib": 486.1, "peak_mib": 708.4, "cpu_mean_pct": 12.7}}}}
+== jaeger: idle after load
+{"step":"after","stack":"jaeger","memory":{"samples": 21, "total": {"mean_mib": 708.5, "peak_mib": 708.6}, "total_cpu_pct": {"mean": 0.2, "peak": 0.6}, "containers": {"plcmp-jaeger": {"mean_mib": 708.5, "peak_mib": 708.6, "cpu_mean_pct": 0.2}}}}
+== jaeger: disk
+{"step":"disk_after_drain","stack":"jaeger","volumes":{},"subdirs":{},"storage":null,"count":100004}
+== jaeger: wait 900 s, then disk again
+{"step":"late","stack":"jaeger","waited_secs":901,"memory":{"samples": 327, "total": {"mean_mib": 653.2, "peak_mib": 708.6}, "total_cpu_pct": {"mean": 0.7, "peak": 48.5}, "containers": {"plcmp-jaeger": {"mean_mib": 653.2, "peak_mib": 708.6, "cpu_mean_pct": 0.7}}}}
+{"step":"disk_detail","stack":"jaeger","subdirs":{},"storage":null}
+{"step":"disk","count":100004,"stack":"jaeger","volumes":{},"clickhouse_tables":null}
+== jaeger: done, /c/dev/qulight/.claude/worktrees/queue-comparison-pages/bench/compare/results/jaeger.json
+touch: cannot touch '/tmp/tmp.p1bjRzF4Gs/stop': No such file or directory

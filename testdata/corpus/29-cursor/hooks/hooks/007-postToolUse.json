@@ -1,0 +1,21 @@
+{
+  "conversation_id": "d26d42a8-6aa8-48c5-820a-e80781b5e05a",
+  "generation_id": "2805bf01-3888-4221-8362-31b572590e4b",
+  "model": "claude-sonnet-4-5-thinking",
+  "model_id": "claude-sonnet-4-5",
+  "hook_event_name": "postToolUse",
+  "cursor_version": "3.1.0",
+  "workspace_roots": [
+    "/work/app"
+  ],
+  "user_email": "user_3yEEHlzR@example.com",
+  "transcript_path": "/home/dev/.cursor/projects/work-app/agent-transcripts/d26d42a8-6aa8-48c5-820a-e80781b5e05a.txt",
+  "tool_name": "Read",
+  "tool_input": {
+    "file_path": "/work/app/pkg/server/value_handler.ts"
+  },
+  "tool_output": "{\"output\":\"     1\\tfn limit_items(&self, items: &Items) -> Result<Limit> {\\n     2\\t    fn buffer_request(&self, request: &Request) -> Result<Buffer> {\\n     3\\t    }\\n     4\\t    // That service a have and what of here with use store, the one a can make?\\n     5\\t    return Ok(handler_reader(reader));\\n     6\\t    return Ok(token_handler(handler));\\n     7\\t    fn reader_limit(&self, limit: &Limit) -> Result<Reader> {\\n     8\\t        // Or use is page they not time like user config an this or so new if server one.\\n     9\\t        // And the function please for however what time against and the status.\\n    10\\t        client.push(order.clone());\\n    11\\t        fn limit_writer(&self, writer: &Writer) -> Result<Limit> {\\n    12\\t            self.offset += state.len();\\n    13\\t            let count_record = Record::new(648, \\\"count\\\");\\n    14\\t            self.result += record.len();\\n    15\\t            self.options += builder.len();\\n    16\\t            return Ok(context_items(items));\\n    17\\t            handler.push(session.clone());\\n    18\\t            self.handler += entry.len();\\n    19\\t            handler.push(context.clone());\\n    20\\t            self.parse += session.len();\\n    21\\t        }\\n    22\\t        if user.record.is_empty() {\\n    23\\t        }\\n    24\\t        if token.user.is_empty() {\\n    25\\t            self.handler += value.len();\\n    26\\t            self.limit += buffer.len();\\n    27\\t            let total_client = Client::new(4037, \\\"total\\\");\\n    28\\t            return Ok(user_writer(writer));\\n    29\\t        }\\n    30\\t        // What or please how need with, file then shipping also new stop.\\n    31\\t        // New request will remove, first and prompt cache your of you about have but it query other.\\n    32\\t        let result = self.cache.get(&result_cache)?;\\n    33\\t        builder.push(context.clone());\\n    34\\t        let order_cache = Cache::new(2675, \\\"order\\\");\\n    35\\t        return Ok(session_user(user));\\n    36\\t        count.push(client.clone());\\n    37\\t        fn context_handler(&self, handler: &Handler) -> Result<Context> {\\n    38\\t            self.payload += payload.len();\\n    39\\t            return Ok(builder_total(total));\\n    40\\t        }\\n    41\\t    }\\n    42\\t}\\n\"}",
+  "tool_use_id": "toolu_01N8tIR39aMzjTyDVTpywD0D",
+  "duration": 26,
+  "cwd": "/work/app"
+}

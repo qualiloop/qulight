@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>Qulight Observability</title>
+<link rel="icon" href="{{icon.svg}}" type="image/svg+xml">
+<link rel="stylesheet" href="{{app.css}}">
+<script type="module" src="{{app.js}}"></script>
+</head>
+<body>
+<header>
+  <a id="brand" href="#/traces" aria-label="Qulight Observability, home"><img src="{{icon.svg}}" alt="" width="18" height="18">Qulight</a>
+  <input id="search" type="text" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false">
+  <label for="search"><kbd>/</kbd> Search</label>
+  <button id="version" type="button" aria-haspopup="dialog" hidden></button>
+</header>
+<main id="main" tabindex="-1">
+  <p class="boot">Loading</p>
+</main>
+<footer>
+  <nav aria-label="Views">
+    <a href="#/traces">Traces</a>
+    <a href="#/sessions">Sessions</a>
+    <a href="#/dashboard">Dashboard</a>
+    <a href="#/live">Live</a>
+    <a href="#/storage">Storage</a>
+  </nav>
+  <span id="say" role="status"></span>
+  <span id="row"></span>
+  <span id="sum" role="status"></span>
+  <span id="project"></span>
+  <button id="help-btn" type="button" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</button>
+</footer>
+<noscript>This page needs JavaScript. The API works without it: see /api/v1/openapi.json.</noscript>
+</body>
+</html>

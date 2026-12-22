@@ -1,0 +1,52 @@
+{
+  "source": "claude-code-full",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": true,
+    "cache_read": true,
+    "cache_write": true,
+    "reasoning": false,
+    "cost": true,
+    "conversation_id": true,
+    "tools": true,
+    "failed_calls": true,
+    "tokens": true
+  },
+  "records": {
+    "spans": 51,
+    "log_records": 88,
+    "metric_points": 22,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": "46b75117-aeb0-4e7e-b7d3-851955c4d56d",
+      "traces": 2,
+      "llm_calls": 17,
+      "failed_llm_calls": 0,
+      "tool_calls": 16,
+      "failed_tool_calls": 0,
+      "agent_runs": 3,
+      "tokens": {
+        "input": 59366,
+        "output": 1594,
+        "cache_read": 50430,
+        "cache_write": 8592,
+        "reasoning": null
+      },
+      "cost_usd": 0.072291,
+      "models": [
+        "claude-sonnet-4-5"
+      ],
+      "unique_messages": 38,
+      "message_sends": 219
+    }
+  ],
+  "notes": [
+    "Claude Code with OTEL_LOG_USER_PROMPTS, OTEL_LOG_ASSISTANT_RESPONSES, OTEL_LOG_TOOL_DETAILS, OTEL_LOG_TOOL_CONTENT and OTEL_LOG_RAW_API_BODIES on, plus CLAUDE_CODE_ENHANCED_TELEMETRY_BETA traces.",
+    "api_request input_tokens EXCLUDE cache (Anthropic style): input = input_tokens + cache_read_tokens + cache_creation_tokens. Sub-agent events carry agent_id; parent_agent_id is absent for the main agent.",
+    "Sub-agent llm_request spans hang under the Task tool span. api_request_body / api_response_body are cut at 61440 UTF-16 units with body_truncated=true.",
+    "Log body holds claude_code.<name> and event.name holds the short name (body placement UNVERIFIED). Metrics are DELTA sums with double values, one export per turn here.",
+    "Files are numbered in arrival order: logs, metrics and traces of different turns are interleaved and later turns can arrive first. The result must not depend on the order."
+  ]
+}

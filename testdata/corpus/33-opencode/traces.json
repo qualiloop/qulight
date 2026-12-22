@@ -1,0 +1,1508 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "opencode"
+            }
+          },
+          {
+            "key": "service.version",
+            "value": {
+              "stringValue": "2.0.4"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "js"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "deployment.environment.name",
+            "value": {
+              "stringValue": "local"
+            }
+          },
+          {
+            "key": "opencode.client",
+            "value": {
+              "stringValue": "tui"
+            }
+          },
+          {
+            "key": "opencode.run",
+            "value": {
+              "stringValue": "run_f8c8e5d665b2"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "opencode",
+            "version": "2.0.4"
+          },
+          "spans": [
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "bfea228337cb4c4d",
+              "parentSpanId": "b89db325c4983373",
+              "flags": 257,
+              "name": "SessionStep.attempt",
+              "kind": 1,
+              "startTimeUnixNano": "1796439600000000000",
+              "endTimeUnixNano": "1796439600735000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "build"
+                  }
+                },
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.retry.attempt",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_call"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "2624"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "53"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "2607"
+                  }
+                },
+                {
+                  "key": "opencode.usage.cost_usd",
+                  "value": {
+                    "doubleValue": 0.01062225
+                  }
+                },
+                {
+                  "key": "opencode.llm.first_output_ms",
+                  "value": {
+                    "intValue": "298"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "66b74690104d3d83",
+              "parentSpanId": "bfea228337cb4c4d",
+              "flags": 257,
+              "name": "LLM.stream",
+              "kind": 3,
+              "startTimeUnixNano": "1796439600000000000",
+              "endTimeUnixNano": "1796439600735000000"
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "f8c07bda6feb126c",
+              "parentSpanId": "a03961db0bde67f9",
+              "flags": 257,
+              "name": "SessionStep.attempt",
+              "kind": 1,
+              "startTimeUnixNano": "1796439600749000000",
+              "endTimeUnixNano": "1796439601669000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "explore"
+                  }
+                },
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.retry.attempt",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_call"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "1531"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "19"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "1506"
+                  }
+                },
+                {
+                  "key": "opencode.usage.cost_usd",
+                  "value": {
+                    "doubleValue": 0.0060075
+                  }
+                },
+                {
+                  "key": "opencode.llm.first_output_ms",
+                  "value": {
+                    "intValue": "742"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "81aa5ad543bf7fd0",
+              "parentSpanId": "f8c07bda6feb126c",
+              "flags": 257,
+              "name": "LLM.stream",
+              "kind": 3,
+              "startTimeUnixNano": "1796439600749000000",
+              "endTimeUnixNano": "1796439601669000000"
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "7ee7a2c1931c150d",
+              "parentSpanId": "a03961db0bde67f9",
+              "flags": 257,
+              "name": "Tool.execute",
+              "kind": 1,
+              "startTimeUnixNano": "1796439601672000000",
+              "endTimeUnixNano": "1796439601686000000",
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.tool.name",
+                  "value": {
+                    "stringValue": "read"
+                  }
+                },
+                {
+                  "key": "opencode.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01qNkolAXUjfvCGH9GS9wxuH"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "bd3cfb34bf1b4c21",
+              "parentSpanId": "a03961db0bde67f9",
+              "flags": 257,
+              "name": "SessionStep.attempt",
+              "kind": 1,
+              "startTimeUnixNano": "1796439601687000000",
+              "endTimeUnixNano": "1796439602512000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "explore"
+                  }
+                },
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.retry.attempt",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_call"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "2061"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "19"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "1506"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "547"
+                  }
+                },
+                {
+                  "key": "opencode.usage.cost_usd",
+                  "value": {
+                    "doubleValue": 0.00281205
+                  }
+                },
+                {
+                  "key": "opencode.llm.first_output_ms",
+                  "value": {
+                    "intValue": "587"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "1efb758f6fb2f5aa",
+              "parentSpanId": "bd3cfb34bf1b4c21",
+              "flags": 257,
+              "name": "LLM.stream",
+              "kind": 3,
+              "startTimeUnixNano": "1796439601687000000",
+              "endTimeUnixNano": "1796439602512000000"
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "23b484e3937c9098",
+              "parentSpanId": "a03961db0bde67f9",
+              "flags": 257,
+              "name": "Tool.execute",
+              "kind": 1,
+              "startTimeUnixNano": "1796439602524000000",
+              "endTimeUnixNano": "1796439602531000000",
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.tool.name",
+                  "value": {
+                    "stringValue": "read"
+                  }
+                },
+                {
+                  "key": "opencode.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01UZq6pQiC2M3mljOn39zvjy"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "ffa0a72ff1cb7b33",
+              "parentSpanId": "a03961db0bde67f9",
+              "flags": 257,
+              "name": "SessionStep.attempt",
+              "kind": 1,
+              "startTimeUnixNano": "1796439602534000000",
+              "endTimeUnixNano": "1796439603601000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "explore"
+                  }
+                },
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.retry.attempt",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_call"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "3198"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "21"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "2053"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "1131"
+                  }
+                },
+                {
+                  "key": "opencode.usage.cost_usd",
+                  "value": {
+                    "doubleValue": 0.00521415
+                  }
+                },
+                {
+                  "key": "opencode.llm.first_output_ms",
+                  "value": {
+                    "intValue": "800"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "bcf8c6b0a89d5c7d",
+              "parentSpanId": "ffa0a72ff1cb7b33",
+              "flags": 257,
+              "name": "LLM.stream",
+              "kind": 3,
+              "startTimeUnixNano": "1796439602534000000",
+              "endTimeUnixNano": "1796439603601000000"
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "d172c6e39cc58aab",
+              "parentSpanId": "a03961db0bde67f9",
+              "flags": 257,
+              "name": "Tool.execute",
+              "kind": 1,
+              "startTimeUnixNano": "1796439603602000000",
+              "endTimeUnixNano": "1796439603651000000",
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.tool.name",
+                  "value": {
+                    "stringValue": "read"
+                  }
+                },
+                {
+                  "key": "opencode.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01lECp3GihhUoI0nzxifTBnk"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "8612e3341610a024",
+              "parentSpanId": "a03961db0bde67f9",
+              "flags": 257,
+              "name": "SessionStep.attempt",
+              "kind": 1,
+              "startTimeUnixNano": "1796439603656000000",
+              "endTimeUnixNano": "1796439605452000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "explore"
+                  }
+                },
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.retry.attempt",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "3985"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "162"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "3184"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "789"
+                  }
+                },
+                {
+                  "key": "opencode.usage.cost_usd",
+                  "value": {
+                    "doubleValue": 0.00637995
+                  }
+                },
+                {
+                  "key": "opencode.llm.first_output_ms",
+                  "value": {
+                    "intValue": "319"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "c0e395c79ffa1ad9",
+              "parentSpanId": "8612e3341610a024",
+              "flags": 257,
+              "name": "LLM.stream",
+              "kind": 3,
+              "startTimeUnixNano": "1796439603656000000",
+              "endTimeUnixNano": "1796439605452000000"
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "a03961db0bde67f9",
+              "parentSpanId": "2c85e3d4a2424ce7",
+              "flags": 257,
+              "name": "SessionPrompt.run",
+              "kind": 1,
+              "startTimeUnixNano": "1796439600749000000",
+              "endTimeUnixNano": "1796439605454000000",
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_a842277033dba619c"
+                  }
+                },
+                {
+                  "key": "opencode.parent.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "explore"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "2c85e3d4a2424ce7",
+              "parentSpanId": "b89db325c4983373",
+              "flags": 257,
+              "name": "Tool.execute",
+              "kind": 1,
+              "startTimeUnixNano": "1796439600749000000",
+              "endTimeUnixNano": "1796439606809000000",
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.tool.name",
+                  "value": {
+                    "stringValue": "task"
+                  }
+                },
+                {
+                  "key": "opencode.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_012vw5Yvuu5GdYdaFnxcHg0F"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "bff000e935f6442c",
+              "parentSpanId": "b89db325c4983373",
+              "flags": 257,
+              "name": "SessionStep.attempt",
+              "kind": 1,
+              "startTimeUnixNano": "1796439606811000000",
+              "endTimeUnixNano": "1796439607505000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "build"
+                  }
+                },
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.retry.attempt",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_call"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "2853"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "28"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "2607"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "217"
+                  }
+                },
+                {
+                  "key": "opencode.usage.cost_usd",
+                  "value": {
+                    "doubleValue": 0.00210285
+                  }
+                },
+                {
+                  "key": "opencode.llm.first_output_ms",
+                  "value": {
+                    "intValue": "316"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "74e56659dc0f3d81",
+              "parentSpanId": "bff000e935f6442c",
+              "flags": 257,
+              "name": "LLM.stream",
+              "kind": 3,
+              "startTimeUnixNano": "1796439606811000000",
+              "endTimeUnixNano": "1796439607505000000"
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "42951d99cf64ef0d",
+              "parentSpanId": "b89db325c4983373",
+              "flags": 257,
+              "name": "Tool.execute",
+              "kind": 1,
+              "startTimeUnixNano": "1796439607529000000",
+              "endTimeUnixNano": "1796439607665000000",
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.tool.name",
+                  "value": {
+                    "stringValue": "grep"
+                  }
+                },
+                {
+                  "key": "opencode.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_012tHio4siLJ1Ye2rhZJ3llb"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "0995ec0fae8133f1",
+              "parentSpanId": "b89db325c4983373",
+              "flags": 257,
+              "name": "SessionStep.attempt",
+              "kind": 1,
+              "startTimeUnixNano": "1796439607669000000",
+              "endTimeUnixNano": "1796439608698000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "build"
+                  }
+                },
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.retry.attempt",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_call"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "2993"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "40"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "2824"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "142"
+                  }
+                },
+                {
+                  "key": "opencode.usage.cost_usd",
+                  "value": {
+                    "doubleValue": 0.0020607
+                  }
+                },
+                {
+                  "key": "opencode.llm.first_output_ms",
+                  "value": {
+                    "intValue": "535"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "d938b79206877148",
+              "parentSpanId": "0995ec0fae8133f1",
+              "flags": 257,
+              "name": "LLM.stream",
+              "kind": 3,
+              "startTimeUnixNano": "1796439607669000000",
+              "endTimeUnixNano": "1796439608698000000"
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "3fe076b5faa920a1",
+              "parentSpanId": "b89db325c4983373",
+              "flags": 257,
+              "name": "Tool.execute",
+              "kind": 1,
+              "startTimeUnixNano": "1796439608722000000",
+              "endTimeUnixNano": "1796439628106000000",
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.tool.name",
+                  "value": {
+                    "stringValue": "bash"
+                  }
+                },
+                {
+                  "key": "opencode.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01V9ZLo9GbnT0hVG6U6FqNGe"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "b863cf1b28aabe52",
+              "parentSpanId": "b89db325c4983373",
+              "flags": 257,
+              "name": "SessionStep.attempt",
+              "kind": 1,
+              "startTimeUnixNano": "1796439628116000000",
+              "endTimeUnixNano": "1796439629217000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "build"
+                  }
+                },
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.retry.attempt",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "3189"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "75"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "2966"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "206"
+                  }
+                },
+                {
+                  "key": "opencode.usage.cost_usd",
+                  "value": {
+                    "doubleValue": 0.0028383
+                  }
+                },
+                {
+                  "key": "opencode.llm.first_output_ms",
+                  "value": {
+                    "intValue": "486"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "5af326b94e34175e",
+              "parentSpanId": "b863cf1b28aabe52",
+              "flags": 257,
+              "name": "LLM.stream",
+              "kind": 3,
+              "startTimeUnixNano": "1796439628116000000",
+              "endTimeUnixNano": "1796439629217000000"
+            },
+            {
+              "traceId": "ff42651e3303a9d339cddcab79bca692",
+              "spanId": "b89db325c4983373",
+              "flags": 257,
+              "name": "SessionPrompt.run",
+              "kind": 1,
+              "startTimeUnixNano": "1796439600000000000",
+              "endTimeUnixNano": "1796439629225000000",
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "build"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "d1f260e1c6b4c01caa835f968e02c58d",
+              "spanId": "535812628d4768e3",
+              "parentSpanId": "26f456bb6d1fbb5f",
+              "flags": 257,
+              "name": "SessionStep.attempt",
+              "kind": 1,
+              "startTimeUnixNano": "1796439694435000000",
+              "endTimeUnixNano": "1796439697489000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "build"
+                  }
+                },
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.retry.attempt",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_call"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "3279"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "128"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "3172"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "101"
+                  }
+                },
+                {
+                  "key": "opencode.usage.cost_usd",
+                  "value": {
+                    "doubleValue": 0.00326835
+                  }
+                },
+                {
+                  "key": "opencode.llm.first_output_ms",
+                  "value": {
+                    "intValue": "478"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "d1f260e1c6b4c01caa835f968e02c58d",
+              "spanId": "23b28c20b2572184",
+              "parentSpanId": "535812628d4768e3",
+              "flags": 257,
+              "name": "LLM.stream",
+              "kind": 3,
+              "startTimeUnixNano": "1796439694435000000",
+              "endTimeUnixNano": "1796439697489000000"
+            },
+            {
+              "traceId": "d1f260e1c6b4c01caa835f968e02c58d",
+              "spanId": "4347aa16d0237a21",
+              "parentSpanId": "26f456bb6d1fbb5f",
+              "flags": 257,
+              "name": "Tool.execute",
+              "kind": 1,
+              "startTimeUnixNano": "1796439697490000000",
+              "endTimeUnixNano": "1796439697548000000",
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.tool.name",
+                  "value": {
+                    "stringValue": "edit"
+                  }
+                },
+                {
+                  "key": "opencode.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01Mmx9c9dfCKd6883x8RwWTP"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "d1f260e1c6b4c01caa835f968e02c58d",
+              "spanId": "f0f472c366e74c7d",
+              "parentSpanId": "26f456bb6d1fbb5f",
+              "flags": 257,
+              "name": "SessionStep.attempt",
+              "kind": 1,
+              "startTimeUnixNano": "1796439697551000000",
+              "endTimeUnixNano": "1796439698438000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "build"
+                  }
+                },
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.retry.attempt",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_call"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "3436"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "64"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "3273"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "124"
+                  }
+                },
+                {
+                  "key": "opencode.usage.cost_usd",
+                  "value": {
+                    "doubleValue": 0.0025239
+                  }
+                },
+                {
+                  "key": "opencode.llm.first_output_ms",
+                  "value": {
+                    "intValue": "358"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "d1f260e1c6b4c01caa835f968e02c58d",
+              "spanId": "ff529f489488053b",
+              "parentSpanId": "f0f472c366e74c7d",
+              "flags": 257,
+              "name": "LLM.stream",
+              "kind": 3,
+              "startTimeUnixNano": "1796439697551000000",
+              "endTimeUnixNano": "1796439698438000000"
+            },
+            {
+              "traceId": "d1f260e1c6b4c01caa835f968e02c58d",
+              "spanId": "468de511156200ee",
+              "parentSpanId": "26f456bb6d1fbb5f",
+              "flags": 257,
+              "name": "Tool.execute",
+              "kind": 1,
+              "startTimeUnixNano": "1796439698444000000",
+              "endTimeUnixNano": "1796439698486000000",
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.tool.name",
+                  "value": {
+                    "stringValue": "read"
+                  }
+                },
+                {
+                  "key": "opencode.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01NxH12w0KmxOb384XhDF0uC"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "d1f260e1c6b4c01caa835f968e02c58d",
+              "spanId": "4b3e7894cb31ae4f",
+              "parentSpanId": "26f456bb6d1fbb5f",
+              "flags": 257,
+              "name": "Tool.execute",
+              "kind": 1,
+              "startTimeUnixNano": "1796439698491000000",
+              "endTimeUnixNano": "1796439728345000000",
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.tool.name",
+                  "value": {
+                    "stringValue": "bash"
+                  }
+                },
+                {
+                  "key": "opencode.tool.call.id",
+                  "value": {
+                    "stringValue": "toolu_01xHF6RBui02kqRgAfdYGoKb"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "d1f260e1c6b4c01caa835f968e02c58d",
+              "spanId": "21b9fc9ab11048be",
+              "parentSpanId": "26f456bb6d1fbb5f",
+              "flags": 257,
+              "name": "SessionStep.attempt",
+              "kind": 1,
+              "startTimeUnixNano": "1796439728354000000",
+              "endTimeUnixNano": "1796439729389000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "anthropic"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "build"
+                  }
+                },
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "opencode.retry.attempt",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "3914"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "61"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_read.input_tokens",
+                  "value": {
+                    "intValue": "3397"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.cache_creation.input_tokens",
+                  "value": {
+                    "intValue": "499"
+                  }
+                },
+                {
+                  "key": "opencode.usage.cost_usd",
+                  "value": {
+                    "doubleValue": 0.00385935
+                  }
+                },
+                {
+                  "key": "opencode.llm.first_output_ms",
+                  "value": {
+                    "intValue": "467"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "d1f260e1c6b4c01caa835f968e02c58d",
+              "spanId": "85ed82674d2f0f9b",
+              "parentSpanId": "21b9fc9ab11048be",
+              "flags": 257,
+              "name": "LLM.stream",
+              "kind": 3,
+              "startTimeUnixNano": "1796439728354000000",
+              "endTimeUnixNano": "1796439729389000000"
+            },
+            {
+              "traceId": "d1f260e1c6b4c01caa835f968e02c58d",
+              "spanId": "26f456bb6d1fbb5f",
+              "flags": 257,
+              "name": "SessionPrompt.run",
+              "kind": 1,
+              "startTimeUnixNano": "1796439694435000000",
+              "endTimeUnixNano": "1796439729412000000",
+              "attributes": [
+                {
+                  "key": "opencode.session.id",
+                  "value": {
+                    "stringValue": "ses_ef8f194c66e74750b6db7441cb24668d"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "build"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

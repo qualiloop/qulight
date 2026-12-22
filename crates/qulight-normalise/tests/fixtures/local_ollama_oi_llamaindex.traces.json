@@ -1,0 +1,142 @@
+{
+ "resourceSpans": [
+  {
+   "resource": {
+    "attributes": [
+     {
+      "key": "telemetry.sdk.language",
+      "value": {
+       "stringValue": "python"
+      }
+     },
+     {
+      "key": "telemetry.sdk.name",
+      "value": {
+       "stringValue": "opentelemetry"
+      }
+     },
+     {
+      "key": "telemetry.sdk.version",
+      "value": {
+       "stringValue": "1.45.3"
+      }
+     },
+     {
+      "key": "service.instance.id",
+      "value": {
+       "stringValue": "d91f56e7-d7b9-4d36-a055-bed37f24cabf"
+      }
+     },
+     {
+      "key": "service.name",
+      "value": {
+       "stringValue": "local_ollama_oi_llamaindex"
+      }
+     }
+    ]
+   },
+   "scopeSpans": [
+    {
+     "scope": {
+      "name": "openinference.instrumentation.llama_index",
+      "version": "4.7.14"
+     },
+     "spans": [
+      {
+       "traceId": "0d120ddb3c0967e38eb28c1fed55c2bb",
+       "spanId": "0f4fe4c42fae98b8",
+       "name": "Ollama.chat",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1797344664114459916",
+       "endTimeUnixNano": "1797344665629084059",
+       "attributes": [
+        {
+         "key": "llm.invocation_parameters",
+         "value": {
+          "stringValue": "{\"context_window\":32768,\"num_output\":256,\"is_chat_model\":true,\"is_function_calling_model\":true,\"model_name\":\"qwen2.5:0.5b\"}"
+         }
+        },
+        {
+         "key": "input.value",
+         "value": {
+          "stringValue": "{\"messages\": [\"ChatMessage(role=<MessageRole.USER: 'user'>, additional_kwargs={}, blocks=[TextBlock(block_type='text', text='What is the capital of France? Answer in one short sentence.')])\"]}"
+         }
+        },
+        {
+         "key": "input.mime_type",
+         "value": {
+          "stringValue": "application/json"
+         }
+        },
+        {
+         "key": "llm.input_messages.0.message.role",
+         "value": {
+          "stringValue": "user"
+         }
+        },
+        {
+         "key": "llm.input_messages.0.message.content",
+         "value": {
+          "stringValue": "What is the capital of France? Answer in one short sentence."
+         }
+        },
+        {
+         "key": "output.value",
+         "value": {
+          "stringValue": "assistant: The capital of France is Paris."
+         }
+        },
+        {
+         "key": "llm.token_count.prompt",
+         "value": {
+          "intValue": "42"
+         }
+        },
+        {
+         "key": "llm.token_count.completion",
+         "value": {
+          "intValue": "8"
+         }
+        },
+        {
+         "key": "llm.token_count.total",
+         "value": {
+          "intValue": "50"
+         }
+        },
+        {
+         "key": "llm.output_messages.0.message.role",
+         "value": {
+          "stringValue": "assistant"
+         }
+        },
+        {
+         "key": "llm.output_messages.0.message.content",
+         "value": {
+          "stringValue": "The capital of France is Paris."
+         }
+        },
+        {
+         "key": "llm.model_name",
+         "value": {
+          "stringValue": "qwen2.5:0.5b"
+         }
+        },
+        {
+         "key": "openinference.span.kind",
+         "value": {
+          "stringValue": "LLM"
+         }
+        }
+       ],
+       "status": {
+        "code": "STATUS_CODE_OK"
+       },
+       "flags": 256
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

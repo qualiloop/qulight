@@ -1,0 +1,1422 @@
+{
+ "jaeger": {
+  "ready_s": {
+   "median": 0.4,
+   "low": 0.4,
+   "high": 0.4,
+   "runs": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "idle_mib": {
+   "median": 13.0,
+   "low": 12.3,
+   "high": 20.6,
+   "runs": [
+    12.3,
+    13.0,
+    20.6
+   ]
+  },
+  "idle_cpu": {
+   "median": 0.1,
+   "low": 0.1,
+   "high": 0.1,
+   "runs": [
+    0.1,
+    0.1,
+    0.1
+   ]
+  },
+  "load_peak_mib": {
+   "median": 780.3,
+   "low": 739.7,
+   "high": 782.4,
+   "runs": [
+    780.3,
+    782.4,
+    739.7
+   ]
+  },
+  "load_mean_mib": {
+   "median": 481.3,
+   "low": 476.1,
+   "high": 483.2,
+   "runs": [
+    481.3,
+    483.2,
+    476.1
+   ]
+  },
+  "load_cpu": {
+   "median": 2.5,
+   "low": 2.4,
+   "high": 2.5,
+   "runs": [
+    2.5,
+    2.5,
+    2.4
+   ]
+  },
+  "late_mib": {
+   "median": 664.6,
+   "low": 661.7,
+   "high": 670.0,
+   "runs": [
+    670.0,
+    661.7,
+    664.6
+   ]
+  },
+  "taken": {
+   "median": 100003,
+   "low": 100003,
+   "high": 100003,
+   "runs": [
+    100003,
+    100003,
+    100003
+   ]
+  },
+  "failed": {
+   "median": 0,
+   "low": 0,
+   "high": 0,
+   "runs": [
+    0,
+    0,
+    0
+   ]
+  },
+  "send_s": {
+   "median": 199.96,
+   "low": 199.96,
+   "high": 199.96,
+   "runs": [
+    199.96,
+    199.96,
+    199.96
+   ]
+  },
+  "rate": {
+   "median": 500.0,
+   "low": 500.0,
+   "high": 500.0,
+   "runs": [
+    500.0,
+    500.0,
+    500.0
+   ]
+  },
+  "stored": {
+   "median": 100004,
+   "low": 100004,
+   "high": 100004,
+   "runs": [
+    100004,
+    100004,
+    100004
+   ]
+  },
+  "disk": {
+   "median": 0,
+   "low": 0,
+   "high": 0,
+   "runs": [
+    0,
+    0,
+    0
+   ]
+  },
+  "per_span": {
+   "median": null,
+   "low": null,
+   "high": null,
+   "runs": [
+    null,
+    null,
+    null
+   ]
+  },
+  "disk_alloc": {
+   "median": null,
+   "low": null,
+   "high": null,
+   "runs": [
+    null,
+    null,
+    null
+   ]
+  },
+  "per_span_alloc": {
+   "median": null,
+   "low": null,
+   "high": null,
+   "runs": [
+    null,
+    null,
+    null
+   ]
+  },
+  "samples_idle": {
+   "median": 30,
+   "low": 30,
+   "high": 30,
+   "runs": [
+    30,
+    30,
+    30
+   ]
+  },
+  "samples_load": {
+   "median": 129,
+   "low": 129,
+   "high": 129,
+   "runs": [
+    129,
+    129,
+    129
+   ]
+  }
+ },
+ "jaeger-badger": {
+  "ready_s": {
+   "median": 0.7,
+   "low": 0.7,
+   "high": 0.7,
+   "runs": [
+    0.7
+   ]
+  },
+  "idle_mib": {
+   "median": 18.1,
+   "low": 18.1,
+   "high": 18.1,
+   "runs": [
+    18.1
+   ]
+  },
+  "idle_cpu": {
+   "median": 1.6,
+   "low": 1.6,
+   "high": 1.6,
+   "runs": [
+    1.6
+   ]
+  },
+  "load_peak_mib": {
+   "median": 2039.8,
+   "low": 2039.8,
+   "high": 2039.8,
+   "runs": [
+    2039.8
+   ]
+  },
+  "load_mean_mib": {
+   "median": 1315.0,
+   "low": 1315.0,
+   "high": 1315.0,
+   "runs": [
+    1315.0
+   ]
+  },
+  "load_cpu": {
+   "median": 14.0,
+   "low": 14.0,
+   "high": 14.0,
+   "runs": [
+    14.0
+   ]
+  },
+  "late_mib": {
+   "median": 863.9,
+   "low": 863.9,
+   "high": 863.9,
+   "runs": [
+    863.9
+   ]
+  },
+  "taken": {
+   "median": 100003,
+   "low": 100003,
+   "high": 100003,
+   "runs": [
+    100003
+   ]
+  },
+  "failed": {
+   "median": 0,
+   "low": 0,
+   "high": 0,
+   "runs": [
+    0
+   ]
+  },
+  "send_s": {
+   "median": 199.96,
+   "low": 199.96,
+   "high": 199.96,
+   "runs": [
+    199.96
+   ]
+  },
+  "rate": {
+   "median": 500.0,
+   "low": 500.0,
+   "high": 500.0,
+   "runs": [
+    500.0
+   ]
+  },
+  "stored": {
+   "median": 100086,
+   "low": 100086,
+   "high": 100086,
+   "runs": [
+    100086
+   ]
+  },
+  "disk": {
+   "median": 5174649212,
+   "low": 5174649212,
+   "high": 5174649212,
+   "runs": [
+    5174649212
+   ]
+  },
+  "per_span": {
+   "median": 51745,
+   "low": 51745,
+   "high": 51745,
+   "runs": [
+    51745
+   ]
+  },
+  "disk_alloc": {
+   "median": 646234112,
+   "low": 646234112,
+   "high": 646234112,
+   "runs": [
+    646234112
+   ]
+  },
+  "per_span_alloc": {
+   "median": 6462,
+   "low": 6462,
+   "high": 6462,
+   "runs": [
+    6462
+   ]
+  },
+  "samples_idle": {
+   "median": 30,
+   "low": 30,
+   "high": 30,
+   "runs": [
+    30
+   ]
+  },
+  "samples_load": {
+   "median": 129,
+   "low": 129,
+   "high": 129,
+   "runs": [
+    129
+   ]
+  }
+ },
+ "langfuse": {
+  "ready_s": {
+   "median": 26.8,
+   "low": 26.8,
+   "high": 27.9,
+   "runs": [
+    27.9,
+    26.8,
+    26.8
+   ]
+  },
+  "idle_mib": {
+   "median": 2395.9,
+   "low": 2394.8,
+   "high": 2408.1,
+   "runs": [
+    2394.8,
+    2408.1,
+    2395.9
+   ]
+  },
+  "idle_cpu": {
+   "median": 15.8,
+   "low": 15.3,
+   "high": 16.3,
+   "runs": [
+    15.3,
+    15.8,
+    16.3
+   ]
+  },
+  "load_peak_mib": {
+   "median": 3957.5,
+   "low": 3854.5,
+   "high": 3977.4,
+   "runs": [
+    3977.4,
+    3854.5,
+    3957.5
+   ]
+  },
+  "load_mean_mib": {
+   "median": 3674.5,
+   "low": 3547.3,
+   "high": 3684.3,
+   "runs": [
+    3684.3,
+    3547.3,
+    3674.5
+   ]
+  },
+  "load_cpu": {
+   "median": 135.7,
+   "low": 134.0,
+   "high": 140.7,
+   "runs": [
+    135.7,
+    134.0,
+    140.7
+   ]
+  },
+  "late_mib": {
+   "median": 3138.7,
+   "low": 2932.7,
+   "high": 3152.6,
+   "runs": [
+    3138.7,
+    2932.7,
+    3152.6
+   ]
+  },
+  "taken": {
+   "median": 100003,
+   "low": 100003,
+   "high": 100003,
+   "runs": [
+    100003,
+    100003,
+    100003
+   ]
+  },
+  "failed": {
+   "median": 0,
+   "low": 0,
+   "high": 0,
+   "runs": [
+    0,
+    0,
+    0
+   ]
+  },
+  "send_s": {
+   "median": 199.97,
+   "low": 199.97,
+   "high": 199.97,
+   "runs": [
+    199.97,
+    199.97,
+    199.97
+   ]
+  },
+  "rate": {
+   "median": 500.0,
+   "low": 500.0,
+   "high": 500.0,
+   "runs": [
+    500.0,
+    500.0,
+    500.0
+   ]
+  },
+  "stored": {
+   "median": 98467,
+   "low": 98467,
+   "high": 98467,
+   "runs": [
+    98467,
+    98467,
+    98467
+   ]
+  },
+  "disk": {
+   "median": 911520534,
+   "low": 911423787,
+   "high": 913776610,
+   "runs": [
+    911423787,
+    911520534,
+    913776610
+   ]
+  },
+  "per_span": {
+   "median": 9257,
+   "low": 9256,
+   "high": 9280,
+   "runs": [
+    9256,
+    9257,
+    9280
+   ]
+  },
+  "disk_alloc": {
+   "median": 1015349248,
+   "low": 1014714368,
+   "high": 1016799232,
+   "runs": [
+    1014714368,
+    1015349248,
+    1016799232
+   ]
+  },
+  "per_span_alloc": {
+   "median": 10312,
+   "low": 10305,
+   "high": 10326,
+   "runs": [
+    10305,
+    10312,
+    10326
+   ]
+  },
+  "samples_idle": {
+   "median": 98,
+   "low": 98,
+   "high": 99,
+   "runs": [
+    98,
+    98,
+    99
+   ]
+  },
+  "samples_load": {
+   "median": 86,
+   "low": 86,
+   "high": 86,
+   "runs": [
+    86,
+    86,
+    86
+   ]
+  }
+ },
+ "qulight": {
+  "ready_s": {
+   "median": 0.4,
+   "low": 0.4,
+   "high": 0.4,
+   "runs": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "idle_mib": {
+   "median": 1.6,
+   "low": 1.6,
+   "high": 1.6,
+   "runs": [
+    1.6,
+    1.6,
+    1.6
+   ]
+  },
+  "idle_cpu": {
+   "median": 0.2,
+   "low": 0.2,
+   "high": 0.2,
+   "runs": [
+    0.2,
+    0.2,
+    0.2
+   ]
+  },
+  "load_peak_mib": {
+   "median": 11.9,
+   "low": 11.8,
+   "high": 12.1,
+   "runs": [
+    11.8,
+    12.1,
+    11.9
+   ]
+  },
+  "load_mean_mib": {
+   "median": 7.8,
+   "low": 7.7,
+   "high": 7.8,
+   "runs": [
+    7.8,
+    7.8,
+    7.7
+   ]
+  },
+  "load_cpu": {
+   "median": 9.1,
+   "low": 9.1,
+   "high": 9.2,
+   "runs": [
+    9.1,
+    9.2,
+    9.1
+   ]
+  },
+  "late_mib": {
+   "median": 4.1,
+   "low": 4.0,
+   "high": 4.2,
+   "runs": [
+    4.1,
+    4.2,
+    4.0
+   ]
+  },
+  "taken": {
+   "median": 100003,
+   "low": 100003,
+   "high": 100003,
+   "runs": [
+    100003,
+    100003,
+    100003
+   ]
+  },
+  "failed": {
+   "median": 0,
+   "low": 0,
+   "high": 0,
+   "runs": [
+    0,
+    0,
+    0
+   ]
+  },
+  "send_s": {
+   "median": 199.96,
+   "low": 199.96,
+   "high": 199.96,
+   "runs": [
+    199.96,
+    199.96,
+    199.96
+   ]
+  },
+  "rate": {
+   "median": 500.0,
+   "low": 500.0,
+   "high": 500.0,
+   "runs": [
+    500.0,
+    500.0,
+    500.0
+   ]
+  },
+  "stored": {
+   "median": 98467,
+   "low": 98467,
+   "high": 98467,
+   "runs": [
+    98467,
+    98467,
+    98467
+   ]
+  },
+  "disk": {
+   "median": 38134386,
+   "low": 38133611,
+   "high": 38140574,
+   "runs": [
+    38134386,
+    38140574,
+    38133611
+   ]
+  },
+  "per_span": {
+   "median": 387,
+   "low": 387,
+   "high": 387,
+   "runs": [
+    387,
+    387,
+    387
+   ]
+  },
+  "disk_alloc": {
+   "median": 38166528,
+   "low": 38166528,
+   "high": 38174720,
+   "runs": [
+    38166528,
+    38174720,
+    38166528
+   ]
+  },
+  "per_span_alloc": {
+   "median": 388,
+   "low": 388,
+   "high": 388,
+   "runs": [
+    388,
+    388,
+    388
+   ]
+  },
+  "samples_idle": {
+   "median": 30,
+   "low": 30,
+   "high": 30,
+   "runs": [
+    30,
+    30,
+    30
+   ]
+  },
+  "samples_load": {
+   "median": 130,
+   "low": 130,
+   "high": 130,
+   "runs": [
+    130,
+    130,
+    130
+   ]
+  }
+ },
+ "phoenix": {
+  "ready_s": {
+   "median": 16.8,
+   "low": 16.5,
+   "high": 16.9,
+   "runs": [
+    16.5,
+    16.9,
+    16.8
+   ]
+  },
+  "idle_mib": {
+   "median": 473.0,
+   "low": 471.5,
+   "high": 473.1,
+   "runs": [
+    471.5,
+    473.0,
+    473.1
+   ]
+  },
+  "idle_cpu": {
+   "median": 0.4,
+   "low": 0.3,
+   "high": 0.4,
+   "runs": [
+    0.3,
+    0.4,
+    0.4
+   ]
+  },
+  "load_peak_mib": {
+   "median": 851.6,
+   "low": 850.1,
+   "high": 851.6,
+   "runs": [
+    851.6,
+    850.1,
+    851.6
+   ]
+  },
+  "load_mean_mib": {
+   "median": 820.9,
+   "low": 819.9,
+   "high": 822.4,
+   "runs": [
+    820.9,
+    819.9,
+    822.4
+   ]
+  },
+  "load_cpu": {
+   "median": 71.6,
+   "low": 69.5,
+   "high": 72.2,
+   "runs": [
+    71.6,
+    72.2,
+    69.5
+   ]
+  },
+  "late_mib": {
+   "median": 850.4,
+   "low": 848.8,
+   "high": 850.7,
+   "runs": [
+    850.4,
+    848.8,
+    850.7
+   ]
+  },
+  "taken": {
+   "median": 100003,
+   "low": 100003,
+   "high": 100003,
+   "runs": [
+    100003,
+    100003,
+    100003
+   ]
+  },
+  "failed": {
+   "median": 0,
+   "low": 0,
+   "high": 0,
+   "runs": [
+    0,
+    0,
+    0
+   ]
+  },
+  "send_s": {
+   "median": 655.53,
+   "low": 644.67,
+   "high": 682.65,
+   "runs": [
+    655.53,
+    644.67,
+    682.65
+   ]
+  },
+  "rate": {
+   "median": 153.0,
+   "low": 146.0,
+   "high": 155.0,
+   "runs": [
+    153.0,
+    155.0,
+    146.0
+   ]
+  },
+  "stored": {
+   "median": 98451,
+   "low": 98451,
+   "high": 98451,
+   "runs": [
+    98451,
+    98451,
+    98451
+   ]
+  },
+  "disk": {
+   "median": 797007320,
+   "low": 796455048,
+   "high": 797105384,
+   "runs": [
+    797007320,
+    797105384,
+    796455048
+   ]
+  },
+  "per_span": {
+   "median": 8095,
+   "low": 8090,
+   "high": 8096,
+   "runs": [
+    8095,
+    8096,
+    8090
+   ]
+  },
+  "disk_alloc": {
+   "median": 797011968,
+   "low": 796463104,
+   "high": 797110272,
+   "runs": [
+    797011968,
+    797110272,
+    796463104
+   ]
+  },
+  "per_span_alloc": {
+   "median": 8096,
+   "low": 8090,
+   "high": 8097,
+   "runs": [
+    8096,
+    8097,
+    8090
+   ]
+  },
+  "samples_idle": {
+   "median": 30,
+   "low": 30,
+   "high": 30,
+   "runs": [
+    30,
+    30,
+    30
+   ]
+  },
+  "samples_load": {
+   "median": 424,
+   "low": 420,
+   "high": 453,
+   "runs": [
+    424,
+    420,
+    453
+   ]
+  }
+ },
+ "phoenix-pg": {
+  "ready_s": {
+   "median": 18.3,
+   "low": 18.3,
+   "high": 18.3,
+   "runs": [
+    18.3
+   ]
+  },
+  "idle_mib": {
+   "median": 525.5,
+   "low": 525.5,
+   "high": 525.5,
+   "runs": [
+    525.5
+   ]
+  },
+  "idle_cpu": {
+   "median": 0.6,
+   "low": 0.6,
+   "high": 0.6,
+   "runs": [
+    0.6
+   ]
+  },
+  "load_peak_mib": {
+   "median": 1040.7,
+   "low": 1040.7,
+   "high": 1040.7,
+   "runs": [
+    1040.7
+   ]
+  },
+  "load_mean_mib": {
+   "median": 958.3,
+   "low": 958.3,
+   "high": 958.3,
+   "runs": [
+    958.3
+   ]
+  },
+  "load_cpu": {
+   "median": 89.4,
+   "low": 89.4,
+   "high": 89.4,
+   "runs": [
+    89.4
+   ]
+  },
+  "late_mib": {
+   "median": 1009.5,
+   "low": 1009.5,
+   "high": 1009.5,
+   "runs": [
+    1009.5
+   ]
+  },
+  "taken": {
+   "median": 100003,
+   "low": 100003,
+   "high": 100003,
+   "runs": [
+    100003
+   ]
+  },
+  "failed": {
+   "median": 0,
+   "low": 0,
+   "high": 0,
+   "runs": [
+    0
+   ]
+  },
+  "send_s": {
+   "median": 562.35,
+   "low": 562.35,
+   "high": 562.35,
+   "runs": [
+    562.35
+   ]
+  },
+  "rate": {
+   "median": 178.0,
+   "low": 178.0,
+   "high": 178.0,
+   "runs": [
+    178.0
+   ]
+  },
+  "stored": {
+   "median": 98451,
+   "low": 98451,
+   "high": 98451,
+   "runs": [
+    98451
+   ]
+  },
+  "disk": {
+   "median": 953697107,
+   "low": 953697107,
+   "high": 953697107,
+   "runs": [
+    953697107
+   ]
+  },
+  "per_span": {
+   "median": 9687,
+   "low": 9687,
+   "high": 9687,
+   "runs": [
+    9687
+   ]
+  },
+  "disk_alloc": {
+   "median": 953896960,
+   "low": 953896960,
+   "high": 953896960,
+   "runs": [
+    953896960
+   ]
+  },
+  "per_span_alloc": {
+   "median": 9689,
+   "low": 9689,
+   "high": 9689,
+   "runs": [
+    9689
+   ]
+  },
+  "samples_idle": {
+   "median": 20,
+   "low": 20,
+   "high": 20,
+   "runs": [
+    20
+   ]
+  },
+  "samples_load": {
+   "median": 244,
+   "low": 244,
+   "high": 244,
+   "runs": [
+    244
+   ]
+  }
+ },
+ "tempo": {
+  "ready_s": {
+   "median": 0.8,
+   "low": 0.8,
+   "high": 0.8,
+   "runs": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  },
+  "idle_mib": {
+   "median": 377.9,
+   "low": 375.3,
+   "high": 396.1,
+   "runs": [
+    396.1,
+    377.9,
+    375.3
+   ]
+  },
+  "idle_cpu": {
+   "median": 1.3,
+   "low": 1.2,
+   "high": 1.4,
+   "runs": [
+    1.4,
+    1.2,
+    1.3
+   ]
+  },
+  "load_peak_mib": {
+   "median": 603.1,
+   "low": 601.6,
+   "high": 637.9,
+   "runs": [
+    601.6,
+    603.1,
+    637.9
+   ]
+  },
+  "load_mean_mib": {
+   "median": 494.4,
+   "low": 492.3,
+   "high": 494.8,
+   "runs": [
+    494.8,
+    492.3,
+    494.4
+   ]
+  },
+  "load_cpu": {
+   "median": 6.4,
+   "low": 5.8,
+   "high": 6.6,
+   "runs": [
+    6.4,
+    6.6,
+    5.8
+   ]
+  },
+  "late_mib": {
+   "median": 384.7,
+   "low": 379.6,
+   "high": 390.9,
+   "runs": [
+    390.9,
+    384.7,
+    379.6
+   ]
+  },
+  "taken": {
+   "median": 100003,
+   "low": 100003,
+   "high": 100003,
+   "runs": [
+    100003,
+    100003,
+    100003
+   ]
+  },
+  "failed": {
+   "median": 0,
+   "low": 0,
+   "high": 0,
+   "runs": [
+    0,
+    0,
+    0
+   ]
+  },
+  "send_s": {
+   "median": 199.96,
+   "low": 199.96,
+   "high": 199.96,
+   "runs": [
+    199.96,
+    199.96,
+    199.96
+   ]
+  },
+  "rate": {
+   "median": 500.0,
+   "low": 500.0,
+   "high": 500.0,
+   "runs": [
+    500.0,
+    500.0,
+    500.0
+   ]
+  },
+  "stored": {
+   "median": 100003,
+   "low": 100003,
+   "high": 100003,
+   "runs": [
+    100003,
+    100003,
+    100003
+   ]
+  },
+  "disk": {
+   "median": 28952151,
+   "low": 28952014,
+   "high": 28954965,
+   "runs": [
+    28954965,
+    28952151,
+    28952014
+   ]
+  },
+  "per_span": {
+   "median": 290,
+   "low": 290,
+   "high": 290,
+   "runs": [
+    290,
+    290,
+    290
+   ]
+  },
+  "disk_alloc": {
+   "median": 29057024,
+   "low": 29057024,
+   "high": 29057024,
+   "runs": [
+    29057024,
+    29057024,
+    29057024
+   ]
+  },
+  "per_span_alloc": {
+   "median": 291,
+   "low": 291,
+   "high": 291,
+   "runs": [
+    291,
+    291,
+    291
+   ]
+  },
+  "tempo_idle_mib": {
+   "median": 30.8,
+   "low": 30.4,
+   "high": 30.8,
+   "runs": [
+    30.4,
+    30.8,
+    30.8
+   ]
+  },
+  "tempo_load_peak_mib": {
+   "median": 289.2,
+   "low": 283.9,
+   "high": 304.8,
+   "runs": [
+    289.2,
+    283.9,
+    304.8
+   ]
+  },
+  "tempo_load_mean_mib": {
+   "median": 176.9,
+   "low": 173.5,
+   "high": 180.7,
+   "runs": [
+    176.9,
+    173.5,
+    180.7
+   ]
+  },
+  "tempo_late_mib": {
+   "median": 77.1,
+   "low": 76.9,
+   "high": 77.2,
+   "runs": [
+    76.9,
+    77.2,
+    77.1
+   ]
+  },
+  "samples_idle": {
+   "median": 20,
+   "low": 20,
+   "high": 20,
+   "runs": [
+    20,
+    20,
+    20
+   ]
+  },
+  "samples_load": {
+   "median": 86,
+   "low": 86,
+   "high": 86,
+   "runs": [
+    86,
+    86,
+    86
+   ]
+  }
+ },
+ "tempo-full": {
+  "ready_s": {
+   "median": 0.8,
+   "low": 0.8,
+   "high": 0.8,
+   "runs": [
+    0.8
+   ]
+  },
+  "idle_mib": {
+   "median": 356.7,
+   "low": 356.7,
+   "high": 356.7,
+   "runs": [
+    356.7
+   ]
+  },
+  "idle_cpu": {
+   "median": 1.4,
+   "low": 1.4,
+   "high": 1.4,
+   "runs": [
+    1.4
+   ]
+  },
+  "load_peak_mib": {
+   "median": 1483.3,
+   "low": 1483.3,
+   "high": 1483.3,
+   "runs": [
+    1483.3
+   ]
+  },
+  "load_mean_mib": {
+   "median": 1010.3,
+   "low": 1010.3,
+   "high": 1010.3,
+   "runs": [
+    1010.3
+   ]
+  },
+  "load_cpu": {
+   "median": 9.0,
+   "low": 9.0,
+   "high": 9.0,
+   "runs": [
+    9.0
+   ]
+  },
+  "late_mib": {
+   "median": 443.2,
+   "low": 443.2,
+   "high": 443.2,
+   "runs": [
+    443.2
+   ]
+  },
+  "taken": {
+   "median": 100003,
+   "low": 100003,
+   "high": 100003,
+   "runs": [
+    100003
+   ]
+  },
+  "failed": {
+   "median": 0,
+   "low": 0,
+   "high": 0,
+   "runs": [
+    0
+   ]
+  },
+  "send_s": {
+   "median": 199.96,
+   "low": 199.96,
+   "high": 199.96,
+   "runs": [
+    199.96
+   ]
+  },
+  "rate": {
+   "median": 500.0,
+   "low": 500.0,
+   "high": 500.0,
+   "runs": [
+    500.0
+   ]
+  },
+  "stored": {
+   "median": 100003,
+   "low": 100003,
+   "high": 100003,
+   "runs": [
+    100003
+   ]
+  },
+  "disk": {
+   "median": 62277871,
+   "low": 62277871,
+   "high": 62277871,
+   "runs": [
+    62277871
+   ]
+  },
+  "per_span": {
+   "median": 623,
+   "low": 623,
+   "high": 623,
+   "runs": [
+    623
+   ]
+  },
+  "disk_alloc": {
+   "median": 62369792,
+   "low": 62369792,
+   "high": 62369792,
+   "runs": [
+    62369792
+   ]
+  },
+  "per_span_alloc": {
+   "median": 624,
+   "low": 624,
+   "high": 624,
+   "runs": [
+    624
+   ]
+  },
+  "tempo_idle_mib": {
+   "median": 30.2,
+   "low": 30.2,
+   "high": 30.2,
+   "runs": [
+    30.2
+   ]
+  },
+  "tempo_load_peak_mib": {
+   "median": 1178.6,
+   "low": 1178.6,
+   "high": 1178.6,
+   "runs": [
+    1178.6
+   ]
+  },
+  "tempo_load_mean_mib": {
+   "median": 704.7,
+   "low": 704.7,
+   "high": 704.7,
+   "runs": [
+    704.7
+   ]
+  },
+  "tempo_late_mib": {
+   "median": 135.1,
+   "low": 135.1,
+   "high": 135.1,
+   "runs": [
+    135.1
+   ]
+  },
+  "samples_idle": {
+   "median": 20,
+   "low": 20,
+   "high": 20,
+   "runs": [
+    20
+   ]
+  },
+  "samples_load": {
+   "median": 86,
+   "low": 86,
+   "high": 86,
+   "runs": [
+    86
+   ]
+  }
+ }
+}

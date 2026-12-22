@@ -1,0 +1,49 @@
+{
+  "source": "opencode",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": false,
+    "cache_read": true,
+    "cache_write": true,
+    "reasoning": false,
+    "cost": true,
+    "conversation_id": false,
+    "tools": true,
+    "failed_calls": true,
+    "tokens": true
+  },
+  "records": {
+    "spans": 34,
+    "log_records": 11,
+    "metric_points": 0,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": null,
+      "traces": 2,
+      "llm_calls": 11,
+      "failed_llm_calls": 0,
+      "tool_calls": 9,
+      "failed_tool_calls": 0,
+      "agent_runs": 3,
+      "tokens": {
+        "input": 33063,
+        "output": 670,
+        "cache_read": 24982,
+        "cache_write": 7869,
+        "reasoning": null
+      },
+      "cost_usd": 0.04768935,
+      "models": [
+        "claude-sonnet-4-5"
+      ],
+      "unique_messages": null,
+      "message_sends": null
+    }
+  ],
+  "notes": [
+    "OpenCode v2 native OTel: OTLP/HTTP JSON only (the .json files are the wire form; .pb is for comparison). No metrics.",
+    "Model steps SessionStep.attempt carry gen_ai.usage.* (input INCLUDES cache, assumed) and opencode.usage.cost_usd. Session id key, tool span names, sub-agent linkage and log bodies are UNVERIFIED (opencode.session.id here, which is why conversation_id is null in expected)."
+  ]
+}

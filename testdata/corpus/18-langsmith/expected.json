@@ -1,0 +1,50 @@
+{
+  "source": "langsmith-langgraph",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": true,
+    "cache_read": true,
+    "cache_write": true,
+    "reasoning": false,
+    "cost": false,
+    "conversation_id": true,
+    "tools": true,
+    "failed_calls": true,
+    "tokens": true
+  },
+  "records": {
+    "spans": 11,
+    "log_records": 0,
+    "metric_points": 0,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": "3eef4923-dda8-4984-b335-240ec654f655",
+      "traces": 1,
+      "llm_calls": 3,
+      "failed_llm_calls": 0,
+      "tool_calls": 2,
+      "failed_tool_calls": 0,
+      "agent_runs": 1,
+      "tokens": {
+        "input": 2417,
+        "output": 111,
+        "cache_read": 0,
+        "cache_write": 1082,
+        "reasoning": null
+      },
+      "cost_usd": null,
+      "models": [
+        "claude-sonnet-4-5"
+      ],
+      "unique_messages": 7,
+      "message_sends": 12
+    }
+  ],
+  "notes": [
+    "LangGraph through the LangSmith SDK OTel exporter (LANGSMITH_OTEL_ENABLED=true): span per run, langsmith.span.kind = run_type, graph nodes agent / tools as chain spans.",
+    "Cache tokens only inside gen_ai.usage.input_token_details as Python str(dict) text with single quotes, not JSON.",
+    "langsmith.trace.session_id / session_name are the LangSmith PROJECT; the chat thread is langsmith.metadata.thread_id. Content as whole-run JSON in gen_ai.prompt / gen_ai.completion."
+  ]
+}

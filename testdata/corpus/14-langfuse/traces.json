@@ -1,0 +1,1166 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "help-desk"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          },
+          {
+            "key": "langfuse.environment",
+            "value": {
+              "stringValue": "production"
+            }
+          },
+          {
+            "key": "langfuse.release",
+            "value": {
+              "stringValue": "v1.4.2"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "langfuse-sdk",
+            "version": "5.3.0"
+          },
+          "spans": [
+            {
+              "traceId": "a190eade4907d3c44c48febb329e027d",
+              "spanId": "9719ef3f6beaf21f",
+              "parentSpanId": "83c19cdabb50d387",
+              "flags": 257,
+              "name": "chat-completion",
+              "kind": 1,
+              "startTimeUnixNano": "1796234400000000000",
+              "endTimeUnixNano": "1796234401012000000",
+              "attributes": [
+                {
+                  "key": "langfuse.observation.type",
+                  "value": {
+                    "stringValue": "generation"
+                  }
+                },
+                {
+                  "key": "langfuse.environment",
+                  "value": {
+                    "stringValue": "production"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "570fd00c-e5dc-4385-8b5a-2292dfa7d29e"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_G00Xr7kG"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.name",
+                  "value": {
+                    "stringValue": "support-chat"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "beta"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "langfuse.trace.metadata.tenant",
+                  "value": {
+                    "stringValue": "\"acme\""
+                  }
+                },
+                {
+                  "key": "langfuse.version",
+                  "value": {
+                    "stringValue": "agent-v3"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.model.name",
+                  "value": {
+                    "stringValue": "gpt-4.1-mini"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.model.parameters",
+                  "value": {
+                    "stringValue": "{\"temperature\":1.0,\"max_tokens\":1024}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.input",
+                  "value": {
+                    "stringValue": "[{\"role\":\"system\",\"content\":\"You are help-desk, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Input some query system answer as it server return however first private new build user and city that window what to that.\\n\"},{\"role\":\"user\",\"content\":\"I need to check our release notes before Friday. Where do I start? From your, without as when, so this system start also retry.\"}]"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.output",
+                  "value": {
+                    "stringValue": "{\"role\":\"assistant\",\"content\":\"Make they you customer document from a make from just remote not, number instead because next ensure message.\"}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.usage_details",
+                  "value": {
+                    "stringValue": "{\"input\":90,\"output\":28,\"total\":118}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.cost_details",
+                  "value": {
+                    "stringValue": "{\"total\":0.0000575}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.completion_start_time",
+                  "value": {
+                    "stringValue": "\"2026-12-02T18:00:00.732000Z\""
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "a190eade4907d3c44c48febb329e027d",
+              "spanId": "83c19cdabb50d387",
+              "flags": 257,
+              "name": "help-desk",
+              "kind": 1,
+              "startTimeUnixNano": "1796234400000000000",
+              "endTimeUnixNano": "1796234401034000000",
+              "attributes": [
+                {
+                  "key": "langfuse.observation.type",
+                  "value": {
+                    "stringValue": "span"
+                  }
+                },
+                {
+                  "key": "langfuse.environment",
+                  "value": {
+                    "stringValue": "production"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "570fd00c-e5dc-4385-8b5a-2292dfa7d29e"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_G00Xr7kG"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.name",
+                  "value": {
+                    "stringValue": "support-chat"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "beta"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "langfuse.trace.metadata.tenant",
+                  "value": {
+                    "stringValue": "\"acme\""
+                  }
+                },
+                {
+                  "key": "langfuse.version",
+                  "value": {
+                    "stringValue": "agent-v3"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.input",
+                  "value": {
+                    "stringValue": "{\"question\":\"I need to check our release notes before Friday. Where do I start? From your, without as when, so this system start also retry.\"}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.output",
+                  "value": {
+                    "stringValue": "Make they you customer document from a make from just remote not, number instead because next ensure message."
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "7d83947a8c59e7f23ab3962f2b6fcc28",
+              "spanId": "2bd9099a95cfef21",
+              "parentSpanId": "1d18d75597d24f1c",
+              "flags": 257,
+              "name": "chat-completion",
+              "kind": 1,
+              "startTimeUnixNano": "1796234433881000000",
+              "endTimeUnixNano": "1796234434481000000",
+              "attributes": [
+                {
+                  "key": "langfuse.observation.type",
+                  "value": {
+                    "stringValue": "generation"
+                  }
+                },
+                {
+                  "key": "langfuse.environment",
+                  "value": {
+                    "stringValue": "production"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "570fd00c-e5dc-4385-8b5a-2292dfa7d29e"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_G00Xr7kG"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.name",
+                  "value": {
+                    "stringValue": "support-chat"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "beta"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "langfuse.trace.metadata.tenant",
+                  "value": {
+                    "stringValue": "\"acme\""
+                  }
+                },
+                {
+                  "key": "langfuse.version",
+                  "value": {
+                    "stringValue": "agent-v3"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.model.name",
+                  "value": {
+                    "stringValue": "gpt-4.1-mini"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.model.parameters",
+                  "value": {
+                    "stringValue": "{\"temperature\":0.7,\"max_tokens\":32000}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.input",
+                  "value": {
+                    "stringValue": "[{\"role\":\"system\",\"content\":\"You are help-desk, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Input some query system answer as it server return however first private new build user and city that window what to that.\\n\"},{\"role\":\"user\",\"content\":\"I need to check our release notes before Friday. Where do I start? From your, without as when, so this system start also retry.\"},{\"role\":\"assistant\",\"content\":\"Make they you customer document from a make from just remote not, number instead because next ensure message.\"},{\"role\":\"user\",\"content\":\"That did not work, I still see the same error.\"}]"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.output",
+                  "value": {
+                    "stringValue": "{\"role\":\"assistant\",\"content\":\"And cache of model how again city be with and type which a use the as.\"}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.usage_details",
+                  "value": {
+                    "stringValue": "{\"input\":138,\"output\":18,\"total\":156}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.cost_details",
+                  "value": {
+                    "stringValue": "{\"total\":0.000057}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.completion_start_time",
+                  "value": {
+                    "stringValue": "\"2026-12-02T18:00:34.175000Z\""
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "7d83947a8c59e7f23ab3962f2b6fcc28",
+              "spanId": "1d18d75597d24f1c",
+              "flags": 257,
+              "name": "help-desk",
+              "kind": 1,
+              "startTimeUnixNano": "1796234433881000000",
+              "endTimeUnixNano": "1796234434486000000",
+              "attributes": [
+                {
+                  "key": "langfuse.observation.type",
+                  "value": {
+                    "stringValue": "span"
+                  }
+                },
+                {
+                  "key": "langfuse.environment",
+                  "value": {
+                    "stringValue": "production"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "570fd00c-e5dc-4385-8b5a-2292dfa7d29e"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_G00Xr7kG"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.name",
+                  "value": {
+                    "stringValue": "support-chat"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "beta"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "langfuse.trace.metadata.tenant",
+                  "value": {
+                    "stringValue": "\"acme\""
+                  }
+                },
+                {
+                  "key": "langfuse.version",
+                  "value": {
+                    "stringValue": "agent-v3"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.input",
+                  "value": {
+                    "stringValue": "{\"question\":\"I need to check our release notes before Friday. Where do I start? From your, without as when, so this system start also retry.\"}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.output",
+                  "value": {
+                    "stringValue": "And cache of model how again city be with and type which a use the as."
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "25205f7a8d071e684b5e3aa0554ea019",
+              "spanId": "3e458ebadfa295f7",
+              "parentSpanId": "e0d340d4bc439831",
+              "flags": 257,
+              "name": "chat-completion",
+              "kind": 1,
+              "startTimeUnixNano": "1796234470207000000",
+              "endTimeUnixNano": "1796234471379000000",
+              "attributes": [
+                {
+                  "key": "langfuse.observation.type",
+                  "value": {
+                    "stringValue": "generation"
+                  }
+                },
+                {
+                  "key": "langfuse.environment",
+                  "value": {
+                    "stringValue": "production"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "570fd00c-e5dc-4385-8b5a-2292dfa7d29e"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_G00Xr7kG"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.name",
+                  "value": {
+                    "stringValue": "support-chat"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "beta"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "langfuse.trace.metadata.tenant",
+                  "value": {
+                    "stringValue": "\"acme\""
+                  }
+                },
+                {
+                  "key": "langfuse.version",
+                  "value": {
+                    "stringValue": "agent-v3"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.model.name",
+                  "value": {
+                    "stringValue": "gpt-4.1-mini"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.model.parameters",
+                  "value": {
+                    "stringValue": "{\"temperature\":0.0,\"max_tokens\":4096}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.input",
+                  "value": {
+                    "stringValue": "[{\"role\":\"system\",\"content\":\"You are help-desk, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Input some query system answer as it server return however first private new build user and city that window what to that.\\n\"},{\"role\":\"user\",\"content\":\"I need to check our release notes before Friday. Where do I start? From your, without as when, so this system start also retry.\"},{\"role\":\"assistant\",\"content\":\"Make they you customer document from a make from just remote not, number instead because next ensure message.\"},{\"role\":\"user\",\"content\":\"That did not work, I still see the same error.\"},{\"role\":\"assistant\",\"content\":\"And cache of model how again city be with and type which a use the as.\"},{\"role\":\"user\",\"content\":\"What about the search index?\"}]"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.output",
+                  "value": {
+                    "stringValue": "{\"role\":\"assistant\",\"content\":\"It by delete will output we as is against add output we great, the as version. Of agent while in section you and tool what of each client you we the service section of. Tool step field around will and start and. Input be, that limit if version model will.\"}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.usage_details",
+                  "value": {
+                    "stringValue": "{\"input\":171,\"output\":64,\"total\":235}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.cost_details",
+                  "value": {
+                    "stringValue": "{\"total\":0.00012275}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.completion_start_time",
+                  "value": {
+                    "stringValue": "\"2026-12-02T18:01:10.547000Z\""
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "25205f7a8d071e684b5e3aa0554ea019",
+              "spanId": "e0d340d4bc439831",
+              "flags": 257,
+              "name": "help-desk",
+              "kind": 1,
+              "startTimeUnixNano": "1796234470207000000",
+              "endTimeUnixNano": "1796234471380000000",
+              "attributes": [
+                {
+                  "key": "langfuse.observation.type",
+                  "value": {
+                    "stringValue": "span"
+                  }
+                },
+                {
+                  "key": "langfuse.environment",
+                  "value": {
+                    "stringValue": "production"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "570fd00c-e5dc-4385-8b5a-2292dfa7d29e"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_G00Xr7kG"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.name",
+                  "value": {
+                    "stringValue": "support-chat"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "beta"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "langfuse.trace.metadata.tenant",
+                  "value": {
+                    "stringValue": "\"acme\""
+                  }
+                },
+                {
+                  "key": "langfuse.version",
+                  "value": {
+                    "stringValue": "agent-v3"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.input",
+                  "value": {
+                    "stringValue": "{\"question\":\"I need to check our release notes before Friday. Where do I start? From your, without as when, so this system start also retry.\"}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.output",
+                  "value": {
+                    "stringValue": "It by delete will output we as is against add output we great, the as version. Of agent while in section you and tool what of each client you we the service section of. Tool step field around will and start and. Input be, that limit if version model will."
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "e8a8a876761ca1011a114869e6119fc0",
+              "spanId": "c1926e4b833f589d",
+              "parentSpanId": "7b5e68b2a3025c57",
+              "flags": 257,
+              "name": "chat-completion",
+              "kind": 1,
+              "startTimeUnixNano": "1796234518915000000",
+              "endTimeUnixNano": "1796234520191000000",
+              "attributes": [
+                {
+                  "key": "langfuse.observation.type",
+                  "value": {
+                    "stringValue": "generation"
+                  }
+                },
+                {
+                  "key": "langfuse.environment",
+                  "value": {
+                    "stringValue": "production"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "570fd00c-e5dc-4385-8b5a-2292dfa7d29e"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_G00Xr7kG"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.name",
+                  "value": {
+                    "stringValue": "support-chat"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "beta"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "langfuse.trace.metadata.tenant",
+                  "value": {
+                    "stringValue": "\"acme\""
+                  }
+                },
+                {
+                  "key": "langfuse.version",
+                  "value": {
+                    "stringValue": "agent-v3"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.model.name",
+                  "value": {
+                    "stringValue": "gpt-4.1-mini"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.model.parameters",
+                  "value": {
+                    "stringValue": "{\"temperature\":0.7,\"max_tokens\":4096}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.input",
+                  "value": {
+                    "stringValue": "[{\"role\":\"system\",\"content\":\"You are help-desk, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Input some query system answer as it server return however first private new build user and city that window what to that.\\n\"},{\"role\":\"user\",\"content\":\"I need to check our release notes before Friday. Where do I start? From your, without as when, so this system start also retry.\"},{\"role\":\"assistant\",\"content\":\"Make they you customer document from a make from just remote not, number instead because next ensure message.\"},{\"role\":\"user\",\"content\":\"That did not work, I still see the same error.\"},{\"role\":\"assistant\",\"content\":\"And cache of model how again city be with and type which a use the as.\"},{\"role\":\"user\",\"content\":\"What about the search index?\"},{\"role\":\"assistant\",\"content\":\"It by delete will output we as is against add output we great, the as version. Of agent while in section you and tool what of each client you we the service section of. Tool step field around will and start and. Input be, that limit if version model will.\"},{\"role\":\"user\",\"content\":\"That did not work, I still see the same error.\"}]"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.output",
+                  "value": {
+                    "stringValue": "{\"role\":\"assistant\",\"content\":\"Against budget is in clear prompt large will, from request new in number early write across be summary same.\"}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.usage_details",
+                  "value": {
+                    "stringValue": "{\"input\":255,\"output\":27,\"total\":282}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.cost_details",
+                  "value": {
+                    "stringValue": "{\"total\":0.0000975}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.completion_start_time",
+                  "value": {
+                    "stringValue": "\"2026-12-02T18:01:59.623000Z\""
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "e8a8a876761ca1011a114869e6119fc0",
+              "spanId": "7b5e68b2a3025c57",
+              "flags": 257,
+              "name": "help-desk",
+              "kind": 1,
+              "startTimeUnixNano": "1796234518915000000",
+              "endTimeUnixNano": "1796234520213000000",
+              "attributes": [
+                {
+                  "key": "langfuse.observation.type",
+                  "value": {
+                    "stringValue": "span"
+                  }
+                },
+                {
+                  "key": "langfuse.environment",
+                  "value": {
+                    "stringValue": "production"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "570fd00c-e5dc-4385-8b5a-2292dfa7d29e"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_G00Xr7kG"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.name",
+                  "value": {
+                    "stringValue": "support-chat"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "beta"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "langfuse.trace.metadata.tenant",
+                  "value": {
+                    "stringValue": "\"acme\""
+                  }
+                },
+                {
+                  "key": "langfuse.version",
+                  "value": {
+                    "stringValue": "agent-v3"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.input",
+                  "value": {
+                    "stringValue": "{\"question\":\"I need to check our release notes before Friday. Where do I start? From your, without as when, so this system start also retry.\"}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.output",
+                  "value": {
+                    "stringValue": "Against budget is in clear prompt large will, from request new in number early write across be summary same."
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "6581c13be696c93b646ee22146552cae",
+              "spanId": "affab79466ff482d",
+              "parentSpanId": "f5e651bbe2cf3a48",
+              "flags": 257,
+              "name": "chat-completion",
+              "kind": 1,
+              "startTimeUnixNano": "1796234539429000000",
+              "endTimeUnixNano": "1796234539935000000",
+              "attributes": [
+                {
+                  "key": "langfuse.observation.type",
+                  "value": {
+                    "stringValue": "generation"
+                  }
+                },
+                {
+                  "key": "langfuse.environment",
+                  "value": {
+                    "stringValue": "production"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "570fd00c-e5dc-4385-8b5a-2292dfa7d29e"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_G00Xr7kG"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.name",
+                  "value": {
+                    "stringValue": "support-chat"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "beta"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "langfuse.trace.metadata.tenant",
+                  "value": {
+                    "stringValue": "\"acme\""
+                  }
+                },
+                {
+                  "key": "langfuse.version",
+                  "value": {
+                    "stringValue": "agent-v3"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.model.name",
+                  "value": {
+                    "stringValue": "gpt-4.1-mini"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.model.parameters",
+                  "value": {
+                    "stringValue": "{\"temperature\":1.0,\"max_tokens\":32000}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.input",
+                  "value": {
+                    "stringValue": "[{\"role\":\"system\",\"content\":\"You are help-desk, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Input some query system answer as it server return however first private new build user and city that window what to that.\\n\"},{\"role\":\"user\",\"content\":\"I need to check our release notes before Friday. Where do I start? From your, without as when, so this system start also retry.\"},{\"role\":\"assistant\",\"content\":\"Make they you customer document from a make from just remote not, number instead because next ensure message.\"},{\"role\":\"user\",\"content\":\"That did not work, I still see the same error.\"},{\"role\":\"assistant\",\"content\":\"And cache of model how again city be with and type which a use the as.\"},{\"role\":\"user\",\"content\":\"What about the search index?\"},{\"role\":\"assistant\",\"content\":\"It by delete will output we as is against add output we great, the as version. Of agent while in section you and tool what of each client you we the service section of. Tool step field around will and start and. Input be, that limit if version model will.\"},{\"role\":\"user\",\"content\":\"That did not work, I still see the same error.\"},{\"role\":\"assistant\",\"content\":\"Against budget is in clear prompt large will, from request new in number early write across be summary same.\"},{\"role\":\"user\",\"content\":\"That did not work, I still see the same error.\"}]"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.output",
+                  "value": {
+                    "stringValue": "{\"role\":\"assistant\",\"content\":\"Just region to your each these, the and by of the a when what close of.\"}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.usage_details",
+                  "value": {
+                    "stringValue": "{\"input\":302,\"output\":18,\"total\":320}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.cost_details",
+                  "value": {
+                    "stringValue": "{\"total\":0.000098}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.completion_start_time",
+                  "value": {
+                    "stringValue": "\"2026-12-02T18:02:19.772000Z\""
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "6581c13be696c93b646ee22146552cae",
+              "spanId": "f5e651bbe2cf3a48",
+              "flags": 257,
+              "name": "help-desk",
+              "kind": 1,
+              "startTimeUnixNano": "1796234539429000000",
+              "endTimeUnixNano": "1796234539940000000",
+              "attributes": [
+                {
+                  "key": "langfuse.observation.type",
+                  "value": {
+                    "stringValue": "span"
+                  }
+                },
+                {
+                  "key": "langfuse.environment",
+                  "value": {
+                    "stringValue": "production"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "570fd00c-e5dc-4385-8b5a-2292dfa7d29e"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_G00Xr7kG"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.name",
+                  "value": {
+                    "stringValue": "support-chat"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "beta"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "langfuse.trace.metadata.tenant",
+                  "value": {
+                    "stringValue": "\"acme\""
+                  }
+                },
+                {
+                  "key": "langfuse.version",
+                  "value": {
+                    "stringValue": "agent-v3"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.input",
+                  "value": {
+                    "stringValue": "{\"question\":\"I need to check our release notes before Friday. Where do I start? From your, without as when, so this system start also retry.\"}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.output",
+                  "value": {
+                    "stringValue": "Just region to your each these, the and by of the a when what close of."
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "934b85048de20dc6ca6902910d930e66",
+              "spanId": "55c6a2209aaaa4d4",
+              "parentSpanId": "9d864070a7099004",
+              "flags": 257,
+              "name": "chat-completion",
+              "kind": 1,
+              "startTimeUnixNano": "1796234558640000000",
+              "endTimeUnixNano": "1796234559784000000",
+              "attributes": [
+                {
+                  "key": "langfuse.observation.type",
+                  "value": {
+                    "stringValue": "generation"
+                  }
+                },
+                {
+                  "key": "langfuse.environment",
+                  "value": {
+                    "stringValue": "production"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "570fd00c-e5dc-4385-8b5a-2292dfa7d29e"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_G00Xr7kG"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.name",
+                  "value": {
+                    "stringValue": "support-chat"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "beta"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "langfuse.trace.metadata.tenant",
+                  "value": {
+                    "stringValue": "\"acme\""
+                  }
+                },
+                {
+                  "key": "langfuse.version",
+                  "value": {
+                    "stringValue": "agent-v3"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.model.name",
+                  "value": {
+                    "stringValue": "gpt-4.1-mini"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.model.parameters",
+                  "value": {
+                    "stringValue": "{\"temperature\":1.0,\"max_tokens\":32000}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.input",
+                  "value": {
+                    "stringValue": "[{\"role\":\"system\",\"content\":\"You are help-desk, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Input some query system answer as it server return however first private new build user and city that window what to that.\\n\"},{\"role\":\"user\",\"content\":\"I need to check our release notes before Friday. Where do I start? From your, without as when, so this system start also retry.\"},{\"role\":\"assistant\",\"content\":\"Make they you customer document from a make from just remote not, number instead because next ensure message.\"},{\"role\":\"user\",\"content\":\"That did not work, I still see the same error.\"},{\"role\":\"assistant\",\"content\":\"And cache of model how again city be with and type which a use the as.\"},{\"role\":\"user\",\"content\":\"What about the search index?\"},{\"role\":\"assistant\",\"content\":\"It by delete will output we as is against add output we great, the as version. Of agent while in section you and tool what of each client you we the service section of. Tool step field around will and start and. Input be, that limit if version model will.\"},{\"role\":\"user\",\"content\":\"That did not work, I still see the same error.\"},{\"role\":\"assistant\",\"content\":\"Against budget is in clear prompt large will, from request new in number early write across be summary same.\"},{\"role\":\"user\",\"content\":\"That did not work, I still see the same error.\"},{\"role\":\"assistant\",\"content\":\"Just region to your each these, the and by of the a when what close of.\"},{\"role\":\"user\",\"content\":\"That did not work, I still see the same error.\"}]"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.output",
+                  "value": {
+                    "stringValue": "{\"role\":\"assistant\",\"content\":\"They history to, it this, be type also of this, model cluster it one use table would your deploy render? Report message at but they be so to in that in please, each have public check price missing some one same.\"}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.usage_details",
+                  "value": {
+                    "stringValue": "{\"input\":340,\"output\":53,\"total\":393}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.cost_details",
+                  "value": {
+                    "stringValue": "{\"total\":0.00015125}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.completion_start_time",
+                  "value": {
+                    "stringValue": "\"2026-12-02T18:02:38.988000Z\""
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "934b85048de20dc6ca6902910d930e66",
+              "spanId": "9d864070a7099004",
+              "flags": 257,
+              "name": "help-desk",
+              "kind": 1,
+              "startTimeUnixNano": "1796234558640000000",
+              "endTimeUnixNano": "1796234559793000000",
+              "attributes": [
+                {
+                  "key": "langfuse.observation.type",
+                  "value": {
+                    "stringValue": "span"
+                  }
+                },
+                {
+                  "key": "langfuse.environment",
+                  "value": {
+                    "stringValue": "production"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "570fd00c-e5dc-4385-8b5a-2292dfa7d29e"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_G00Xr7kG"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.name",
+                  "value": {
+                    "stringValue": "support-chat"
+                  }
+                },
+                {
+                  "key": "langfuse.trace.tags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "beta"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "langfuse.trace.metadata.tenant",
+                  "value": {
+                    "stringValue": "\"acme\""
+                  }
+                },
+                {
+                  "key": "langfuse.version",
+                  "value": {
+                    "stringValue": "agent-v3"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.input",
+                  "value": {
+                    "stringValue": "{\"question\":\"I need to check our release notes before Friday. Where do I start? From your, without as when, so this system start also retry.\"}"
+                  }
+                },
+                {
+                  "key": "langfuse.observation.output",
+                  "value": {
+                    "stringValue": "They history to, it this, be type also of this, model cluster it one use table would your deploy render? Report message at but they be so to in that in please, each have public check price missing some one same."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

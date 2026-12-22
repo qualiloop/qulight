@@ -1,0 +1,36 @@
+== 2026-12-16T11:47:54 build=before run=1 repeat=100 sent={"requests": 25900, "failed": 0, "bytes": 212915900, "seconds": 141.29, "req_per_s": 183.3} replay_s=142 seal_wait_s=60 spans=65000 store_kib=3768 hwm_kib=19648 err_lines=0
+traces p50 8.8 max 9.3 ms
+sessions p50 2.7 max 3.0 ms
+usage_day_model p50 2.4 max 2.7 ms
+errors p50 7.5 max 8.2 ms
+hwm_after_queries_kib=19648
+== 2026-12-16T11:51:40 build=merge run=1 repeat=100 sent={"requests": 25900, "failed": 0, "bytes": 212915900, "seconds": 140.52, "req_per_s": 184.3} replay_s=141 seal_wait_s=60 spans=65000 store_kib=3772 hwm_kib=19564 err_lines=0
+traces p50 9.0 max 9.4 ms
+sessions p50 2.8 max 3.0 ms
+usage_day_model p50 2.6 max 2.8 ms
+errors p50 7.6 max 8.1 ms
+hwm_after_queries_kib=19564
+== 2026-12-16T11:55:26 build=before run=2 repeat=100 sent={"requests": 25900, "failed": 0, "bytes": 212915900, "seconds": 141.76, "req_per_s": 182.7} replay_s=142 seal_wait_s=60 spans=65000 store_kib=3768 hwm_kib=19640 err_lines=0
+traces p50 9.3 max 9.7 ms
+sessions p50 2.7 max 3.0 ms
+usage_day_model p50 2.6 max 2.7 ms
+errors p50 7.6 max 8.0 ms
+hwm_after_queries_kib=19640
+== 2026-12-16T12:00:20 build=merge run=2 repeat=100 sent={"requests": 25900, "failed": 0, "bytes": 212915900, "seconds": 141.51, "req_per_s": 183.0} replay_s=142 seal_wait_s=60 spans=65000 store_kib=3768 hwm_kib=19780 err_lines=0
+traces p50 8.9 max 9.6 ms
+sessions p50 2.7 max 3.0 ms
+usage_day_model p50 2.5 max 2.8 ms
+errors p50 7.7 max 8.0 ms
+hwm_after_queries_kib=19780
+== 2026-12-16T12:05:16 build=before run=3 repeat=100 sent={"requests": 25900, "failed": 0, "bytes": 212915900, "seconds": 139.88, "req_per_s": 185.2} replay_s=140 seal_wait_s=60 spans=65000 store_kib=3768 hwm_kib=19728 err_lines=0
+traces p50 10.0 max 10.4 ms
+sessions p50 2.7 max 3.0 ms
+usage_day_model p50 2.4 max 2.5 ms
+errors p50 8.2 max 8.5 ms
+hwm_after_queries_kib=19728
+== 2026-12-16T12:09:19 build=merge run=3 repeat=100 sent={"requests": 25900, "failed": 0, "bytes": 212915900, "seconds": 140.49, "req_per_s": 184.4} replay_s=141 seal_wait_s=60 spans=65000 store_kib=3780 hwm_kib=19676 err_lines=0
+traces p50 10.2 max 10.7 ms
+sessions p50 2.8 max 3.2 ms
+usage_day_model p50 2.8 max 3.2 ms
+errors p50 7.9 max 8.5 ms
+hwm_after_queries_kib=19676

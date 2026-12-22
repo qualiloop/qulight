@@ -1,0 +1,17 @@
+{
+  "files_in_context": [],
+  "model_usage": [
+    {
+      "ts": 1796418000000,
+      "model_id": "claude-sonnet-4-5",
+      "model_provider_id": "anthropic",
+      "mode": "act"
+    }
+  ],
+  "environment_history": [],
+  "totals_note": {
+    "tokensIn": 390,
+    "tokensOut": 1149,
+    "cost": 0.07288425
+  }
+}

@@ -1,0 +1,137 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "Apache-2.0"
+authors = ["Qulight Observability contributors"]
+publish = false
+
+[workspace.dependencies]
+qulight-agent = { path = "crates/qulight-agent" }
+qulight-api = { path = "crates/qulight-api", default-features = false }
+qulight-catalog = { path = "crates/qulight-catalog" }
+qulight-corpus = { path = "crates/qulight-corpus", default-features = false }
+qulight-hook = { path = "crates/qulight-hook" }
+qulight-import = { path = "crates/qulight-import" }
+qulight-ingest = { path = "crates/qulight-ingest", default-features = false }
+qulight-normalise = { path = "crates/qulight-normalise" }
+qulight-store = { path = "crates/qulight-store" }
+qulight-s3 = { path = "crates/qulight-s3" }
+qulight-tls = { path = "crates/qulight-tls" }
+qulight-ui = { path = "crates/qulight-ui" }
+qulight-wal = { path = "crates/qulight-wal" }
+base64 = "0.23"
+blake3 = { version = "1", default-features = false, features = ["std"] }
+bytes = "1"
+crc32fast = "1"
+flate2 = "1"
+getrandom = "0.4"
+http = "1"
+http-body = "1"
+http-body-util = "0.1"
+hyper = "1"
+hyper-util = "0.1"
+opentelemetry-proto = { version = "0.33", default-features = false }
+proptest = { version = "1.12", default-features = false, features = ["std"] }
+prost = { version = "0.14", default-features = false, features = ["std", "derive"] }
+regex-lite = "0.1"
+rusqlite = { version = "0.43", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
+tokio = { version = "1", default-features = false }
+toml = { version = "1", default-features = false, features = ["std", "serde", "parse"] }
+zstd = { version = "0.13", default-features = false }
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+missing_docs = "warn"
+unreachable_pub = "warn"
+unused_qualifications = "warn"
+rust_2018_idioms = { level = "warn", priority = -1 }
+future_incompatible = { level = "warn", priority = -1 }
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+cargo = { level = "warn", priority = -1 }
+# Not useful while the workspace is not published to crates.io.
+cargo_common_metadata = "allow"
+multiple_crate_versions = "allow"
+# Restriction lints picked for production code.
+dbg_macro = "warn"
+todo = "warn"
+unimplemented = "warn"
+unwrap_used = "warn"
+expect_used = "warn"
+panic = "warn"
+print_stderr = "warn"
+print_stdout = "warn"
+exit = "warn"
+mem_forget = "warn"
+undocumented_unsafe_blocks = "warn"
+lossy_float_literal = "warn"
+rc_mutex = "warn"
+rest_pat_in_fully_bound_structs = "warn"
+verbose_file_reads = "warn"
+allow_attributes_without_reason = "warn"
+
+[profile.release]
+# Small binary first: the target is under 12 MB. Switch opt-level to 3 per crate
+# or per profile only where a benchmark shows it pays off.
+opt-level = "s"
+lto = "fat"
+codegen-units = 1
+# Unwind, not abort: a panic in one request must not take down the server.
+panic = "unwind"
+strip = "symbols"
+debug = false
+incremental = false
+
+# Debug info is the biggest cost of linking the test binaries on Windows (a PDB per binary).
+# Line tables keep file and line in backtraces and panics; variables are not needed by
+# tests. Dependencies get none.
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
+
+# The corpus generator builds megabytes of payloads in its tests; unoptimised it is
+# about ten times slower. Tests and `cargo run` use this profile.
+[profile.dev.package.qulight-corpus]
+opt-level = 2
+
+# Release build with symbols kept, for profiling and size analysis
+# (cargo bloat, perf). Not for distribution.
+[profile.profiling]
+inherits = "release"
+strip = "none"
+debug = "line-tables-only"
+
+# Local check build: proves the release configuration compiles, fast. Used by the local
+# full suite, never to ship: releases, CI and Docker build [profile.release] above.
+[profile.release-check]
+inherits = "release"
+lto = false
+codegen-units = 16
+incremental = true
+
+# Local full-suite test run: the dev profile with dependencies optimised, and the two crates
+# the slowest tests spend their time in (sealing, zstd dictionary training, crash loops) at
+# opt-level 1. Debug assertions and overflow checks stay on everywhere, as in `cargo test`.
+[profile.test-fast]
+inherits = "dev"
+
+[profile.test-fast.package."*"]
+opt-level = 2
+
+[profile.test-fast.package.qulight-store]
+opt-level = 1
+
+[profile.test-fast.package.qulight-api]
+opt-level = 1

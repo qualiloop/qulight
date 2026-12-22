@@ -1,0 +1,17 @@
+{"timestamp":"2026-12-04T12:00:00.000Z","type":"session_meta","payload":{"id":"5973b6c0-94b8-487b-a530-2aeb6098ae0e","timestamp":"2026-12-04T12:00:00.000Z","cwd":"/work/app","originator":"codex_cli_rs","cli_version":"0.60.0","source":"cli","model_provider":"openai"}}
+{"timestamp":"2026-12-04T12:00:00.000Z","type":"turn_context","payload":{"cwd":"/work/app","approval_policy":"on-request","sandbox_policy":{"mode":"workspace-write"},"model":"gpt-5-codex","effort":"medium","summary":"auto"}}
+{"timestamp":"2026-12-04T12:00:00.000Z","type":"response_item","payload":{"type":"message","role":"user","content":[{"type":"input_text","text":"<environment_context>\n  <cwd>/work/app</cwd>\n</environment_context>"}]}}
+{"timestamp":"2026-12-04T12:00:00.500Z","type":"response_item","payload":{"type":"message","role":"user","content":[{"type":"input_text","text":"fix the failing test"}]}}
+{"timestamp":"2026-12-04T12:00:00.500Z","type":"event_msg","payload":{"type":"user_message","message":"fix the failing test","kind":"plain"}}
+{"timestamp":"2026-12-04T12:00:02.000Z","type":"response_item","payload":{"type":"reasoning","summary":[{"type":"summary_text","text":"Run the tests first."}],"encrypted_content":null}}
+{"timestamp":"2026-12-04T12:00:02.000Z","type":"response_item","payload":{"type":"function_call","name":"shell","arguments":"{\"command\":[\"npm\",\"test\"]}","call_id":"call_1"}}
+{"timestamp":"2026-12-04T12:00:02.000Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"input_tokens":1000,"cached_input_tokens":200,"output_tokens":50,"reasoning_output_tokens":20,"total_tokens":1050},"last_token_usage":{"input_tokens":1000,"cached_input_tokens":200,"output_tokens":50,"reasoning_output_tokens":20,"total_tokens":1050},"model_context_window":272000}}}
+{"timestamp":"2026-12-04T12:00:05.000Z","type":"response_item","payload":{"type":"function_call_output","call_id":"call_1","output":"{\"output\":\"1 failing: parse() off by one\",\"metadata\":{\"exit_code\":1,\"duration_seconds\":2.9}}"}}
+{"timestamp":"2026-12-04T12:00:08.000Z","type":"response_item","payload":{"type":"message","role":"assistant","content":[{"type":"output_text","text":"Fixed the off-by-one in parse()."}]}}
+{"timestamp":"2026-12-04T12:00:08.000Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"input_tokens":2300,"cached_input_tokens":1000,"output_tokens":80,"reasoning_output_tokens":20,"total_tokens":2380},"last_token_usage":{"input_tokens":1300,"cached_input_tokens":800,"output_tokens":30,"reasoning_output_tokens":0,"total_tokens":1330},"model_context_window":272000}}}
+{"timestamp":"2026-12-04T12:00:08.000Z","type":"event_msg","payload":{"type":"token_count","info":null,"rate_limits":{"primary":{"used_percent":4.0}}}}
+{"timestamp":"2026-12-04T12:00:08.100Z","type":"event_msg","payload":{"type":"task_complete","last_agent_message":"Fixed the off-by-one in parse()."}}
+{"timestamp":"2026-12-04T12:00:09.000Z","type":"some_future_line","payload":{"x":1}}
+not json at all
+{"timestamp":"2026-12-04T12:01:00.000Z","type":"event_msg","payload":{"type":"user_message","message":"now run lint","kind":"plain"}}
+{"timestamp":"2026-12-04T12:01:01.000Z","type":"response_item","payload":{"type":"function_call","name":"shell","arguments":"{\"command\":[\"npm\",\"run\",\"lint\"]}","call_id":"call_2"}}

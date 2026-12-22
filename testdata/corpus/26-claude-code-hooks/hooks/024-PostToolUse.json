@@ -1,0 +1,16 @@
+{
+  "session_id": "de31c96f-907b-4bae-82f2-aa026d24529b",
+  "transcript_path": "/home/dev/.claude/projects/-work-app/de31c96f-907b-4bae-82f2-aa026d24529b.jsonl",
+  "cwd": "/work/app",
+  "permission_mode": "default",
+  "hook_event_name": "PostToolUse",
+  "prompt_id": "c2decdcf-5e1e-4554-8acd-869fa3a7d34a",
+  "tool_name": "Grep",
+  "tool_input": {
+    "pattern": "fn parse",
+    "path": "src"
+  },
+  "tool_response": "/work/app/pkg/server/offset_total.md:584:After event in cache you we after number on clear be, from a some so is with to like of receive.\n/work/app/tests/result_offset.ts:712:And of the here this chunk just file string list to that.\n/work/app/src/core/buffer_user.go:384:System update, deploy input memory safe what budget as that file new.\n/work/app/tests/value_offset.go:738:Parse all number release remove a the.\n/work/app/src/core/value_value.md:202:New string and these region need, current run of.\n/work/app/lib/cache_offset.rs:475:Delete agent by small by number we user an it the private weather.\n/work/app/src/core/reader_cache.toml:369:By then this not test latency the and, the test in of a during goal file, status each batch.\n/work/app/src/core/limit_config.md:440:Use default public at an you of call from.\n/work/app/src/core/parse_builder.md:723:Release until each from open remote already you, query of are.\n/work/app/tests/order_request.go:312:But across model and that remote latency if over they the public use and what have address.\n/work/app/src/api/request_user.tsx:523:From to thread branch also system to, query need be, verify if from time.\n/work/app/app/state_count.rs:67:With are be more that there new how message for error, update type summary for the.\n/work/app/src/api/limit_offset.json:164:Around around all, missing not result would cache be goal by this to run this, and a public.\n/work/app/src/core/error_writer.ts:181:So with failed update some not for output an message retry and on.\n/work/app/src/core/client_order.ts:402:Return is would can price so service you of with shipping input if as, the and.\n/work/app/src/core/state_config.py:83:This the of fix create and are to or of the close to an and a some each have the.\n/work/app/src/api/record_total.go:138:Check order as before however new limit error service that into in or each order on, local, for check previous shipping for.\n/work/app/app/cache_record.go:601:A system this public event in other schema.\n/work/app/app/client_reader.rs:787:Data by your that new an default check.",
+  "tool_use_id": "toolu_01W41XG65jE5Jen6N1UXiOkn",
+  "duration_ms": 60
+}

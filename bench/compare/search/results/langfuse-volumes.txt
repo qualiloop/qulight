@@ -1,0 +1,5 @@
+qlc-lf_langfuse_clickhouse_data 12083792
+qlc-lf_langfuse_clickhouse_logs 28592
+qlc-lf_langfuse_minio_data 312
+qlc-lf_langfuse_postgres_data 63868
+qlc-lf_langfuse_redis_data 32

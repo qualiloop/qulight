@@ -1,0 +1,19 @@
+{
+  "conversation_id": "d26d42a8-6aa8-48c5-820a-e80781b5e05a",
+  "generation_id": "10466ad2-b293-4494-8bec-249c36e7c5ed",
+  "model": "claude-sonnet-4-5-thinking",
+  "model_id": "claude-sonnet-4-5",
+  "hook_event_name": "preToolUse",
+  "cursor_version": "3.1.0",
+  "workspace_roots": [
+    "/work/app"
+  ],
+  "user_email": "user_3yEEHlzR@example.com",
+  "transcript_path": "/home/dev/.cursor/projects/work-app/agent-transcripts/d26d42a8-6aa8-48c5-820a-e80781b5e05a.txt",
+  "tool_name": "Glob",
+  "tool_input": {
+    "pattern": "src/**/*.ts"
+  },
+  "tool_use_id": "toolu_01jxwLRHFUgKyXHhKoUjKDdU",
+  "cwd": "/work/app"
+}

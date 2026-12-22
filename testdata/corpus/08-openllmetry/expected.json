@@ -1,0 +1,50 @@
+{
+  "source": "openllmetry",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": true,
+    "cache_read": true,
+    "cache_write": true,
+    "reasoning": true,
+    "cost": false,
+    "conversation_id": true,
+    "tools": true,
+    "failed_calls": true,
+    "tokens": true
+  },
+  "records": {
+    "spans": 5,
+    "log_records": 0,
+    "metric_points": 3,
+    "other": 0
+  },
+  "sessions": [
+    {
+      "conversation_id": "0538a639-8951-4d58-8823-ec2dbd5ce3e4",
+      "traces": 1,
+      "llm_calls": 2,
+      "failed_llm_calls": 0,
+      "tool_calls": 1,
+      "failed_tool_calls": 0,
+      "agent_runs": 1,
+      "tokens": {
+        "input": 801,
+        "output": 88,
+        "cache_read": 0,
+        "cache_write": 0,
+        "reasoning": 0
+      },
+      "cost_usd": null,
+      "models": [
+        "gpt-4.1"
+      ],
+      "unique_messages": 5,
+      "message_sends": 6
+    }
+  ],
+  "notes": [
+    "OpenLLMetry 0.63 migrated package: JSON string gen_ai.input.messages / gen_ai.output.messages (system prompt as a system message), gen_ai.usage.total_tokens, gen_ai.usage.reasoning_tokens (underscore form), cache write as cache_creation.",
+    "Traceloop SDK spans: {name}.workflow, {name}.task, {tool}.tool with traceloop.span.kind; scope name traceloop.tracer is an assumption.",
+    "Session id appears twice: gen_ai.conversation.id and traceloop.association.properties.session_id."
+  ]
+}

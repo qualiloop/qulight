@@ -1,0 +1,1248 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "codex_cli_rs"
+            }
+          },
+          {
+            "key": "service.version",
+            "value": {
+              "stringValue": "0.71.0"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "rust"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "env",
+            "value": {
+              "stringValue": "dev"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "codex_otel",
+            "version": "0.71.0"
+          },
+          "spans": [
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "2c527d804546c07e",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796374800000000000",
+              "endTimeUnixNano": "1796374846857000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "4a80f927f547091d",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796374846870000000",
+              "endTimeUnixNano": "1796374849814000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "8472b49a-876e-4745-87a2-df610996cda8"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "6e5092ffb6999dc9",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796374849836000000",
+              "endTimeUnixNano": "1796374849877000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "shell"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_Og49AWhg7uZpdtoxCzI9LVCm"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "8472b49a-876e-4745-87a2-df610996cda8"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "4a82ae52e7ab820e",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796374849887000000",
+              "endTimeUnixNano": "1796374852677000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "8472b49a-876e-4745-87a2-df610996cda8"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "ebc8643215227d36",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796374852695000000",
+              "endTimeUnixNano": "1796374852719000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "shell"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_nm83IMsHgzsrRIsrT1igVZH1"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "8472b49a-876e-4745-87a2-df610996cda8"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "cabcd76c6d547ba3",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796374852724000000",
+              "endTimeUnixNano": "1796374858475000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "8472b49a-876e-4745-87a2-df610996cda8"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "020aa446ac1959f6",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796374858485000000",
+              "endTimeUnixNano": "1796374858492000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "shell"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_bBATlnN9FH06sZKB2e7EzNBs"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "8472b49a-876e-4745-87a2-df610996cda8"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "ee355d5167a53e30",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796374858501000000",
+              "endTimeUnixNano": "1796374861602000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "8472b49a-876e-4745-87a2-df610996cda8"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "0a77597e015d77fb",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796374861612000000",
+              "endTimeUnixNano": "1796374861620000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "shell"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_MykrXKeMDgxrXj4cBY9IBB97"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "8472b49a-876e-4745-87a2-df610996cda8"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "6f3ce4063d5cb2fd",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796374861623000000",
+              "endTimeUnixNano": "1796374871420000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "8472b49a-876e-4745-87a2-df610996cda8"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "d97ba41c01afb0c3",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796374846870000000",
+              "endTimeUnixNano": "1796374872415000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "spawn_agent"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_oIKwHdhEkKmGkRxtolSTdV7A"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "a31d8a4454c9fc5d",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796374872416000000",
+              "endTimeUnixNano": "1796374879676000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "7299fdb5cd4ae4fa",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796374879697000000",
+              "endTimeUnixNano": "1796374879710000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "shell"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_3Nhgb7kZKdfkGG36OM44gAi6"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "3a707afb26626950",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796374879717000000",
+              "endTimeUnixNano": "1796374917877000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "95f1172b7b8b180d",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796374917895000000",
+              "endTimeUnixNano": "1796374917911000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "apply_patch"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_jzEJwCsUPepavIZFEN78DdIN"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "146bd968453bebbe",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796374917921000000",
+              "endTimeUnixNano": "1796374932058000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "8761db54b051a752",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796374932074000000",
+              "endTimeUnixNano": "1796374932128000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "shell"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_8ArYdZJPbFMuQPWCzyyPo78D"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "d88734fb6eaf3e57",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796374932134000000",
+              "endTimeUnixNano": "1796374976566000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "d5138e9fb037373c",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796374976583000000",
+              "endTimeUnixNano": "1796374976957000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "shell"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_ZsecxBBlClntairzw0bG3HMC"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "c3ea5d5ee861accc",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796374976962000000",
+              "endTimeUnixNano": "1796375010829000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "0b940a8f709c01f0",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796375010848000000",
+              "endTimeUnixNano": "1796375010855000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "shell"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_Rg6ii59d4f1V72gqs17LDP9C"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "b4ddbfaace8cf6ef",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796375010864000000",
+              "endTimeUnixNano": "1796375058779000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "4e8ca02a7cb94bc2",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796375058796000000",
+              "endTimeUnixNano": "1796375058813000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "apply_patch"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_H4mjU5zgzEou3M1xGYoG1QSS"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "21d3fefb7aaf0f73",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796375058817000000",
+              "endTimeUnixNano": "1796375065374000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "d8ee10752c6a5bf0",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796375065395000000",
+              "endTimeUnixNano": "1796375065426000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "shell"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_mkFagzI3SfKfzqjbd8YuSOWd"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "ebc1a550cc1319d5",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796375065435000000",
+              "endTimeUnixNano": "1796375088891000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "shell"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_gTmES2ymsztU5oMwfnUfdpli"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "f9d58bdf293301d4",
+              "parentSpanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796375088892000000",
+              "endTimeUnixNano": "1796375093786000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "8ba4bb8232ec065755ffdef38e9ebc24",
+              "spanId": "064dfb07a287197c",
+              "flags": 257,
+              "name": "session_task.turn",
+              "kind": 1,
+              "startTimeUnixNano": "1796374800000000000",
+              "endTimeUnixNano": "1796375093787000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                },
+                {
+                  "key": "turn.id",
+                  "value": {
+                    "stringValue": "1"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "7df4235857881faa3f2e403e511d5b64",
+              "spanId": "2c7698ea13b6ad6e",
+              "parentSpanId": "0b536af3bce419c9",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796375187371000000",
+              "endTimeUnixNano": "1796375189157000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "7df4235857881faa3f2e403e511d5b64",
+              "spanId": "236fae436dc3aacd",
+              "parentSpanId": "0b536af3bce419c9",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796375189160000000",
+              "endTimeUnixNano": "1796375189193000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "shell"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_dAM55LoNbkIQvWEy9BUV0IVZ"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "7df4235857881faa3f2e403e511d5b64",
+              "spanId": "a5648460a98e2e34",
+              "parentSpanId": "0b536af3bce419c9",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796375189199000000",
+              "endTimeUnixNano": "1796375233342000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "7df4235857881faa3f2e403e511d5b64",
+              "spanId": "fc1e4ad790f3196f",
+              "parentSpanId": "0b536af3bce419c9",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796375233361000000",
+              "endTimeUnixNano": "1796375257555000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "shell"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_hy7AFDxQA3dTv6TCkdYAtZt3"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "7df4235857881faa3f2e403e511d5b64",
+              "spanId": "d42825b23b103935",
+              "parentSpanId": "0b536af3bce419c9",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796375257565000000",
+              "endTimeUnixNano": "1796375289275000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "7df4235857881faa3f2e403e511d5b64",
+              "spanId": "6142f79a0f5ab42d",
+              "parentSpanId": "0b536af3bce419c9",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796375289297000000",
+              "endTimeUnixNano": "1796375289301000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "shell"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_1GWwPXFQxWZ5EWcmH17HjL8W"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "7df4235857881faa3f2e403e511d5b64",
+              "spanId": "b9645bf68ee5dd54",
+              "parentSpanId": "0b536af3bce419c9",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796375289306000000",
+              "endTimeUnixNano": "1796375293474000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "7df4235857881faa3f2e403e511d5b64",
+              "spanId": "33f58bd448ca1483",
+              "parentSpanId": "0b536af3bce419c9",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796375293479000000",
+              "endTimeUnixNano": "1796375308697000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "shell"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_kdtab6wMo6t686QFaTJx84e8"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "7df4235857881faa3f2e403e511d5b64",
+              "spanId": "2ff1df6fd121b798",
+              "parentSpanId": "0b536af3bce419c9",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796375308699000000",
+              "endTimeUnixNano": "1796375325398000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "7df4235857881faa3f2e403e511d5b64",
+              "spanId": "6ab01a2efef9b7c2",
+              "parentSpanId": "0b536af3bce419c9",
+              "flags": 257,
+              "name": "handle_tool_call",
+              "kind": 1,
+              "startTimeUnixNano": "1796375325423000000",
+              "endTimeUnixNano": "1796375349593000000",
+              "attributes": [
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "shell"
+                  }
+                },
+                {
+                  "key": "call_id",
+                  "value": {
+                    "stringValue": "call_PQVY3pnibGc4utEPktkNarM3"
+                  }
+                },
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "7df4235857881faa3f2e403e511d5b64",
+              "spanId": "19929f5e05ce1e6e",
+              "parentSpanId": "0b536af3bce419c9",
+              "flags": 257,
+              "name": "model_client.stream_responses",
+              "kind": 3,
+              "startTimeUnixNano": "1796375349596000000",
+              "endTimeUnixNano": "1796375357418000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                },
+                {
+                  "key": "http.response.status_code",
+                  "value": {
+                    "intValue": "200"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "7df4235857881faa3f2e403e511d5b64",
+              "spanId": "0b536af3bce419c9",
+              "flags": 257,
+              "name": "session_task.turn",
+              "kind": 1,
+              "startTimeUnixNano": "1796375187371000000",
+              "endTimeUnixNano": "1796375357422000000",
+              "attributes": [
+                {
+                  "key": "conversation.id",
+                  "value": {
+                    "stringValue": "47619535-408f-46b9-b110-fbf27bf2cc59"
+                  }
+                },
+                {
+                  "key": "turn.id",
+                  "value": {
+                    "stringValue": "2"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "gpt-5-codex"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

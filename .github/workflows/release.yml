@@ -1,0 +1,365 @@
+name: Release
+
+# Runs only when a version tag (v1.2.3, v1.2.3-rc.1) is pushed. It builds static binaries for
+# every platform, a container image, an SBOM, signed checksums and provenance attestations,
+# then creates the GitHub release and pushes the image to the GitHub container registry.
+#
+# Nothing here runs on branches or pull requests; ci.yml covers those.
+
+on:
+  push:
+    tags: ["v[0-9]+.[0-9]+.[0-9]+*"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: "0"
+  # Hard limits from the project targets.
+  MAX_BINARY_BYTES: "12582912"  # 12 MiB
+  MAX_IMAGE_BYTES: "15728640"   # 15 MiB
+
+jobs:
+  version:
+    name: Check the tag
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+      prerelease: ${{ steps.v.outputs.prerelease }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: v
+        name: Tag must match the workspace version
+        shell: bash
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          version="${TAG#v}"
+          cargo_version=$(sed -n '/^\[workspace.package\]/,/^\[/s/^version = "\(.*\)"/\1/p' Cargo.toml)
+          if [ "$version" != "$cargo_version" ]; then
+            echo "::error::tag $TAG does not match the workspace version $cargo_version in Cargo.toml"
+            exit 1
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          case "$version" in *-*) echo "prerelease=true" ;; *) echo "prerelease=false" ;; esac >> "$GITHUB_OUTPUT"
+
+  build:
+    name: Build ${{ matrix.target }}
+    needs: [version]
+    strategy:
+      fail-fast: true
+      matrix:
+        include:
+          # pgo: profile-guided build, trained on this runner (see bench/pgo/train.sh).
+          - { target: x86_64-unknown-linux-musl, os: ubuntu-24.04, run: true, pgo: true }
+          - { target: aarch64-unknown-linux-musl, os: ubuntu-24.04-arm, run: true, pgo: true }
+          - { target: aarch64-apple-darwin, os: macos-latest, run: true, pgo: true }
+          # Cross-compiled on the Apple silicon runner; it cannot be started there reliably,
+          # so it cannot be profiled either: a plain release build.
+          - { target: x86_64-apple-darwin, os: macos-latest, run: false, pgo: false }
+          # Windows: the server stops on Ctrl-C only, which the training script cannot send
+          # it reliably, so no profile is written: a plain release build.
+          - { target: x86_64-pc-windows-msvc, os: windows-latest, run: true, pgo: false }
+    runs-on: ${{ matrix.os }}
+    env:
+      TARGET: ${{ matrix.target }}
+      VERSION: ${{ needs.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # rustup reads rust-toolchain.toml and installs the pinned toolchain.
+      - run: rustup show active-toolchain
+      - run: rustup target add "$TARGET"
+        shell: bash
+      - name: Install the musl C toolchain (for ring, zstd and SQLite)
+        if: contains(matrix.target, 'linux-musl')
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends musl-tools
+      - name: Install llvm-profdata (PGO)
+        if: matrix.pgo
+        run: rustup component add llvm-tools
+
+      - name: Profile for a profile-guided build (PGO)
+        if: matrix.pgo
+        shell: bash
+        run: |
+          # An instrumented build runs the training load (ingest, seal, lists, usage, text
+          # search, the query mix; bench/pgo/train.sh) on this runner; the counts it writes
+          # steer the release build below. The merged profile is published with the release,
+          # so the build can be repeated from the same profile.
+          case "$TARGET" in
+            *-linux-musl) export "CC_$(echo "$TARGET" | tr '-' '_')=musl-gcc" ;;
+          esac
+          raw="$RUNNER_TEMP/pgo-raw"
+          RUSTFLAGS="-Cprofile-generate=$raw" \
+            cargo build --release --locked -p qulight --target "$TARGET" --target-dir target/pgo-gen
+          cargo build --release --locked --manifest-path bench/footprint/driver/Cargo.toml
+          sh bench/pgo/train.sh "target/pgo-gen/$TARGET/release/qulight" \
+            bench/footprint/driver/target/release/plbench "$RUNNER_TEMP/pgo-train"
+
+          host=$(rustc -vV | sed -n 's/^host: //p')
+          "$(rustc --print sysroot)/lib/rustlib/$host/bin/llvm-profdata" merge \
+            -o "$RUNNER_TEMP/qulight-$TARGET.profdata" "$raw"
+          echo "PGO_PROFILE=$RUNNER_TEMP/qulight-$TARGET.profdata" >> "$GITHUB_ENV"
+
+      - name: Build
+        shell: bash
+        run: |
+          # Windows: link the C runtime statically, so no Visual C++ redistributable is needed.
+          # Linux musl links statically by default. macOS only links the system library.
+          if [ "$TARGET" = x86_64-pc-windows-msvc ]; then
+            export RUSTFLAGS="-C target-feature=+crt-static"
+          fi
+          # Profile-guided where the step above made a profile. Without it (other targets,
+          # or `cargo build --release` anywhere) the build is the same code without PGO.
+          if [ -n "${PGO_PROFILE:-}" ]; then
+            export RUSTFLAGS="${RUSTFLAGS:-} -Cprofile-use=$PGO_PROFILE -Cllvm-args=-pgo-warn-missing-function=false"
+          fi
+          # musl targets: compile the C parts with musl-gcc (native on each runner), not glibc gcc.
+          case "$TARGET" in
+            *-linux-musl) export "CC_$(echo "$TARGET" | tr '-' '_')=musl-gcc" ;;
+          esac
+          cargo build --release --locked -p qulight --target "$TARGET"
+          # The demo (crates/qulight-demo) and the test corpus are development tools only.
+          if cargo tree --locked -p qulight --target "$TARGET" -e normal --prefix none               | grep -E '^qulight-(demo|corpus) '; then
+            echo "::error::the qulight binary depends on the demo or the test corpus"; exit 1
+          fi
+
+      - name: Check the binary is static, small and runs
+        shell: bash
+        run: |
+          bin="target/$TARGET/release/qulight"
+          [ -f "$bin.exe" ] && bin="$bin.exe"
+          case "$TARGET" in
+            *-linux-musl)
+              if readelf -l "$bin" | grep -q INTERP || readelf -d "$bin" | grep -q NEEDED; then
+                readelf -d "$bin"
+                echo "::error::$bin is not statically linked"; exit 1
+              fi ;;
+            *-apple-darwin)
+              otool -L "$bin"
+              if otool -L "$bin" | tail -n +2 | grep -v -E '^[[:space:]]+/(usr/lib|System/Library)/'; then
+                echo "::error::$bin links a library outside the OS"; exit 1
+              fi ;;
+          esac
+          bytes=$(wc -c < "$bin" | tr -d ' ')
+          {
+            echo "| Target | Bytes | KiB |"
+            echo "|---|---:|---:|"
+            echo "| \`$TARGET\` | $bytes | $(( (bytes + 1023) / 1024 )) |"
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "$TARGET: $bytes bytes"
+          if [ "$bytes" -gt "$MAX_BINARY_BYTES" ]; then
+            echo "::error::$bin is $bytes bytes, over the limit of $MAX_BINARY_BYTES"; exit 1
+          fi
+          if [ "${{ matrix.run }}" = true ]; then
+            out=$("$bin" --version)
+            echo "$out"
+            [ "$out" = "qulight $VERSION" ] || { echo "::error::--version printed '$out'"; exit 1; }
+            if "$bin" demo --help >/dev/null 2>&1; then
+              echo "::error::the release binary has a demo command"; exit 1
+            fi
+          fi
+
+      - name: Package
+        shell: bash
+        run: |
+          name="qulight-$TARGET"
+          mkdir -p "dist/$name"
+          bin="target/$TARGET/release/qulight"
+          extension=""
+          if [ -f "$bin.exe" ]; then
+            extension=".exe"
+            cp "$bin.exe" "dist/$name/"
+            cp LICENSE README.md "dist/$name/"
+            (cd dist && 7z a -tzip -mx=9 "$name.zip" "$name" >/dev/null)
+          else
+            cp "$bin" "dist/$name/"
+            cp LICENSE README.md "dist/$name/"
+            tar -C dist -czf "dist/$name.tar.gz" "$name"
+          fi
+          # A single compressed executable for the built-in updater. No archive extraction.
+          gzip -n -9 -c "dist/$name/qulight$extension" > "dist/$name.bin.gz"
+          rm -rf "dist/$name"
+          if [ -n "${PGO_PROFILE:-}" ]; then cp "$PGO_PROFILE" dist/; fi
+          ls -l dist
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: dist-${{ matrix.target }}
+          path: dist/*
+          if-no-files-found: error
+          retention-days: 7
+
+  sbom:
+    name: SBOM
+    needs: [version]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup show active-toolchain
+      - name: Install cargo-cyclonedx
+        run: cargo install --locked cargo-cyclonedx --version 0.5.10
+      - name: CycloneDX SBOM of the qulight binary and every crate it is built from
+        run: |
+          cargo cyclonedx --format json --spec-version 1.5 --describe crate
+          mkdir -p dist
+          cp crates/qulight/qulight.cdx.json dist/qulight.cdx.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: dist-sbom
+          path: dist/qulight.cdx.json
+          if-no-files-found: error
+          retention-days: 7
+
+  release:
+    name: Checksums, signatures and GitHub release
+    needs: [version, build, sbom]
+    runs-on: ubuntu-latest
+    # Waits for a maintainer to approve in the "release" environment before signing and publishing.
+    environment: release
+    permissions:
+      contents: write       # create the release
+      id-token: write       # keyless signing (Sigstore) and attestations
+      attestations: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: dist-*
+          path: dist
+          merge-multiple: true
+      - name: Add the install scripts and write SHA256SUMS
+        run: |
+          cp install/install.sh install/install.ps1 dist/
+          cd dist
+          sha256sum -- * > SHA256SUMS
+          cat SHA256SUMS
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
+      - name: Sign SHA256SUMS (keyless, Sigstore)
+        run: cosign sign-blob --yes --bundle dist/SHA256SUMS.sigstore.json dist/SHA256SUMS
+      - name: Check the signature
+        env:
+          REPO: ${{ github.repository }}
+        run: |
+          cosign verify-blob --bundle dist/SHA256SUMS.sigstore.json \
+            --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+            --certificate-identity "https://github.com/$REPO/.github/workflows/release.yml@$GITHUB_REF" \
+            dist/SHA256SUMS
+      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: |
+            dist/*.tar.gz
+            dist/*.zip
+            dist/*.bin.gz
+            dist/*.profdata
+      - name: Create the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+          PRERELEASE: ${{ needs.version.outputs.prerelease }}
+        run: |
+          flags=""
+          [ "$PRERELEASE" = true ] && flags="--prerelease"
+          gh release create "$TAG" dist/* --verify-tag --title "Qulight Observability $TAG" \
+            --generate-notes $flags
+
+  image:
+    name: Container image
+    needs: [version, build]
+    runs-on: ubuntu-latest
+    # Waits for a maintainer to approve in the "release" environment before signing and publishing.
+    environment: release
+    permissions:
+      contents: read
+      packages: write       # push to ghcr.io
+      id-token: write       # keyless signing (Sigstore)
+      attestations: write
+    env:
+      VERSION: ${{ needs.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: dist-*-linux-musl
+          path: archives
+          merge-multiple: true
+      - name: Unpack the static Linux binaries
+        run: |
+          for pair in amd64:x86_64 arm64:aarch64; do
+            arch=${pair%%:*}; target="${pair##*:}-unknown-linux-musl"
+            mkdir -p "dist/linux-$arch"
+            tar -xzf "archives/qulight-$target.tar.gz" -C archives
+            cp "archives/qulight-$target/qulight" "dist/linux-$arch/qulight"
+          done
+      - name: Image name and tags
+        id: meta
+        env:
+          REPO: ${{ github.repository }}
+          PRERELEASE: ${{ needs.version.outputs.prerelease }}
+        run: |
+          image="ghcr.io/${REPO,,}"
+          tags="$image:$VERSION"
+          if [ "$PRERELEASE" = false ]; then
+            tags="$tags,$image:${VERSION%.*},$image:latest"
+          fi
+          echo "image=$image" >> "$GITHUB_OUTPUT"
+          echo "tags=$tags" >> "$GITHUB_OUTPUT"
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - name: Size check per platform (limit 15 MiB)
+        run: |
+          echo "| Image | Bytes | KiB |" >> "$GITHUB_STEP_SUMMARY"
+          echo "|---|---:|---:|" >> "$GITHUB_STEP_SUMMARY"
+          for arch in amd64 arm64; do
+            docker buildx build --load --platform "linux/$arch" \
+              --build-arg BINARY=prebuilt --build-arg VERSION="$VERSION" \
+              -t "qulight-size:$arch" .
+            bytes=$(docker image inspect -f '{{.Size}}' "qulight-size:$arch")
+            echo "linux/$arch image: $bytes bytes"
+            echo "| linux/$arch | $bytes | $(( (bytes + 1023) / 1024 )) |" >> "$GITHUB_STEP_SUMMARY"
+            if [ "$bytes" -gt "$MAX_IMAGE_BYTES" ]; then
+              echo "::error::linux/$arch image is $bytes bytes, over the limit of $MAX_IMAGE_BYTES"; exit 1
+            fi
+          done
+          docker run --rm qulight-size:amd64 --version
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+      - id: push
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: .
+          platforms: linux/amd64,linux/arm64
+          build-args: |
+            BINARY=prebuilt
+            VERSION=${{ env.VERSION }}
+          tags: ${{ steps.meta.outputs.tags }}
+          push: true
+          sbom: true
+          provenance: mode=max
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
+      - name: Sign the image (keyless, Sigstore)
+        env:
+          IMAGE: ${{ steps.meta.outputs.image }}
+          DIGEST: ${{ steps.push.outputs.digest }}
+        run: cosign sign --yes "$IMAGE@$DIGEST"
+      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-name: ${{ steps.meta.outputs.image }}
+          subject-digest: ${{ steps.push.outputs.digest }}
+          push-to-registry: true

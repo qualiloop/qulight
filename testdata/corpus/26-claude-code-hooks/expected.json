@@ -1,0 +1,50 @@
+{
+  "source": "claude-code-hooks",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": true,
+    "cache_read": true,
+    "cache_write": true,
+    "reasoning": false,
+    "cost": false,
+    "conversation_id": true,
+    "tools": true,
+    "failed_calls": false,
+    "tokens": true
+  },
+  "records": {
+    "spans": 0,
+    "log_records": 0,
+    "metric_points": 0,
+    "other": 71
+  },
+  "sessions": [
+    {
+      "conversation_id": "de31c96f-907b-4bae-82f2-aa026d24529b",
+      "traces": 2,
+      "llm_calls": 15,
+      "failed_llm_calls": null,
+      "tool_calls": 15,
+      "failed_tool_calls": 0,
+      "agent_runs": 3,
+      "tokens": {
+        "input": 55820,
+        "output": 1054,
+        "cache_read": 45157,
+        "cache_write": 10316,
+        "reasoning": null
+      },
+      "cost_usd": null,
+      "models": [
+        "claude-opus-4-5"
+      ],
+      "unique_messages": 35,
+      "message_sends": 169
+    }
+  ],
+  "notes": [
+    "Claude Code command hooks: one stdin JSON per event under hooks/, plus the session transcript JSONL (main and subagents/agent-<id>.jsonl).",
+    "Hooks carry no tokens or cost: tokens come from transcript assistant lines message.usage (input_tokens EXCLUDES cache). The transcript line schema is UNVERIFIED (undocumented); one line per message here, real files may split a message per content block.",
+    "Failed API calls do not appear in the transcript. tool_response shapes for PostToolUse are illustrative."
+  ]
+}

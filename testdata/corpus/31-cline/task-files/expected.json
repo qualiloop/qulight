@@ -1,0 +1,50 @@
+{
+  "source": "cline-task-files",
+  "token_convention": "input includes cache read and cache write; output includes reasoning (OTel GenAI)",
+  "carries": {
+    "content": true,
+    "cache_read": true,
+    "cache_write": true,
+    "reasoning": false,
+    "cost": false,
+    "conversation_id": false,
+    "tools": true,
+    "failed_calls": false,
+    "tokens": true
+  },
+  "records": {
+    "spans": 0,
+    "log_records": 0,
+    "metric_points": 0,
+    "other": 3
+  },
+  "sessions": [
+    {
+      "conversation_id": null,
+      "traces": 2,
+      "llm_calls": 17,
+      "failed_llm_calls": null,
+      "tool_calls": 19,
+      "failed_tool_calls": 0,
+      "agent_runs": 2,
+      "tokens": {
+        "input": 82823,
+        "output": 1149,
+        "cache_read": 73810,
+        "cache_write": 8623,
+        "reasoning": null
+      },
+      "cost_usd": null,
+      "models": [
+        "claude-sonnet-4-5"
+      ],
+      "unique_messages": 39,
+      "message_sends": 348
+    }
+  ],
+  "notes": [
+    "Cline / Roo Code task folders: tasks/<taskId>/api_conversation_history.json (final Anthropic message array), ui_messages.json, task_metadata.json.",
+    "Tokens and cost per request from say=api_req_started text JSON (tokensIn EXCLUDES cache; cacheWrites, cacheReads, cost). Sub-agent runs are written as their own task folders here (UNVERIFIED); expected totals cover all folders.",
+    "task_metadata.totals_note is a fixture-only helper, not a Cline key. The task id is a folder name, not a conversation id on the wire."
+  ]
+}

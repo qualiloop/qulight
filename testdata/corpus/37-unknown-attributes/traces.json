@@ -1,0 +1,1055 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "acme-api"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          },
+          {
+            "key": "deployment.environment.name",
+            "value": {
+              "stringValue": "production"
+            }
+          },
+          {
+            "key": "acme.cluster",
+            "value": {
+              "stringValue": "eu-west-3"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "opentelemetry.instrumentation.openai_v2",
+            "version": "2.3b0"
+          },
+          "spans": [
+            {
+              "traceId": "b6f0c31348e621a2735a085a9e868ac3",
+              "spanId": "533b211388c6cfb9",
+              "parentSpanId": "e90874a0afa3e29f",
+              "flags": 257,
+              "name": "chat gpt-4.1",
+              "kind": 3,
+              "startTimeUnixNano": "1796482800000000000",
+              "endTimeUnixNano": "1796482800688000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 1.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.openai.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "eb41fabc-0021-4631-abe1-4ff183f68e2e"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "chatcmpl-oa0ojO15vokg43htzrNfoKVcNzqRQ"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_calls"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "219"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "46"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are acme-api, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Be from also, there, of of the document thread commit valid number system the return for check they, around current model.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my rate limiter?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_VnlctsBQyccYGgUag0B2HEsG\",\"name\":\"create_ticket\",\"arguments\":{\"title\":\"Confirm that the as a value number that if body without will system each time late, service one new region index you?\",\"priority\":\"high\"}}],\"finish_reason\":\"tool_calls\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"type\":\"function\",\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"type\":\"function\",\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"type\":\"function\",\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}]"
+                  }
+                },
+                {
+                  "key": "acme.request.tier",
+                  "value": {
+                    "stringValue": "gold"
+                  }
+                },
+                {
+                  "key": "acme.feature_flags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "new-router"
+                        },
+                        {
+                          "stringValue": "beta-cache"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "acme.debug",
+                  "value": {
+                    "kvlistValue": {
+                      "values": [
+                        {
+                          "key": "node",
+                          "value": {
+                            "stringValue": "ip-10-0-3-17"
+                          }
+                        },
+                        {
+                          "key": "retries",
+                          "value": {
+                            "intValue": "2"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "x-custom-weird.key with spaces",
+                  "value": {
+                    "stringValue": "kept as is"
+                  }
+                },
+                {
+                  "key": "acme.empty",
+                  "value": {}
+                }
+              ]
+            },
+            {
+              "traceId": "b6f0c31348e621a2735a085a9e868ac3",
+              "spanId": "f8ff20bf0ffa4323",
+              "parentSpanId": "e90874a0afa3e29f",
+              "flags": 257,
+              "name": "execute_tool create_ticket",
+              "kind": 1,
+              "startTimeUnixNano": "1796482800693000000",
+              "endTimeUnixNano": "1796482800933000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_tool"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.name",
+                  "value": {
+                    "stringValue": "create_ticket"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.type",
+                  "value": {
+                    "stringValue": "function"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "call_VnlctsBQyccYGgUag0B2HEsG"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.description",
+                  "value": {
+                    "stringValue": "Create a support ticket."
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.arguments",
+                  "value": {
+                    "stringValue": "{\"title\":\"Confirm that the as a value number that if body without will system each time late, service one new region index you?\",\"priority\":\"high\"}"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.result",
+                  "value": {
+                    "stringValue": "{\"ticket_id\":\"T-36880\",\"created\":true}"
+                  }
+                },
+                {
+                  "key": "acme.request.tier",
+                  "value": {
+                    "stringValue": "gold"
+                  }
+                },
+                {
+                  "key": "acme.feature_flags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "new-router"
+                        },
+                        {
+                          "stringValue": "beta-cache"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "acme.debug",
+                  "value": {
+                    "kvlistValue": {
+                      "values": [
+                        {
+                          "key": "node",
+                          "value": {
+                            "stringValue": "ip-10-0-3-17"
+                          }
+                        },
+                        {
+                          "key": "retries",
+                          "value": {
+                            "intValue": "2"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "x-custom-weird.key with spaces",
+                  "value": {
+                    "stringValue": "kept as is"
+                  }
+                },
+                {
+                  "key": "acme.empty",
+                  "value": {}
+                }
+              ]
+            },
+            {
+              "traceId": "b6f0c31348e621a2735a085a9e868ac3",
+              "spanId": "ec1474d2798cada6",
+              "parentSpanId": "e90874a0afa3e29f",
+              "flags": 257,
+              "name": "chat gpt-4.1",
+              "kind": 3,
+              "startTimeUnixNano": "1796482800935000000",
+              "endTimeUnixNano": "1796482801824000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "1024"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.2
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.openai.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "eb41fabc-0021-4631-abe1-4ff183f68e2e"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "chatcmpl-WVyrBjW53IiqvkcwpG77C162LBEAC"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_calls"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "289"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "30"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are acme-api, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Be from also, there, of of the document thread commit valid number system the return for check they, around current model.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_VnlctsBQyccYGgUag0B2HEsG\",\"name\":\"create_ticket\",\"arguments\":{\"title\":\"Confirm that the as a value number that if body without will system each time late, service one new region index you?\",\"priority\":\"high\"}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"call_VnlctsBQyccYGgUag0B2HEsG\",\"response\":{\"ticket_id\":\"T-36880\",\"created\":true}}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_ymrzh4WnLAphhH7TN5KgPTFx\",\"name\":\"lookup_order\",\"arguments\":{\"order_id\":\"A27058\"}},{\"type\":\"tool_call\",\"id\":\"call_yA3bImoSGWFid62EXsfAQLdX\",\"name\":\"lookup_order\",\"arguments\":{\"order_id\":\"A61392\"}}],\"finish_reason\":\"tool_calls\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"type\":\"function\",\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"type\":\"function\",\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"type\":\"function\",\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}]"
+                  }
+                },
+                {
+                  "key": "acme.request.tier",
+                  "value": {
+                    "stringValue": "gold"
+                  }
+                },
+                {
+                  "key": "acme.feature_flags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "new-router"
+                        },
+                        {
+                          "stringValue": "beta-cache"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "acme.debug",
+                  "value": {
+                    "kvlistValue": {
+                      "values": [
+                        {
+                          "key": "node",
+                          "value": {
+                            "stringValue": "ip-10-0-3-17"
+                          }
+                        },
+                        {
+                          "key": "retries",
+                          "value": {
+                            "intValue": "2"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "x-custom-weird.key with spaces",
+                  "value": {
+                    "stringValue": "kept as is"
+                  }
+                },
+                {
+                  "key": "acme.empty",
+                  "value": {}
+                }
+              ]
+            },
+            {
+              "traceId": "b6f0c31348e621a2735a085a9e868ac3",
+              "spanId": "9e845e4071c1f7b0",
+              "parentSpanId": "e90874a0afa3e29f",
+              "flags": 257,
+              "name": "execute_tool lookup_order",
+              "kind": 1,
+              "startTimeUnixNano": "1796482801828000000",
+              "endTimeUnixNano": "1796482802993000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_tool"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.name",
+                  "value": {
+                    "stringValue": "lookup_order"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.type",
+                  "value": {
+                    "stringValue": "function"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "call_ymrzh4WnLAphhH7TN5KgPTFx"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.description",
+                  "value": {
+                    "stringValue": "Look up an order by id."
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.arguments",
+                  "value": {
+                    "stringValue": "{\"order_id\":\"A27058\"}"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.result",
+                  "value": {
+                    "stringValue": "{\"order_id\":\"A27058\",\"status\":\"processing\",\"items\":4,\"total_usd\":253,\"eta\":\"2026-12-09\"}"
+                  }
+                },
+                {
+                  "key": "acme.request.tier",
+                  "value": {
+                    "stringValue": "gold"
+                  }
+                },
+                {
+                  "key": "acme.feature_flags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "new-router"
+                        },
+                        {
+                          "stringValue": "beta-cache"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "acme.debug",
+                  "value": {
+                    "kvlistValue": {
+                      "values": [
+                        {
+                          "key": "node",
+                          "value": {
+                            "stringValue": "ip-10-0-3-17"
+                          }
+                        },
+                        {
+                          "key": "retries",
+                          "value": {
+                            "intValue": "2"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "x-custom-weird.key with spaces",
+                  "value": {
+                    "stringValue": "kept as is"
+                  }
+                },
+                {
+                  "key": "acme.empty",
+                  "value": {}
+                }
+              ]
+            },
+            {
+              "traceId": "b6f0c31348e621a2735a085a9e868ac3",
+              "spanId": "9091a143c4058b9c",
+              "parentSpanId": "e90874a0afa3e29f",
+              "flags": 257,
+              "name": "execute_tool lookup_order",
+              "kind": 1,
+              "startTimeUnixNano": "1796482803002000000",
+              "endTimeUnixNano": "1796482804267000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_tool"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.name",
+                  "value": {
+                    "stringValue": "lookup_order"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.type",
+                  "value": {
+                    "stringValue": "function"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "call_yA3bImoSGWFid62EXsfAQLdX"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.description",
+                  "value": {
+                    "stringValue": "Look up an order by id."
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.arguments",
+                  "value": {
+                    "stringValue": "{\"order_id\":\"A61392\"}"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.result",
+                  "value": {
+                    "stringValue": "{\"order_id\":\"A61392\",\"status\":\"shipped\",\"items\":1,\"total_usd\":593,\"eta\":\"2026-12-09\"}"
+                  }
+                },
+                {
+                  "key": "acme.request.tier",
+                  "value": {
+                    "stringValue": "gold"
+                  }
+                },
+                {
+                  "key": "acme.feature_flags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "new-router"
+                        },
+                        {
+                          "stringValue": "beta-cache"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "acme.debug",
+                  "value": {
+                    "kvlistValue": {
+                      "values": [
+                        {
+                          "key": "node",
+                          "value": {
+                            "stringValue": "ip-10-0-3-17"
+                          }
+                        },
+                        {
+                          "key": "retries",
+                          "value": {
+                            "intValue": "2"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "x-custom-weird.key with spaces",
+                  "value": {
+                    "stringValue": "kept as is"
+                  }
+                },
+                {
+                  "key": "acme.empty",
+                  "value": {}
+                }
+              ]
+            },
+            {
+              "traceId": "b6f0c31348e621a2735a085a9e868ac3",
+              "spanId": "29b208b140b92826",
+              "parentSpanId": "e90874a0afa3e29f",
+              "flags": 257,
+              "name": "chat gpt-4.1",
+              "kind": 3,
+              "startTimeUnixNano": "1796482804273000000",
+              "endTimeUnixNano": "1796482804754000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.0
+                  }
+                },
+                {
+                  "key": "server.address",
+                  "value": {
+                    "stringValue": "api.openai.com"
+                  }
+                },
+                {
+                  "key": "server.port",
+                  "value": {
+                    "intValue": "443"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "eb41fabc-0021-4631-abe1-4ff183f68e2e"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "chatcmpl-wVO1NJvtPAGO6MvwvOvns5aRJw49G"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "387"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "17"
+                  }
+                },
+                {
+                  "key": "gen_ai.system_instructions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"text\",\"content\":\"You are acme-api, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Be from also, there, of of the document thread commit valid number system the return for check they, around current model.\\n\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"What is the status of my rate limiter?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_VnlctsBQyccYGgUag0B2HEsG\",\"name\":\"create_ticket\",\"arguments\":{\"title\":\"Confirm that the as a value number that if body without will system each time late, service one new region index you?\",\"priority\":\"high\"}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"call_VnlctsBQyccYGgUag0B2HEsG\",\"response\":{\"ticket_id\":\"T-36880\",\"created\":true}}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_ymrzh4WnLAphhH7TN5KgPTFx\",\"name\":\"lookup_order\",\"arguments\":{\"order_id\":\"A27058\"}},{\"type\":\"tool_call\",\"id\":\"call_yA3bImoSGWFid62EXsfAQLdX\",\"name\":\"lookup_order\",\"arguments\":{\"order_id\":\"A61392\"}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"call_ymrzh4WnLAphhH7TN5KgPTFx\",\"response\":{\"order_id\":\"A27058\",\"status\":\"processing\",\"items\":4,\"total_usd\":253,\"eta\":\"2026-12-09\"}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"call_yA3bImoSGWFid62EXsfAQLdX\",\"response\":{\"order_id\":\"A61392\",\"status\":\"shipped\",\"items\":1,\"total_usd\":593,\"eta\":\"2026-12-09\"}}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"With string from all on wrong in while, system by safe, into cache.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"type\":\"function\",\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"type\":\"function\",\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"type\":\"function\",\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}]"
+                  }
+                },
+                {
+                  "key": "acme.request.tier",
+                  "value": {
+                    "stringValue": "gold"
+                  }
+                },
+                {
+                  "key": "acme.feature_flags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "new-router"
+                        },
+                        {
+                          "stringValue": "beta-cache"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "acme.debug",
+                  "value": {
+                    "kvlistValue": {
+                      "values": [
+                        {
+                          "key": "node",
+                          "value": {
+                            "stringValue": "ip-10-0-3-17"
+                          }
+                        },
+                        {
+                          "key": "retries",
+                          "value": {
+                            "intValue": "2"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "x-custom-weird.key with spaces",
+                  "value": {
+                    "stringValue": "kept as is"
+                  }
+                },
+                {
+                  "key": "acme.empty",
+                  "value": {}
+                }
+              ]
+            },
+            {
+              "traceId": "b6f0c31348e621a2735a085a9e868ac3",
+              "spanId": "e90874a0afa3e29f",
+              "flags": 257,
+              "name": "invoke_agent support_agent",
+              "kind": 1,
+              "startTimeUnixNano": "1796482800000000000",
+              "endTimeUnixNano": "1796482804758000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "eb41fabc-0021-4631-abe1-4ff183f68e2e"
+                  }
+                },
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "895"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "93"
+                  }
+                },
+                {
+                  "key": "acme.request.tier",
+                  "value": {
+                    "stringValue": "gold"
+                  }
+                },
+                {
+                  "key": "acme.feature_flags",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "new-router"
+                        },
+                        {
+                          "stringValue": "beta-cache"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "acme.debug",
+                  "value": {
+                    "kvlistValue": {
+                      "values": [
+                        {
+                          "key": "node",
+                          "value": {
+                            "stringValue": "ip-10-0-3-17"
+                          }
+                        },
+                        {
+                          "key": "retries",
+                          "value": {
+                            "intValue": "2"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "x-custom-weird.key with spaces",
+                  "value": {
+                    "stringValue": "kept as is"
+                  }
+                },
+                {
+                  "key": "acme.empty",
+                  "value": {}
+                }
+              ]
+            },
+            {
+              "traceId": "b6f0c31348e621a2735a085a9e868ac3",
+              "spanId": "fecb1804cb39e4d7",
+              "parentSpanId": "e90874a0afa3e29f",
+              "flags": 257,
+              "name": "acme.internal.cache_lookup",
+              "kind": 1,
+              "startTimeUnixNano": "1796482800001000000",
+              "endTimeUnixNano": "1796482800003000000",
+              "attributes": [
+                {
+                  "key": "acme.cache.hit",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "db.system.name",
+                  "value": {
+                    "stringValue": "redis"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

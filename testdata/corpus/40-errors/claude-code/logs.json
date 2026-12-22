@@ -1,0 +1,1352 @@
+{
+  "resourceLogs": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "claude-code"
+            }
+          },
+          {
+            "key": "service.version",
+            "value": {
+              "stringValue": "2.1.330"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "nodejs"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "os.type",
+            "value": {
+              "stringValue": "linux"
+            }
+          },
+          {
+            "key": "os.version",
+            "value": {
+              "stringValue": "6.8.0-49-generic"
+            }
+          },
+          {
+            "key": "host.arch",
+            "value": {
+              "stringValue": "amd64"
+            }
+          }
+        ]
+      },
+      "scopeLogs": [
+        {
+          "scope": {
+            "name": "com.anthropic.claude_code.events",
+            "version": "2.1.330"
+          },
+          "logRecords": [
+            {
+              "timeUnixNano": "1796515200000000000",
+              "observedTimeUnixNano": "1796515200000000000",
+              "eventName": "claude_code.user_prompt",
+              "body": {
+                "stringValue": "claude_code.user_prompt"
+              },
+              "attributes": [
+                {
+                  "key": "event.name",
+                  "value": {
+                    "stringValue": "user_prompt"
+                  }
+                },
+                {
+                  "key": "event.timestamp",
+                  "value": {
+                    "stringValue": "2026-12-06T00:00:00.000Z"
+                  }
+                },
+                {
+                  "key": "event.sequence",
+                  "value": {
+                    "intValue": "1"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "9d1b3f6d-f856-458a-9561-1191a27eaecf"
+                  }
+                },
+                {
+                  "key": "organization.id",
+                  "value": {
+                    "stringValue": "org-a10a500426af"
+                  }
+                },
+                {
+                  "key": "user.account_uuid",
+                  "value": {
+                    "stringValue": "c99f67c5-b404-4a59-ac2a-0c79aab6984c"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_xPWDqqYX"
+                  }
+                },
+                {
+                  "key": "terminal.type",
+                  "value": {
+                    "stringValue": "vscode"
+                  }
+                },
+                {
+                  "key": "prompt.id",
+                  "value": {
+                    "stringValue": "42cef4a3-da65-4b19-be93-1c453b1c41cc"
+                  }
+                },
+                {
+                  "key": "prompt_length",
+                  "value": {
+                    "intValue": "25"
+                  }
+                },
+                {
+                  "key": "prompt",
+                  "value": {
+                    "stringValue": "Can you deploy the order?"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796515200000000000",
+              "observedTimeUnixNano": "1796515200000000000",
+              "eventName": "claude_code.api_request_body",
+              "body": {
+                "stringValue": "claude_code.api_request_body"
+              },
+              "attributes": [
+                {
+                  "key": "event.name",
+                  "value": {
+                    "stringValue": "api_request_body"
+                  }
+                },
+                {
+                  "key": "event.timestamp",
+                  "value": {
+                    "stringValue": "2026-12-06T00:00:00.000Z"
+                  }
+                },
+                {
+                  "key": "event.sequence",
+                  "value": {
+                    "intValue": "2"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "9d1b3f6d-f856-458a-9561-1191a27eaecf"
+                  }
+                },
+                {
+                  "key": "organization.id",
+                  "value": {
+                    "stringValue": "org-a10a500426af"
+                  }
+                },
+                {
+                  "key": "user.account_uuid",
+                  "value": {
+                    "stringValue": "c99f67c5-b404-4a59-ac2a-0c79aab6984c"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_xPWDqqYX"
+                  }
+                },
+                {
+                  "key": "terminal.type",
+                  "value": {
+                    "stringValue": "vscode"
+                  }
+                },
+                {
+                  "key": "prompt.id",
+                  "value": {
+                    "stringValue": "42cef4a3-da65-4b19-be93-1c453b1c41cc"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "request_id",
+                  "value": {
+                    "stringValue": "req_uCu89LXRrejMqZG8WiBSY4Xm"
+                  }
+                },
+                {
+                  "key": "body",
+                  "value": {
+                    "stringValue": "{\"model\":\"claude-sonnet-4-5\",\"max_tokens\":4096,\"system\":[{\"type\":\"text\",\"text\":\"You are billing-bot, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Not this the region are response data read with query same shipping around be, you thanks a which tool as your.\\n2. Are you when test of are of how on store with version same budget in are load quick number then.\\n3. To of then as of state not a how report it or next the other token at it on.\\n4. Also task a only on server.\\n5. On the if more in your status.\\n6. The be that then to the task that number make to are would.\\n7. Like that quick or be a the tool, an all an thread an query you if please it to.\\n8. The read, payment use that to system the from.\\n9. A into same report error make from.\\n10. Of account for list body, valid token on here other.\\n11. Fast maybe failed have not it and session record it and more system not valid that by each large?\\n\\n# Retry\\n12. What the on also of field call what to clear would have a that build.\\n13. Receive it sure in issue, or of more window at.\\n14. Use failed verify the customer in need and will ensure parse be, around in from in of.\\n15. Cache of a to token more.\\n16. Plan from safe when config as not is is from the, they thread not there all?\\n17. An by what output stop build by the data what new there need, it new please safe create, new document.\\n18. In is under first they and current to there.\\n19. Value of customer price previous in region global have.\\n20. Local confirm or you in the table.\\n21. Over that for release which error it on exactly test.\\n22. Have usually use call be the storage.\\n\",\"cache_control\":{\"type\":\"ephemeral\"}}],\"tools\":[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"input_schema\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"input_schema\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"input_schema\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"input_schema\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}],\"messages\":[{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"Can you deploy the order?\"}]}],\"stream\":false}"
+                  }
+                },
+                {
+                  "key": "body_length",
+                  "value": {
+                    "intValue": "2567"
+                  }
+                },
+                {
+                  "key": "body_truncated",
+                  "value": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "key": "request_body_id",
+                  "value": {
+                    "stringValue": "rb_f504f5168bc86b28"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796515200970000000",
+              "observedTimeUnixNano": "1796515200970000000",
+              "eventName": "claude_code.api_error",
+              "body": {
+                "stringValue": "claude_code.api_error"
+              },
+              "attributes": [
+                {
+                  "key": "event.name",
+                  "value": {
+                    "stringValue": "api_error"
+                  }
+                },
+                {
+                  "key": "event.timestamp",
+                  "value": {
+                    "stringValue": "2026-12-06T00:00:00.970Z"
+                  }
+                },
+                {
+                  "key": "event.sequence",
+                  "value": {
+                    "intValue": "3"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "9d1b3f6d-f856-458a-9561-1191a27eaecf"
+                  }
+                },
+                {
+                  "key": "organization.id",
+                  "value": {
+                    "stringValue": "org-a10a500426af"
+                  }
+                },
+                {
+                  "key": "user.account_uuid",
+                  "value": {
+                    "stringValue": "c99f67c5-b404-4a59-ac2a-0c79aab6984c"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_xPWDqqYX"
+                  }
+                },
+                {
+                  "key": "terminal.type",
+                  "value": {
+                    "stringValue": "vscode"
+                  }
+                },
+                {
+                  "key": "prompt.id",
+                  "value": {
+                    "stringValue": "42cef4a3-da65-4b19-be93-1c453b1c41cc"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "error",
+                  "value": {
+                    "stringValue": "This request would exceed the rate limit for your organization. Please try again later."
+                  }
+                },
+                {
+                  "key": "status_code",
+                  "value": {
+                    "stringValue": "429"
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "970"
+                  }
+                },
+                {
+                  "key": "attempt",
+                  "value": {
+                    "intValue": "1"
+                  }
+                },
+                {
+                  "key": "request_id",
+                  "value": {
+                    "stringValue": "req_uCu89LXRrejMqZG8WiBSY4Xm"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796515202944000000",
+              "observedTimeUnixNano": "1796515202944000000",
+              "eventName": "claude_code.api_request_body",
+              "body": {
+                "stringValue": "claude_code.api_request_body"
+              },
+              "attributes": [
+                {
+                  "key": "event.name",
+                  "value": {
+                    "stringValue": "api_request_body"
+                  }
+                },
+                {
+                  "key": "event.timestamp",
+                  "value": {
+                    "stringValue": "2026-12-06T00:00:02.944Z"
+                  }
+                },
+                {
+                  "key": "event.sequence",
+                  "value": {
+                    "intValue": "4"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "9d1b3f6d-f856-458a-9561-1191a27eaecf"
+                  }
+                },
+                {
+                  "key": "organization.id",
+                  "value": {
+                    "stringValue": "org-a10a500426af"
+                  }
+                },
+                {
+                  "key": "user.account_uuid",
+                  "value": {
+                    "stringValue": "c99f67c5-b404-4a59-ac2a-0c79aab6984c"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_xPWDqqYX"
+                  }
+                },
+                {
+                  "key": "terminal.type",
+                  "value": {
+                    "stringValue": "vscode"
+                  }
+                },
+                {
+                  "key": "prompt.id",
+                  "value": {
+                    "stringValue": "42cef4a3-da65-4b19-be93-1c453b1c41cc"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "request_id",
+                  "value": {
+                    "stringValue": "req_qHpJmhjgplY6WUItCsgvW9jx"
+                  }
+                },
+                {
+                  "key": "body",
+                  "value": {
+                    "stringValue": "{\"model\":\"claude-sonnet-4-5\",\"max_tokens\":8192,\"system\":[{\"type\":\"text\",\"text\":\"You are billing-bot, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Not this the region are response data read with query same shipping around be, you thanks a which tool as your.\\n2. Are you when test of are of how on store with version same budget in are load quick number then.\\n3. To of then as of state not a how report it or next the other token at it on.\\n4. Also task a only on server.\\n5. On the if more in your status.\\n6. The be that then to the task that number make to are would.\\n7. Like that quick or be a the tool, an all an thread an query you if please it to.\\n8. The read, payment use that to system the from.\\n9. A into same report error make from.\\n10. Of account for list body, valid token on here other.\\n11. Fast maybe failed have not it and session record it and more system not valid that by each large?\\n\\n# Retry\\n12. What the on also of field call what to clear would have a that build.\\n13. Receive it sure in issue, or of more window at.\\n14. Use failed verify the customer in need and will ensure parse be, around in from in of.\\n15. Cache of a to token more.\\n16. Plan from safe when config as not is is from the, they thread not there all?\\n17. An by what output stop build by the data what new there need, it new please safe create, new document.\\n18. In is under first they and current to there.\\n19. Value of customer price previous in region global have.\\n20. Local confirm or you in the table.\\n21. Over that for release which error it on exactly test.\\n22. Have usually use call be the storage.\\n\",\"cache_control\":{\"type\":\"ephemeral\"}}],\"tools\":[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"input_schema\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"input_schema\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"input_schema\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"input_schema\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}],\"messages\":[{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"Can you deploy the order?\"}]}],\"stream\":false}"
+                  }
+                },
+                {
+                  "key": "body_length",
+                  "value": {
+                    "intValue": "2567"
+                  }
+                },
+                {
+                  "key": "body_truncated",
+                  "value": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "key": "request_body_id",
+                  "value": {
+                    "stringValue": "rb_87798654a6b5afd2"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796515203817000000",
+              "observedTimeUnixNano": "1796515203817000000",
+              "eventName": "claude_code.api_request",
+              "body": {
+                "stringValue": "claude_code.api_request"
+              },
+              "attributes": [
+                {
+                  "key": "event.name",
+                  "value": {
+                    "stringValue": "api_request"
+                  }
+                },
+                {
+                  "key": "event.timestamp",
+                  "value": {
+                    "stringValue": "2026-12-06T00:00:03.817Z"
+                  }
+                },
+                {
+                  "key": "event.sequence",
+                  "value": {
+                    "intValue": "5"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "9d1b3f6d-f856-458a-9561-1191a27eaecf"
+                  }
+                },
+                {
+                  "key": "organization.id",
+                  "value": {
+                    "stringValue": "org-a10a500426af"
+                  }
+                },
+                {
+                  "key": "user.account_uuid",
+                  "value": {
+                    "stringValue": "c99f67c5-b404-4a59-ac2a-0c79aab6984c"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_xPWDqqYX"
+                  }
+                },
+                {
+                  "key": "terminal.type",
+                  "value": {
+                    "stringValue": "vscode"
+                  }
+                },
+                {
+                  "key": "prompt.id",
+                  "value": {
+                    "stringValue": "42cef4a3-da65-4b19-be93-1c453b1c41cc"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "cost_usd",
+                  "value": {
+                    "doubleValue": 0.001851
+                  }
+                },
+                {
+                  "key": "cost_usd_micros",
+                  "value": {
+                    "intValue": "1851"
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "873"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "547"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "14"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "cache_creation_5m_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "cache_creation_1h_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "request_id",
+                  "value": {
+                    "stringValue": "req_qHpJmhjgplY6WUItCsgvW9jx"
+                  }
+                },
+                {
+                  "key": "speed",
+                  "value": {
+                    "stringValue": "normal"
+                  }
+                },
+                {
+                  "key": "query_source",
+                  "value": {
+                    "stringValue": "main"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796515203817000000",
+              "observedTimeUnixNano": "1796515203817000000",
+              "eventName": "claude_code.api_response_body",
+              "body": {
+                "stringValue": "claude_code.api_response_body"
+              },
+              "attributes": [
+                {
+                  "key": "event.name",
+                  "value": {
+                    "stringValue": "api_response_body"
+                  }
+                },
+                {
+                  "key": "event.timestamp",
+                  "value": {
+                    "stringValue": "2026-12-06T00:00:03.817Z"
+                  }
+                },
+                {
+                  "key": "event.sequence",
+                  "value": {
+                    "intValue": "6"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "9d1b3f6d-f856-458a-9561-1191a27eaecf"
+                  }
+                },
+                {
+                  "key": "organization.id",
+                  "value": {
+                    "stringValue": "org-a10a500426af"
+                  }
+                },
+                {
+                  "key": "user.account_uuid",
+                  "value": {
+                    "stringValue": "c99f67c5-b404-4a59-ac2a-0c79aab6984c"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_xPWDqqYX"
+                  }
+                },
+                {
+                  "key": "terminal.type",
+                  "value": {
+                    "stringValue": "vscode"
+                  }
+                },
+                {
+                  "key": "prompt.id",
+                  "value": {
+                    "stringValue": "42cef4a3-da65-4b19-be93-1c453b1c41cc"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "request_id",
+                  "value": {
+                    "stringValue": "req_qHpJmhjgplY6WUItCsgvW9jx"
+                  }
+                },
+                {
+                  "key": "body",
+                  "value": {
+                    "stringValue": "{\"id\":\"msg_01olOkboHwfwYA3aM6gIjjrq\",\"type\":\"message\",\"role\":\"assistant\",\"model\":\"claude-sonnet-4-5-20250929\",\"content\":[{\"type\":\"tool_use\",\"id\":\"toolu_01t4ho2qBWyk8xeuxf7PXIAu\",\"name\":\"lookup_order\",\"input\":{\"order_id\":\"A0000\"}}],\"stop_reason\":\"tool_use\",\"stop_sequence\":null,\"usage\":{\"input_tokens\":547,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":14}}"
+                  }
+                },
+                {
+                  "key": "body_length",
+                  "value": {
+                    "intValue": "385"
+                  }
+                },
+                {
+                  "key": "body_truncated",
+                  "value": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "key": "request_body_id",
+                  "value": {
+                    "stringValue": "rb_87798654a6b5afd2"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796515203836000000",
+              "observedTimeUnixNano": "1796515203836000000",
+              "eventName": "claude_code.tool_decision",
+              "body": {
+                "stringValue": "claude_code.tool_decision"
+              },
+              "attributes": [
+                {
+                  "key": "event.name",
+                  "value": {
+                    "stringValue": "tool_decision"
+                  }
+                },
+                {
+                  "key": "event.timestamp",
+                  "value": {
+                    "stringValue": "2026-12-06T00:00:03.836Z"
+                  }
+                },
+                {
+                  "key": "event.sequence",
+                  "value": {
+                    "intValue": "7"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "9d1b3f6d-f856-458a-9561-1191a27eaecf"
+                  }
+                },
+                {
+                  "key": "organization.id",
+                  "value": {
+                    "stringValue": "org-a10a500426af"
+                  }
+                },
+                {
+                  "key": "user.account_uuid",
+                  "value": {
+                    "stringValue": "c99f67c5-b404-4a59-ac2a-0c79aab6984c"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_xPWDqqYX"
+                  }
+                },
+                {
+                  "key": "terminal.type",
+                  "value": {
+                    "stringValue": "vscode"
+                  }
+                },
+                {
+                  "key": "prompt.id",
+                  "value": {
+                    "stringValue": "42cef4a3-da65-4b19-be93-1c453b1c41cc"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "lookup_order"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_01t4ho2qBWyk8xeuxf7PXIAu"
+                  }
+                },
+                {
+                  "key": "decision",
+                  "value": {
+                    "stringValue": "accept"
+                  }
+                },
+                {
+                  "key": "source",
+                  "value": {
+                    "stringValue": "user_temporary"
+                  }
+                },
+                {
+                  "key": "permission_mode",
+                  "value": {
+                    "stringValue": "default"
+                  }
+                },
+                {
+                  "key": "tool_parameters",
+                  "value": {
+                    "stringValue": "{\"order_id\":\"A0000\"}"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796515204192000000",
+              "observedTimeUnixNano": "1796515204192000000",
+              "eventName": "claude_code.tool_result",
+              "body": {
+                "stringValue": "claude_code.tool_result"
+              },
+              "attributes": [
+                {
+                  "key": "event.name",
+                  "value": {
+                    "stringValue": "tool_result"
+                  }
+                },
+                {
+                  "key": "event.timestamp",
+                  "value": {
+                    "stringValue": "2026-12-06T00:00:04.192Z"
+                  }
+                },
+                {
+                  "key": "event.sequence",
+                  "value": {
+                    "intValue": "8"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "9d1b3f6d-f856-458a-9561-1191a27eaecf"
+                  }
+                },
+                {
+                  "key": "organization.id",
+                  "value": {
+                    "stringValue": "org-a10a500426af"
+                  }
+                },
+                {
+                  "key": "user.account_uuid",
+                  "value": {
+                    "stringValue": "c99f67c5-b404-4a59-ac2a-0c79aab6984c"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_xPWDqqYX"
+                  }
+                },
+                {
+                  "key": "terminal.type",
+                  "value": {
+                    "stringValue": "vscode"
+                  }
+                },
+                {
+                  "key": "prompt.id",
+                  "value": {
+                    "stringValue": "42cef4a3-da65-4b19-be93-1c453b1c41cc"
+                  }
+                },
+                {
+                  "key": "tool_name",
+                  "value": {
+                    "stringValue": "lookup_order"
+                  }
+                },
+                {
+                  "key": "tool_use_id",
+                  "value": {
+                    "stringValue": "toolu_01t4ho2qBWyk8xeuxf7PXIAu"
+                  }
+                },
+                {
+                  "key": "success",
+                  "value": {
+                    "stringValue": "false"
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "356"
+                  }
+                },
+                {
+                  "key": "decision_type",
+                  "value": {
+                    "stringValue": "accept"
+                  }
+                },
+                {
+                  "key": "decision_source",
+                  "value": {
+                    "stringValue": "config"
+                  }
+                },
+                {
+                  "key": "tool_input_size_bytes",
+                  "value": {
+                    "intValue": "20"
+                  }
+                },
+                {
+                  "key": "tool_result_size_bytes",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "error_type",
+                  "value": {
+                    "stringValue": "ToolError"
+                  }
+                },
+                {
+                  "key": "error",
+                  "value": {
+                    "stringValue": "order A0000 not found"
+                  }
+                },
+                {
+                  "key": "tool_parameters",
+                  "value": {
+                    "stringValue": "{\"order_id\":\"A0000\"}"
+                  }
+                },
+                {
+                  "key": "tool_input",
+                  "value": {
+                    "stringValue": "{\"order_id\":\"A0000\"}"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796515204196000000",
+              "observedTimeUnixNano": "1796515204196000000",
+              "eventName": "claude_code.api_request_body",
+              "body": {
+                "stringValue": "claude_code.api_request_body"
+              },
+              "attributes": [
+                {
+                  "key": "event.name",
+                  "value": {
+                    "stringValue": "api_request_body"
+                  }
+                },
+                {
+                  "key": "event.timestamp",
+                  "value": {
+                    "stringValue": "2026-12-06T00:00:04.196Z"
+                  }
+                },
+                {
+                  "key": "event.sequence",
+                  "value": {
+                    "intValue": "9"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "9d1b3f6d-f856-458a-9561-1191a27eaecf"
+                  }
+                },
+                {
+                  "key": "organization.id",
+                  "value": {
+                    "stringValue": "org-a10a500426af"
+                  }
+                },
+                {
+                  "key": "user.account_uuid",
+                  "value": {
+                    "stringValue": "c99f67c5-b404-4a59-ac2a-0c79aab6984c"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_xPWDqqYX"
+                  }
+                },
+                {
+                  "key": "terminal.type",
+                  "value": {
+                    "stringValue": "vscode"
+                  }
+                },
+                {
+                  "key": "prompt.id",
+                  "value": {
+                    "stringValue": "42cef4a3-da65-4b19-be93-1c453b1c41cc"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "request_id",
+                  "value": {
+                    "stringValue": "req_hcdyOz5ohxkmccCT8kt2AEiK"
+                  }
+                },
+                {
+                  "key": "body",
+                  "value": {
+                    "stringValue": "{\"model\":\"claude-sonnet-4-5\",\"max_tokens\":4096,\"system\":[{\"type\":\"text\",\"text\":\"You are billing-bot, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Not this the region are response data read with query same shipping around be, you thanks a which tool as your.\\n2. Are you when test of are of how on store with version same budget in are load quick number then.\\n3. To of then as of state not a how report it or next the other token at it on.\\n4. Also task a only on server.\\n5. On the if more in your status.\\n6. The be that then to the task that number make to are would.\\n7. Like that quick or be a the tool, an all an thread an query you if please it to.\\n8. The read, payment use that to system the from.\\n9. A into same report error make from.\\n10. Of account for list body, valid token on here other.\\n11. Fast maybe failed have not it and session record it and more system not valid that by each large?\\n\\n# Retry\\n12. What the on also of field call what to clear would have a that build.\\n13. Receive it sure in issue, or of more window at.\\n14. Use failed verify the customer in need and will ensure parse be, around in from in of.\\n15. Cache of a to token more.\\n16. Plan from safe when config as not is is from the, they thread not there all?\\n17. An by what output stop build by the data what new there need, it new please safe create, new document.\\n18. In is under first they and current to there.\\n19. Value of customer price previous in region global have.\\n20. Local confirm or you in the table.\\n21. Over that for release which error it on exactly test.\\n22. Have usually use call be the storage.\\n\",\"cache_control\":{\"type\":\"ephemeral\"}}],\"tools\":[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"input_schema\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"input_schema\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"input_schema\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"input_schema\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}],\"messages\":[{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"Can you deploy the order?\"}]},{\"role\":\"assistant\",\"content\":[{\"type\":\"tool_use\",\"id\":\"toolu_01t4ho2qBWyk8xeuxf7PXIAu\",\"name\":\"lookup_order\",\"input\":{\"order_id\":\"A0000\"}}]},{\"role\":\"user\",\"content\":[{\"type\":\"tool_result\",\"tool_use_id\":\"toolu_01t4ho2qBWyk8xeuxf7PXIAu\",\"content\":\"Error: order A0000 not found\"}]}],\"stream\":false}"
+                  }
+                },
+                {
+                  "key": "body_length",
+                  "value": {
+                    "intValue": "2848"
+                  }
+                },
+                {
+                  "key": "body_truncated",
+                  "value": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "key": "request_body_id",
+                  "value": {
+                    "stringValue": "rb_65671d0d307cfee8"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796515205314000000",
+              "observedTimeUnixNano": "1796515205314000000",
+              "eventName": "claude_code.api_request",
+              "body": {
+                "stringValue": "claude_code.api_request"
+              },
+              "attributes": [
+                {
+                  "key": "event.name",
+                  "value": {
+                    "stringValue": "api_request"
+                  }
+                },
+                {
+                  "key": "event.timestamp",
+                  "value": {
+                    "stringValue": "2026-12-06T00:00:05.314Z"
+                  }
+                },
+                {
+                  "key": "event.sequence",
+                  "value": {
+                    "intValue": "10"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "9d1b3f6d-f856-458a-9561-1191a27eaecf"
+                  }
+                },
+                {
+                  "key": "organization.id",
+                  "value": {
+                    "stringValue": "org-a10a500426af"
+                  }
+                },
+                {
+                  "key": "user.account_uuid",
+                  "value": {
+                    "stringValue": "c99f67c5-b404-4a59-ac2a-0c79aab6984c"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_xPWDqqYX"
+                  }
+                },
+                {
+                  "key": "terminal.type",
+                  "value": {
+                    "stringValue": "vscode"
+                  }
+                },
+                {
+                  "key": "prompt.id",
+                  "value": {
+                    "stringValue": "42cef4a3-da65-4b19-be93-1c453b1c41cc"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "cost_usd",
+                  "value": {
+                    "doubleValue": 0.001956
+                  }
+                },
+                {
+                  "key": "cost_usd_micros",
+                  "value": {
+                    "intValue": "1956"
+                  }
+                },
+                {
+                  "key": "duration_ms",
+                  "value": {
+                    "intValue": "1118"
+                  }
+                },
+                {
+                  "key": "input_tokens",
+                  "value": {
+                    "intValue": "582"
+                  }
+                },
+                {
+                  "key": "output_tokens",
+                  "value": {
+                    "intValue": "14"
+                  }
+                },
+                {
+                  "key": "cache_read_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "cache_creation_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "cache_creation_5m_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "cache_creation_1h_tokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "request_id",
+                  "value": {
+                    "stringValue": "req_hcdyOz5ohxkmccCT8kt2AEiK"
+                  }
+                },
+                {
+                  "key": "speed",
+                  "value": {
+                    "stringValue": "normal"
+                  }
+                },
+                {
+                  "key": "query_source",
+                  "value": {
+                    "stringValue": "main"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796515205314000000",
+              "observedTimeUnixNano": "1796515205314000000",
+              "eventName": "claude_code.api_response_body",
+              "body": {
+                "stringValue": "claude_code.api_response_body"
+              },
+              "attributes": [
+                {
+                  "key": "event.name",
+                  "value": {
+                    "stringValue": "api_response_body"
+                  }
+                },
+                {
+                  "key": "event.timestamp",
+                  "value": {
+                    "stringValue": "2026-12-06T00:00:05.314Z"
+                  }
+                },
+                {
+                  "key": "event.sequence",
+                  "value": {
+                    "intValue": "11"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "9d1b3f6d-f856-458a-9561-1191a27eaecf"
+                  }
+                },
+                {
+                  "key": "organization.id",
+                  "value": {
+                    "stringValue": "org-a10a500426af"
+                  }
+                },
+                {
+                  "key": "user.account_uuid",
+                  "value": {
+                    "stringValue": "c99f67c5-b404-4a59-ac2a-0c79aab6984c"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_xPWDqqYX"
+                  }
+                },
+                {
+                  "key": "terminal.type",
+                  "value": {
+                    "stringValue": "vscode"
+                  }
+                },
+                {
+                  "key": "prompt.id",
+                  "value": {
+                    "stringValue": "42cef4a3-da65-4b19-be93-1c453b1c41cc"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "request_id",
+                  "value": {
+                    "stringValue": "req_hcdyOz5ohxkmccCT8kt2AEiK"
+                  }
+                },
+                {
+                  "key": "body",
+                  "value": {
+                    "stringValue": "{\"id\":\"msg_011qpyHF47icxG0MVHCaDI8X\",\"type\":\"message\",\"role\":\"assistant\",\"model\":\"claude-sonnet-4-5-20250929\",\"content\":[{\"type\":\"text\",\"text\":\"I could not find order A0000. Please check the number.\"}],\"stop_reason\":\"end_turn\",\"stop_sequence\":null,\"usage\":{\"input_tokens\":582,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":14}}"
+                  }
+                },
+                {
+                  "key": "body_length",
+                  "value": {
+                    "intValue": "356"
+                  }
+                },
+                {
+                  "key": "body_truncated",
+                  "value": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "key": "request_body_id",
+                  "value": {
+                    "stringValue": "rb_65671d0d307cfee8"
+                  }
+                }
+              ]
+            },
+            {
+              "timeUnixNano": "1796515205314000000",
+              "observedTimeUnixNano": "1796515205314000000",
+              "eventName": "claude_code.assistant_response",
+              "body": {
+                "stringValue": "claude_code.assistant_response"
+              },
+              "attributes": [
+                {
+                  "key": "event.name",
+                  "value": {
+                    "stringValue": "assistant_response"
+                  }
+                },
+                {
+                  "key": "event.timestamp",
+                  "value": {
+                    "stringValue": "2026-12-06T00:00:05.314Z"
+                  }
+                },
+                {
+                  "key": "event.sequence",
+                  "value": {
+                    "intValue": "12"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "9d1b3f6d-f856-458a-9561-1191a27eaecf"
+                  }
+                },
+                {
+                  "key": "organization.id",
+                  "value": {
+                    "stringValue": "org-a10a500426af"
+                  }
+                },
+                {
+                  "key": "user.account_uuid",
+                  "value": {
+                    "stringValue": "c99f67c5-b404-4a59-ac2a-0c79aab6984c"
+                  }
+                },
+                {
+                  "key": "user.id",
+                  "value": {
+                    "stringValue": "user_xPWDqqYX"
+                  }
+                },
+                {
+                  "key": "terminal.type",
+                  "value": {
+                    "stringValue": "vscode"
+                  }
+                },
+                {
+                  "key": "prompt.id",
+                  "value": {
+                    "stringValue": "42cef4a3-da65-4b19-be93-1c453b1c41cc"
+                  }
+                },
+                {
+                  "key": "response_length",
+                  "value": {
+                    "intValue": "54"
+                  }
+                },
+                {
+                  "key": "model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "request_id",
+                  "value": {
+                    "stringValue": "req_hcdyOz5ohxkmccCT8kt2AEiK"
+                  }
+                },
+                {
+                  "key": "query_source",
+                  "value": {
+                    "stringValue": "main"
+                  }
+                },
+                {
+                  "key": "response",
+                  "value": {
+                    "stringValue": "I could not find order A0000. Please check the number."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

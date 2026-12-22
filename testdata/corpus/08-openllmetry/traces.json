@@ -1,0 +1,537 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "order-assistant"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "python"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "1.42.1"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "traceloop.tracer",
+            "version": "0.63.1"
+          },
+          "spans": [
+            {
+              "traceId": "029c2f87b10d92ede62489decbea3cb7",
+              "spanId": "653e1b0a44a3243c",
+              "parentSpanId": "dcdaab02afab8aee",
+              "flags": 257,
+              "name": "search_docs.tool",
+              "kind": 1,
+              "startTimeUnixNano": "1796169601331000000",
+              "endTimeUnixNano": "1796169602884000000",
+              "attributes": [
+                {
+                  "key": "traceloop.span.kind",
+                  "value": {
+                    "stringValue": "tool"
+                  }
+                },
+                {
+                  "key": "traceloop.entity.name",
+                  "value": {
+                    "stringValue": "search_docs"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.name",
+                  "value": {
+                    "stringValue": "search_docs"
+                  }
+                },
+                {
+                  "key": "traceloop.workflow.name",
+                  "value": {
+                    "stringValue": "order_assistant_flow"
+                  }
+                },
+                {
+                  "key": "traceloop.entity.path",
+                  "value": {
+                    "stringValue": "order_assistant_flow.answer_question"
+                  }
+                },
+                {
+                  "key": "traceloop.association.properties.session_id",
+                  "value": {
+                    "stringValue": "0538a639-8951-4d58-8823-ec2dbd5ce3e4"
+                  }
+                },
+                {
+                  "key": "traceloop.association.properties.user_id",
+                  "value": {
+                    "stringValue": "user_gm2PydUV"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "0538a639-8951-4d58-8823-ec2dbd5ce3e4"
+                  }
+                },
+                {
+                  "key": "traceloop.entity.input",
+                  "value": {
+                    "stringValue": "{\"args\":[],\"kwargs\":{\"query\":\"New value header just user after which of weather for how from.\",\"top_k\":3}}"
+                  }
+                },
+                {
+                  "key": "traceloop.entity.output",
+                  "value": {
+                    "stringValue": "[{\"id\":\"doc-3239\",\"score\":0.9,\"text\":\"New there account to an should data it for issue user new each in. String is city config the also state at that, in which store. Field when they estimate by you return with or with about each config simple.\"},{\"id\":\"doc-1026\",\"score\":0.83,\"text\":\"User shipping they or token and some with of instead. While large just, new, which as, just request system, from will the and task again more at.\"},{\"id\":\"doc-7143\",\"score\":0.76,\"text\":\"With the, type have you one because to change they or the what, that small agent query context model.\\n\\nCreate request have make the how that they with for start be token the. That done still early section time so that some a so this when message.\\n\\nIs in is early, simple we around are also, only a record which payment estimate will is is there to. By error the describe, by would, as can when.\"},{\"id\":\"doc-5474\",\"score\":0.69,\"text\":\"Order so output a be have.\\n\\nHeader describe the to, each time this version to build, often while remove this to can so?\"}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "029c2f87b10d92ede62489decbea3cb7",
+              "spanId": "dcdaab02afab8aee",
+              "parentSpanId": "6c5f3e4d4102bcd7",
+              "flags": 257,
+              "name": "answer_question.task",
+              "kind": 1,
+              "startTimeUnixNano": "1796169600000001000",
+              "endTimeUnixNano": "1796169603903999000",
+              "attributes": [
+                {
+                  "key": "traceloop.span.kind",
+                  "value": {
+                    "stringValue": "task"
+                  }
+                },
+                {
+                  "key": "traceloop.entity.name",
+                  "value": {
+                    "stringValue": "answer_question"
+                  }
+                },
+                {
+                  "key": "traceloop.workflow.name",
+                  "value": {
+                    "stringValue": "order_assistant_flow"
+                  }
+                },
+                {
+                  "key": "traceloop.entity.path",
+                  "value": {
+                    "stringValue": "order_assistant_flow"
+                  }
+                },
+                {
+                  "key": "traceloop.association.properties.session_id",
+                  "value": {
+                    "stringValue": "0538a639-8951-4d58-8823-ec2dbd5ce3e4"
+                  }
+                },
+                {
+                  "key": "traceloop.association.properties.user_id",
+                  "value": {
+                    "stringValue": "user_gm2PydUV"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "0538a639-8951-4d58-8823-ec2dbd5ce3e4"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "029c2f87b10d92ede62489decbea3cb7",
+              "spanId": "6c5f3e4d4102bcd7",
+              "flags": 257,
+              "name": "order_assistant_flow.workflow",
+              "kind": 1,
+              "startTimeUnixNano": "1796169600000000000",
+              "endTimeUnixNano": "1796169603904000000",
+              "attributes": [
+                {
+                  "key": "traceloop.span.kind",
+                  "value": {
+                    "stringValue": "workflow"
+                  }
+                },
+                {
+                  "key": "traceloop.entity.name",
+                  "value": {
+                    "stringValue": "order_assistant_flow"
+                  }
+                },
+                {
+                  "key": "traceloop.workflow.name",
+                  "value": {
+                    "stringValue": "order_assistant_flow"
+                  }
+                },
+                {
+                  "key": "traceloop.association.properties.session_id",
+                  "value": {
+                    "stringValue": "0538a639-8951-4d58-8823-ec2dbd5ce3e4"
+                  }
+                },
+                {
+                  "key": "traceloop.association.properties.user_id",
+                  "value": {
+                    "stringValue": "user_gm2PydUV"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "0538a639-8951-4d58-8823-ec2dbd5ce3e4"
+                  }
+                },
+                {
+                  "key": "traceloop.entity.input",
+                  "value": {
+                    "stringValue": "{\"args\":[],\"kwargs\":{\"question\":\"Why does the weather widget fail after the last this?\"}}"
+                  }
+                },
+                {
+                  "key": "traceloop.entity.output",
+                  "value": {
+                    "stringValue": "\"Use number can, a commit test public, user return or local summary usually stream as of save.\\n\\nThey change parse however you so and it.\\n\\nYou a, verify the at a value to status timeout is at, model the server in it in it where by.\""
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scope": {
+            "name": "opentelemetry.instrumentation.openai.v1",
+            "version": "0.63.1"
+          },
+          "spans": [
+            {
+              "traceId": "029c2f87b10d92ede62489decbea3cb7",
+              "spanId": "cb6981e6d5d07281",
+              "parentSpanId": "dcdaab02afab8aee",
+              "flags": 257,
+              "name": "openai.chat",
+              "kind": 3,
+              "startTimeUnixNano": "1796169600000000000",
+              "endTimeUnixNano": "1796169601324000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "4096"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.7
+                  }
+                },
+                {
+                  "key": "gen_ai.is_streaming",
+                  "value": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "key": "gen_ai.openai.api_base",
+                  "value": {
+                    "stringValue": "https://api.openai.com/v1/"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "traceloop.workflow.name",
+                  "value": {
+                    "stringValue": "order_assistant_flow"
+                  }
+                },
+                {
+                  "key": "traceloop.entity.path",
+                  "value": {
+                    "stringValue": "order_assistant_flow.answer_question"
+                  }
+                },
+                {
+                  "key": "traceloop.association.properties.session_id",
+                  "value": {
+                    "stringValue": "0538a639-8951-4d58-8823-ec2dbd5ce3e4"
+                  }
+                },
+                {
+                  "key": "traceloop.association.properties.user_id",
+                  "value": {
+                    "stringValue": "user_gm2PydUV"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "0538a639-8951-4d58-8823-ec2dbd5ce3e4"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "chatcmpl-kT2bdwgnlrVkgJqC9PAgNrYvlA1cS"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "249"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "30"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.total_tokens",
+                  "value": {
+                    "intValue": "279"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "tool_calls"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"system\",\"parts\":[{\"type\":\"text\",\"content\":\"You are order-assistant, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Parse and slow from here and still a.\\n2. Not more memory there as so of version over.\\n3. An by this review event user there one.\\n4. On as are not change this local batch estimate you that, at a exactly section document.\\n\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Why does the weather widget fail after the last this?\"}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_43OqXFuW0RVxb4V7ADhBkaPV\",\"name\":\"search_docs\",\"arguments\":{\"query\":\"New value header just user after which of weather for how from.\",\"top_k\":3}}],\"finish_reason\":\"tool_calls\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"type\":\"function\",\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"type\":\"function\",\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"type\":\"function\",\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}]"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "029c2f87b10d92ede62489decbea3cb7",
+              "spanId": "905c5c11f7a9625d",
+              "parentSpanId": "dcdaab02afab8aee",
+              "flags": 257,
+              "name": "openai.chat",
+              "kind": 3,
+              "startTimeUnixNano": "1796169602891000000",
+              "endTimeUnixNano": "1796169603903000000",
+              "attributes": [
+                {
+                  "key": "gen_ai.provider.name",
+                  "value": {
+                    "stringValue": "openai"
+                  }
+                },
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "chat"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.7
+                  }
+                },
+                {
+                  "key": "gen_ai.is_streaming",
+                  "value": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "key": "gen_ai.openai.api_base",
+                  "value": {
+                    "stringValue": "https://api.openai.com/v1/"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "support_agent"
+                  }
+                },
+                {
+                  "key": "traceloop.workflow.name",
+                  "value": {
+                    "stringValue": "order_assistant_flow"
+                  }
+                },
+                {
+                  "key": "traceloop.entity.path",
+                  "value": {
+                    "stringValue": "order_assistant_flow.answer_question"
+                  }
+                },
+                {
+                  "key": "traceloop.association.properties.session_id",
+                  "value": {
+                    "stringValue": "0538a639-8951-4d58-8823-ec2dbd5ce3e4"
+                  }
+                },
+                {
+                  "key": "traceloop.association.properties.user_id",
+                  "value": {
+                    "stringValue": "user_gm2PydUV"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "0538a639-8951-4d58-8823-ec2dbd5ce3e4"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "gpt-4.1"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "chatcmpl-xmL3rSus4pm0alvrXxBmauUFVkIZn"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "552"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "58"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.total_tokens",
+                  "value": {
+                    "intValue": "610"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"system\",\"parts\":[{\"type\":\"text\",\"content\":\"You are order-assistant, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. Parse and slow from here and still a.\\n2. Not more memory there as so of version over.\\n3. An by this review event user there one.\\n4. On as are not change this local batch estimate you that, at a exactly section document.\\n\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"Why does the weather widget fail after the last this?\"}]},{\"role\":\"assistant\",\"parts\":[{\"type\":\"tool_call\",\"id\":\"call_43OqXFuW0RVxb4V7ADhBkaPV\",\"name\":\"search_docs\",\"arguments\":{\"query\":\"New value header just user after which of weather for how from.\",\"top_k\":3}}]},{\"role\":\"tool\",\"parts\":[{\"type\":\"tool_call_response\",\"id\":\"call_43OqXFuW0RVxb4V7ADhBkaPV\",\"response\":[{\"id\":\"doc-3239\",\"score\":0.9,\"text\":\"New there account to an should data it for issue user new each in. String is city config the also state at that, in which store. Field when they estimate by you return with or with about each config simple.\"},{\"id\":\"doc-1026\",\"score\":0.83,\"text\":\"User shipping they or token and some with of instead. While large just, new, which as, just request system, from will the and task again more at.\"},{\"id\":\"doc-7143\",\"score\":0.76,\"text\":\"With the, type have you one because to change they or the what, that small agent query context model.\\n\\nCreate request have make the how that they with for start be token the. That done still early section time so that some a so this when message.\\n\\nIs in is early, simple we around are also, only a record which payment estimate will is is there to. By error the describe, by would, as can when.\"},{\"id\":\"doc-5474\",\"score\":0.69,\"text\":\"Order so output a be have.\\n\\nHeader describe the to, each time this version to build, often while remove this to can so?\"}]}]}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"Use number can, a commit test public, user return or local summary usually stream as of save.\\n\\nThey change parse however you so and it.\\n\\nYou a, verify the at a value to status timeout is at, model the server in it in it where by.\"}],\"finish_reason\":\"stop\"}]"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.definitions",
+                  "value": {
+                    "stringValue": "[{\"type\":\"function\",\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\",\"description\":\"City name\"}},\"required\":[\"city\"]}},{\"type\":\"function\",\"name\":\"lookup_order\",\"description\":\"Look up an order by id.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"order_id\":{\"type\":\"string\"}},\"required\":[\"order_id\"]}},{\"type\":\"function\",\"name\":\"search_docs\",\"description\":\"Search the knowledge base.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"query\":{\"type\":\"string\"},\"top_k\":{\"type\":\"integer\",\"default\":3}},\"required\":[\"query\"]}},{\"type\":\"function\",\"name\":\"create_ticket\",\"description\":\"Create a support ticket.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"priority\":{\"type\":\"string\",\"enum\":[\"low\",\"normal\",\"high\"]}},\"required\":[\"title\"]}}]"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

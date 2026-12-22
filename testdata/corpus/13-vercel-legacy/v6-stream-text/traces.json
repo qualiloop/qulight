@@ -1,0 +1,741 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "next-app"
+            }
+          },
+          {
+            "key": "telemetry.sdk.language",
+            "value": {
+              "stringValue": "nodejs"
+            }
+          },
+          {
+            "key": "telemetry.sdk.name",
+            "value": {
+              "stringValue": "opentelemetry"
+            }
+          },
+          {
+            "key": "telemetry.sdk.version",
+            "value": {
+              "stringValue": "2.2.0"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "ai"
+          },
+          "spans": [
+            {
+              "traceId": "9d8d4763443397f39409c815e0e28981",
+              "spanId": "f35f13c3f36e93e1",
+              "parentSpanId": "cd294bcbd78fbbb8",
+              "flags": 257,
+              "name": "ai.streamText.doStream",
+              "kind": 1,
+              "startTimeUnixNano": "1796223600000000000",
+              "endTimeUnixNano": "1796223601763000000",
+              "attributes": [
+                {
+                  "key": "operation.name",
+                  "value": {
+                    "stringValue": "ai.streamText.doStream chat-agent"
+                  }
+                },
+                {
+                  "key": "resource.name",
+                  "value": {
+                    "stringValue": "chat-agent"
+                  }
+                },
+                {
+                  "key": "ai.operationId",
+                  "value": {
+                    "stringValue": "ai.streamText.doStream"
+                  }
+                },
+                {
+                  "key": "ai.telemetry.functionId",
+                  "value": {
+                    "stringValue": "chat-agent"
+                  }
+                },
+                {
+                  "key": "ai.telemetry.metadata.sessionId",
+                  "value": {
+                    "stringValue": "47c12211-63ec-4b95-9111-0b5407efa118"
+                  }
+                },
+                {
+                  "key": "ai.telemetry.metadata.userId",
+                  "value": {
+                    "stringValue": "user_nY4eexhX"
+                  }
+                },
+                {
+                  "key": "ai.model.id",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "ai.model.provider",
+                  "value": {
+                    "stringValue": "anthropic.messages"
+                  }
+                },
+                {
+                  "key": "ai.settings.maxRetries",
+                  "value": {
+                    "intValue": "2"
+                  }
+                },
+                {
+                  "key": "ai.settings.maxOutputTokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "ai.prompt.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"system\",\"content\":\"You are next-app, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. We to you in when message response, it data quick some a change default current an.\\n2. The to model, when and it.\\n3. Of for around you first how and order not new field.\\n4. On are when not same state are time list call to context time query is by late describe.\\n5. Are but of data or and these to.\\n6. Of there window report time and in often some these system that a in index this will change.\\n7. Until the as answer is is token storage, model in read cache of new are until in.\\n8. For the it and if which of with call budget on value more for in, this confirm.\\n9. While shipping as it each your, into more it to client test it for, a on they a.\\n10. What update, against be model have not if with you an storage thanks be same an of.\\n11. When start test, to which string timeout but, for is index as would all header.\\n\\n# A\\n12. It the, the time wrong result handle.\\n\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"Can you migrate the shopping cart? Are history early function would, in function would by test error be input. Report is we not should, that handle tool through simple here also on between or which. Can delete, with chunk send all string should the these cache at.\"}]}]"
+                  }
+                },
+                {
+                  "key": "ai.prompt.tools",
+                  "value": {
+                    "arrayValue": {
+                      "values": []
+                    }
+                  }
+                },
+                {
+                  "key": "ai.prompt.toolChoice",
+                  "value": {
+                    "stringValue": "{\"type\":\"auto\"}"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic.messages"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.2
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "ai.response.text",
+                  "value": {
+                    "stringValue": "Window more a so will should on commit with of it is. But system other payment because in to of use confirm of your an without that on. Just return about deploy in into it this maybe, we as already the the? Response server current, into for from that remote within to so service. Plan not current use save the of return be will. At of about task with describe, measure output window within, small when list only by in in. Verify not, this in file fix a. On you it will render the the in all when and section you into would an reason need what store there."
+                  }
+                },
+                {
+                  "key": "ai.response.finishReason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "ai.response.id",
+                  "value": {
+                    "stringValue": "msg_012psDVLN0cF7bX1AoKtdTUO"
+                  }
+                },
+                {
+                  "key": "ai.response.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5-20250929"
+                  }
+                },
+                {
+                  "key": "ai.response.timestamp",
+                  "value": {
+                    "stringValue": "2026-12-02T15:00:00.000Z"
+                  }
+                },
+                {
+                  "key": "ai.response.providerMetadata",
+                  "value": {
+                    "stringValue": "{\"anthropic\":{\"cacheCreationInputTokens\":0,\"cacheReadInputTokens\":0}}"
+                  }
+                },
+                {
+                  "key": "ai.usage.inputTokens",
+                  "value": {
+                    "intValue": "309"
+                  }
+                },
+                {
+                  "key": "ai.usage.outputTokens",
+                  "value": {
+                    "intValue": "139"
+                  }
+                },
+                {
+                  "key": "ai.usage.totalTokens",
+                  "value": {
+                    "intValue": "448"
+                  }
+                },
+                {
+                  "key": "ai.usage.reasoningTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ai.usage.cachedInputTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ai.usage.inputTokenDetails.noCacheTokens",
+                  "value": {
+                    "intValue": "309"
+                  }
+                },
+                {
+                  "key": "ai.usage.inputTokenDetails.cacheReadTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ai.usage.inputTokenDetails.cacheWriteTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ai.usage.outputTokenDetails.textTokens",
+                  "value": {
+                    "intValue": "139"
+                  }
+                },
+                {
+                  "key": "ai.usage.outputTokenDetails.reasoningTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.finish_reasons",
+                  "value": {
+                    "arrayValue": {
+                      "values": [
+                        {
+                          "stringValue": "stop"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "key": "gen_ai.response.id",
+                  "value": {
+                    "stringValue": "msg_012psDVLN0cF7bX1AoKtdTUO"
+                  }
+                },
+                {
+                  "key": "gen_ai.response.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5-20250929"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "intValue": "309"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "intValue": "139"
+                  }
+                },
+                {
+                  "key": "ai.response.msToFirstChunk",
+                  "value": {
+                    "doubleValue": 650.0
+                  }
+                },
+                {
+                  "key": "ai.response.msToFinish",
+                  "value": {
+                    "doubleValue": 1763.0
+                  }
+                },
+                {
+                  "key": "ai.response.avgOutputTokensPerSecond",
+                  "value": {
+                    "doubleValue": 78.8
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "timeUnixNano": "1796223600650000000",
+                  "name": "ai.stream.firstChunk",
+                  "attributes": [
+                    {
+                      "key": "ai.response.msToFirstChunk",
+                      "value": {
+                        "doubleValue": 650.0
+                      }
+                    }
+                  ]
+                },
+                {
+                  "timeUnixNano": "1796223601763000000",
+                  "name": "ai.stream.finish"
+                }
+              ]
+            },
+            {
+              "traceId": "9d8d4763443397f39409c815e0e28981",
+              "spanId": "cd294bcbd78fbbb8",
+              "flags": 257,
+              "name": "ai.streamText",
+              "kind": 1,
+              "startTimeUnixNano": "1796223600000000000",
+              "endTimeUnixNano": "1796223601770000000",
+              "attributes": [
+                {
+                  "key": "operation.name",
+                  "value": {
+                    "stringValue": "ai.streamText chat-agent"
+                  }
+                },
+                {
+                  "key": "resource.name",
+                  "value": {
+                    "stringValue": "chat-agent"
+                  }
+                },
+                {
+                  "key": "ai.operationId",
+                  "value": {
+                    "stringValue": "ai.streamText"
+                  }
+                },
+                {
+                  "key": "ai.telemetry.functionId",
+                  "value": {
+                    "stringValue": "chat-agent"
+                  }
+                },
+                {
+                  "key": "ai.telemetry.metadata.sessionId",
+                  "value": {
+                    "stringValue": "47c12211-63ec-4b95-9111-0b5407efa118"
+                  }
+                },
+                {
+                  "key": "ai.telemetry.metadata.userId",
+                  "value": {
+                    "stringValue": "user_nY4eexhX"
+                  }
+                },
+                {
+                  "key": "ai.model.id",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "ai.model.provider",
+                  "value": {
+                    "stringValue": "anthropic.messages"
+                  }
+                },
+                {
+                  "key": "ai.settings.maxRetries",
+                  "value": {
+                    "intValue": "2"
+                  }
+                },
+                {
+                  "key": "ai.settings.maxOutputTokens",
+                  "value": {
+                    "intValue": "32000"
+                  }
+                },
+                {
+                  "key": "ai.prompt",
+                  "value": {
+                    "stringValue": "{\"system\":\"You are next-app, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. We to you in when message response, it data quick some a change default current an.\\n2. The to model, when and it.\\n3. Of for around you first how and order not new field.\\n4. On are when not same state are time list call to context time query is by late describe.\\n5. Are but of data or and these to.\\n6. Of there window report time and in often some these system that a in index this will change.\\n7. Until the as answer is is token storage, model in read cache of new are until in.\\n8. For the it and if which of with call budget on value more for in, this confirm.\\n9. While shipping as it each your, into more it to client test it for, a on they a.\\n10. What update, against be model have not if with you an storage thanks be same an of.\\n11. When start test, to which string timeout but, for is index as would all header.\\n\\n# A\\n12. It the, the time wrong result handle.\\n\",\"messages\":[{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"Can you migrate the shopping cart? Are history early function would, in function would by test error be input. Report is we not should, that handle tool through simple here also on between or which. Can delete, with chunk send all string should the these cache at.\"}]}]}"
+                  }
+                },
+                {
+                  "key": "ai.response.text",
+                  "value": {
+                    "stringValue": "Window more a so will should on commit with of it is. But system other payment because in to of use confirm of your an without that on. Just return about deploy in into it this maybe, we as already the the? Response server current, into for from that remote within to so service. Plan not current use save the of return be will. At of about task with describe, measure output window within, small when list only by in in. Verify not, this in file fix a. On you it will render the the in all when and section you into would an reason need what store there."
+                  }
+                },
+                {
+                  "key": "ai.response.finishReason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "ai.usage.inputTokens",
+                  "value": {
+                    "intValue": "309"
+                  }
+                },
+                {
+                  "key": "ai.usage.outputTokens",
+                  "value": {
+                    "intValue": "139"
+                  }
+                },
+                {
+                  "key": "ai.usage.totalTokens",
+                  "value": {
+                    "intValue": "448"
+                  }
+                },
+                {
+                  "key": "ai.usage.reasoningTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ai.usage.cachedInputTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ai.usage.inputTokenDetails.noCacheTokens",
+                  "value": {
+                    "intValue": "309"
+                  }
+                },
+                {
+                  "key": "ai.usage.inputTokenDetails.cacheReadTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ai.usage.inputTokenDetails.cacheWriteTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ai.usage.outputTokenDetails.textTokens",
+                  "value": {
+                    "intValue": "139"
+                  }
+                },
+                {
+                  "key": "ai.usage.outputTokenDetails.reasoningTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "efa4a5dd7e1b2c9177dcec72aed18f15",
+              "spanId": "54a9758ead5cec7a",
+              "parentSpanId": "1b7b5ae157885b2f",
+              "flags": 257,
+              "name": "ai.streamText.doStream",
+              "kind": 1,
+              "startTimeUnixNano": "1796223610771000000",
+              "endTimeUnixNano": "1796223611785000000",
+              "attributes": [
+                {
+                  "key": "operation.name",
+                  "value": {
+                    "stringValue": "ai.streamText.doStream chat-agent"
+                  }
+                },
+                {
+                  "key": "resource.name",
+                  "value": {
+                    "stringValue": "chat-agent"
+                  }
+                },
+                {
+                  "key": "ai.operationId",
+                  "value": {
+                    "stringValue": "ai.streamText.doStream"
+                  }
+                },
+                {
+                  "key": "ai.telemetry.functionId",
+                  "value": {
+                    "stringValue": "chat-agent"
+                  }
+                },
+                {
+                  "key": "ai.telemetry.metadata.sessionId",
+                  "value": {
+                    "stringValue": "47c12211-63ec-4b95-9111-0b5407efa118"
+                  }
+                },
+                {
+                  "key": "ai.telemetry.metadata.userId",
+                  "value": {
+                    "stringValue": "user_nY4eexhX"
+                  }
+                },
+                {
+                  "key": "ai.model.id",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "ai.model.provider",
+                  "value": {
+                    "stringValue": "anthropic.messages"
+                  }
+                },
+                {
+                  "key": "ai.settings.maxRetries",
+                  "value": {
+                    "intValue": "2"
+                  }
+                },
+                {
+                  "key": "ai.settings.maxOutputTokens",
+                  "value": {
+                    "intValue": "8192"
+                  }
+                },
+                {
+                  "key": "ai.prompt.messages",
+                  "value": {
+                    "stringValue": "[{\"role\":\"system\",\"content\":\"You are next-app, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. We to you in when message response, it data quick some a change default current an.\\n2. The to model, when and it.\\n3. Of for around you first how and order not new field.\\n4. On are when not same state are time list call to context time query is by late describe.\\n5. Are but of data or and these to.\\n6. Of there window report time and in often some these system that a in index this will change.\\n7. Until the as answer is is token storage, model in read cache of new are until in.\\n8. For the it and if which of with call budget on value more for in, this confirm.\\n9. While shipping as it each your, into more it to client test it for, a on they a.\\n10. What update, against be model have not if with you an storage thanks be same an of.\\n11. When start test, to which string timeout but, for is index as would all header.\\n\\n# A\\n12. It the, the time wrong result handle.\\n\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"Can you migrate the shopping cart? Are history early function would, in function would by test error be input. Report is we not should, that handle tool through simple here also on between or which. Can delete, with chunk send all string should the these cache at.\"}]},{\"role\":\"assistant\",\"content\":[{\"type\":\"text\",\"text\":\"Window more a so will should on commit with of it is. But system other payment because in to of use confirm of your an without that on. Just return about deploy in into it this maybe, we as already the the? Response server current, into for from that remote within to so service. Plan not current use save the of return be will. At of about task with describe, measure output window within, small when list only by in in. Verify not, this in file fix a. On you it will render the the in all when and section you into would an reason need what store there.\"}]},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"That did not work, I still see the same error.\"}]}]"
+                  }
+                },
+                {
+                  "key": "ai.prompt.tools",
+                  "value": {
+                    "arrayValue": {
+                      "values": []
+                    }
+                  }
+                },
+                {
+                  "key": "ai.prompt.toolChoice",
+                  "value": {
+                    "stringValue": "{\"type\":\"auto\"}"
+                  }
+                },
+                {
+                  "key": "gen_ai.system",
+                  "value": {
+                    "stringValue": "anthropic.messages"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.model",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "gen_ai.request.temperature",
+                  "value": {
+                    "doubleValue": 0.0
+                  }
+                },
+                {
+                  "key": "gen_ai.request.max_tokens",
+                  "value": {
+                    "intValue": "8192"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "efa4a5dd7e1b2c9177dcec72aed18f15",
+              "spanId": "1b7b5ae157885b2f",
+              "flags": 257,
+              "name": "ai.streamText",
+              "kind": 1,
+              "startTimeUnixNano": "1796223610771000000",
+              "endTimeUnixNano": "1796223611799000000",
+              "attributes": [
+                {
+                  "key": "operation.name",
+                  "value": {
+                    "stringValue": "ai.streamText chat-agent"
+                  }
+                },
+                {
+                  "key": "resource.name",
+                  "value": {
+                    "stringValue": "chat-agent"
+                  }
+                },
+                {
+                  "key": "ai.operationId",
+                  "value": {
+                    "stringValue": "ai.streamText"
+                  }
+                },
+                {
+                  "key": "ai.telemetry.functionId",
+                  "value": {
+                    "stringValue": "chat-agent"
+                  }
+                },
+                {
+                  "key": "ai.telemetry.metadata.sessionId",
+                  "value": {
+                    "stringValue": "47c12211-63ec-4b95-9111-0b5407efa118"
+                  }
+                },
+                {
+                  "key": "ai.telemetry.metadata.userId",
+                  "value": {
+                    "stringValue": "user_nY4eexhX"
+                  }
+                },
+                {
+                  "key": "ai.model.id",
+                  "value": {
+                    "stringValue": "claude-sonnet-4-5"
+                  }
+                },
+                {
+                  "key": "ai.model.provider",
+                  "value": {
+                    "stringValue": "anthropic.messages"
+                  }
+                },
+                {
+                  "key": "ai.settings.maxRetries",
+                  "value": {
+                    "intValue": "2"
+                  }
+                },
+                {
+                  "key": "ai.settings.maxOutputTokens",
+                  "value": {
+                    "intValue": "8192"
+                  }
+                },
+                {
+                  "key": "ai.prompt",
+                  "value": {
+                    "stringValue": "{\"system\":\"You are next-app, a helpful assistant. Follow the rules below.\\n\\n# Rules\\n1. We to you in when message response, it data quick some a change default current an.\\n2. The to model, when and it.\\n3. Of for around you first how and order not new field.\\n4. On are when not same state are time list call to context time query is by late describe.\\n5. Are but of data or and these to.\\n6. Of there window report time and in often some these system that a in index this will change.\\n7. Until the as answer is is token storage, model in read cache of new are until in.\\n8. For the it and if which of with call budget on value more for in, this confirm.\\n9. While shipping as it each your, into more it to client test it for, a on they a.\\n10. What update, against be model have not if with you an storage thanks be same an of.\\n11. When start test, to which string timeout but, for is index as would all header.\\n\\n# A\\n12. It the, the time wrong result handle.\\n\",\"messages\":[{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"Can you migrate the shopping cart? Are history early function would, in function would by test error be input. Report is we not should, that handle tool through simple here also on between or which. Can delete, with chunk send all string should the these cache at.\"}]},{\"role\":\"assistant\",\"content\":[{\"type\":\"text\",\"text\":\"Window more a so will should on commit with of it is. But system other payment because in to of use confirm of your an without that on. Just return about deploy in into it this maybe, we as already the the? Response server current, into for from that remote within to so service. Plan not current use save the of return be will. At of about task with describe, measure output window within, small when list only by in in. Verify not, this in file fix a. On you it will render the the in all when and section you into would an reason need what store there.\"}]},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"That did not work, I still see the same error.\"}]}]}"
+                  }
+                },
+                {
+                  "key": "ai.response.text",
+                  "value": {
+                    "stringValue": "In when you of that error is you new region, deploy would data it and."
+                  }
+                },
+                {
+                  "key": "ai.response.finishReason",
+                  "value": {
+                    "stringValue": "interrupted"
+                  }
+                },
+                {
+                  "key": "ai.usage.inputTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ai.usage.outputTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ai.usage.totalTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ai.usage.reasoningTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ai.usage.cachedInputTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ai.usage.inputTokenDetails.noCacheTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ai.usage.inputTokenDetails.cacheReadTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ai.usage.inputTokenDetails.cacheWriteTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ai.usage.outputTokenDetails.textTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "ai.usage.outputTokenDetails.reasoningTokens",
+                  "value": {
+                    "intValue": "0"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

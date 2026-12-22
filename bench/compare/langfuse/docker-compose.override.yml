@@ -1,0 +1,31 @@
+# Changes to the upstream docker-compose.yml (copied unchanged next to this file, source and
+# licence in LICENSE.upstream) for the comparison run. Nothing here changes how Langfuse runs or stores data:
+# - no host ports: the load driver joins the stack's network, and the host already has
+#   other services on 5432 and 6379;
+# - a project with fixed local keys at first start (the documented LANGFUSE_INIT_*
+#   variables), so spans can be sent without clicking through the UI.
+services:
+  langfuse-worker:
+    ports: !reset []
+  langfuse-web:
+    ports: !reset []
+    environment:
+      LANGFUSE_INIT_ORG_ID: plcmp-org
+      LANGFUSE_INIT_ORG_NAME: plcmp
+      LANGFUSE_INIT_PROJECT_ID: plcmp-project
+      LANGFUSE_INIT_PROJECT_NAME: plcmp
+      LANGFUSE_INIT_PROJECT_PUBLIC_KEY: pk-lf-plcmp-local
+      LANGFUSE_INIT_PROJECT_SECRET_KEY: sk-lf-plcmp-local
+      LANGFUSE_INIT_USER_EMAIL: plcmp@example.invalid
+      LANGFUSE_INIT_USER_NAME: plcmp
+      LANGFUSE_INIT_USER_PASSWORD: plcmp-local-password
+  langfuse-ai-gateway:
+    ports: !reset []
+  clickhouse:
+    ports: !reset []
+  minio:
+    ports: !reset []
+  redis:
+    ports: !reset []
+  postgres:
+    ports: !reset []

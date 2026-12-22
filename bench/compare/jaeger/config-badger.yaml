@@ -1,0 +1,72 @@
+# Jaeger's Badger example, cmd/jaeger/config-badger.yaml at tag v2.23.0
+# (https://github.com/jaegertracing/jaeger/blob/v2.23.0/cmd/jaeger/config-badger.yaml,
+# Copyright (c) 2026 The Jaeger Authors, Apache-2.0). Changed for the comparison run:
+# - the Badger folders are under /badger (a named volume) instead of /tmp;
+# - the UI config_file line is left out (that file is in Jaeger's source tree, not in
+#   the image).
+# Everything else, the 48 hour span TTL included, is as upstream.
+
+service:
+  extensions: [jaeger_storage, jaeger_query, healthcheckv2]
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [batch]
+      exporters: [jaeger_storage_exporter]
+  telemetry:
+    resource:
+      service.name: jaeger
+    metrics:
+      level: detailed
+      readers:
+        - pull:
+            exporter:
+              prometheus:
+                host: 0.0.0.0
+                port: 8888
+    logs:
+      level: info
+
+extensions:
+  healthcheckv2:
+    use_v2: true
+    http:
+
+  jaeger_query:
+    storage:
+      traces: some_store
+      traces_archive: another_store
+
+  jaeger_storage:
+    backends:
+      some_store:
+        badger:
+          directories:
+            keys: "/badger/jaeger/"
+            values: "/badger/jaeger/"
+          ephemeral: false
+          ttl:
+            spans: 48h # 2 days
+          metrics_update_interval: ${env:BADGER_METRICS_UPDATE_INTERVAL:-10s}
+      another_store:
+        badger:
+          directories:
+            keys: "/badger/jaeger_archive/"
+            values: "/badger/jaeger_archive/"
+          ephemeral: false
+          ttl:
+            spans: 720h # 30 days
+          metrics_update_interval: ${env:BADGER_METRICS_UPDATE_INTERVAL:-10s}
+
+receivers:
+  otlp:
+    protocols:
+      grpc:
+      http:
+
+processors:
+  batch:
+
+exporters:
+  jaeger_storage_exporter:
+    trace_storage: some_store

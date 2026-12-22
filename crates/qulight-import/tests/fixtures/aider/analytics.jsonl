@@ -1,0 +1,5 @@
+{"event": "launched", "properties": {"main_model": "anthropic/claude-sonnet-4-5", "edit_format": "diff"}, "user_id": "b3f1c2d4", "time": 1764849600}
+{"event": "message_send", "properties": {"main_model": "anthropic/claude-sonnet-4-5", "weak_model": "anthropic/claude-haiku-4-5", "editor_model": "anthropic/claude-sonnet-4-5", "edit_format": "diff", "prompt_tokens": 14210, "completion_tokens": 612, "total_tokens": 14822, "cost": 0.052, "total_cost": 0.052}, "user_id": "b3f1c2d4", "time": 1764849630}
+{"event": "message_send", "properties": {"main_model": "anthropic/claude-sonnet-4-5", "weak_model": "anthropic/claude-haiku-4-5", "editor_model": "anthropic/claude-sonnet-4-5", "edit_format": "diff", "prompt_tokens": 15000, "completion_tokens": 300, "total_tokens": 15300, "cost": 0.0495, "total_cost": 0.1015}, "user_id": "b3f1c2d4", "time": 1764849690}
+not json
+{"event": "exit", "properties": {"reason": "Control-D"}, "user_id": "b3f1c2d4", "time": 1764849700}
