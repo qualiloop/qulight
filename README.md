@@ -1,5 +1,7 @@
 # Qulight
 
+[Website](https://qulight.dev/) · [Docs](https://qulight.dev/docs/) · [PyPI](https://pypi.org/project/qulight/) · [npm](https://www.npmjs.com/package/@qulight/cli) · [Releases](https://github.com/qualiloop/qulight/releases)
+
 Follow a request from prompt to tool call to reply. Qulight is an open-source,
 self-hosted trace viewer for LLM apps and coding agents. One Rust binary receives
 OpenTelemetry data, stores it on your disk and serves the web UI, query API and
@@ -27,6 +29,18 @@ Install Qulight once per machine and connect each app to the same server.
 Your agent can reuse a running server or ask to install and start one.
 It checks storage first, then looks for a fresh trace from your app.
 Ask it to report both results. [Setup and removal](docs/agents.md#let-your-coding-agent-set-it-up)
+
+### Try it from the terminal
+
+Pick either command to start the server, then open <http://127.0.0.1:4318/>.
+
+| Package | Run without a global install |
+| --- | --- |
+| [`qulight` on PyPI](https://pypi.org/project/qulight/) | `uvx qulight serve` |
+| [`@qulight/cli` on npm](https://www.npmjs.com/package/@qulight/cli) | `npx @qulight/cli serve` |
+
+To install the CLI and tracing module in your Python environment, run
+`python -m pip install qulight`, then `qulight serve`.
 
 ### Install it yourself
 
@@ -56,17 +70,20 @@ port. The sample is an optional download.
 ### Connect an app
 
 **A Python app.** Qulight includes adapters for OpenAI, Azure OpenAI, Anthropic,
-Gemini, Bedrock, Ollama, LiteLLM, LangChain and LangGraph. From your app directory,
-run
-`qulight init --install-python --write --check`. It copies a standalone module and
-adds missing settings to `.env`. No pip install or interpreter change is needed.
-Add these lines before importing your model client and run the app as usual.
+Gemini, Bedrock, Ollama, LiteLLM, LangChain and LangGraph.
+
+From your app directory, run `qulight init --install-python --write --check` to
+copy the tracing module into your project and add missing settings to `.env`.
+If you already installed `qulight` with pip in the app's environment, run
+`qulight init --write --check` instead.
+
+In a Python file next to `.env`, add these lines before importing your model client.
 
 ```python
 from pathlib import Path
 import qulight
 
-env_path = Path(qulight.__file__).resolve().parent / ".env"
+env_path = Path(__file__).resolve().parent / ".env"
 if not qulight.init(service_name="my-app", env_file=env_path) and qulight.stats()["last_error"]:
     print("Check your Qulight env file and QULIGHT_TRACE_ENDPOINT")
 ```
