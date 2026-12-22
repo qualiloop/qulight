@@ -62,7 +62,10 @@ An organization on PyPI manages access without reserving the project name.
    exact versions are accessible anonymously before publishing the launcher.
 2. Publish the matching `qulight-cli-0.1.0.tgz` launcher with public access.
    Check `npx @qulight/cli@0.1.0 --version` in an empty directory.
-3. Upload the five wheels together to PyPI. Check
+3. Run the **Publish to PyPI** workflow on main with the existing release tag.
+   It verifies the binaries, tests a local installation on Linux and uploads
+   the five wheels through the PyPI trusted publisher for `pypi.yml` and the
+   `pypi` environment. Check
    `uvx qulight@0.1.0 --version` and test `import qulight` with a fresh pip install.
 4. Update the public install guide after the live registry checks pass.
 
