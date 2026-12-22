@@ -2,7 +2,7 @@
 //! `qulight serve`.
 
 use std::io::{BufRead, BufReader, Write};
-use std::net::{TcpListener, TcpStream};
+use std::net::TcpStream;
 use std::path::Path;
 use std::process::{Command, Stdio};
 use std::time::{Duration, Instant};
@@ -19,33 +19,37 @@ struct Setup {
 fn start() -> Setup {
     let tmp = tempfile::tempdir().unwrap();
     let root = tmp.path().to_path_buf();
-    let port = TcpListener::bind("127.0.0.1:0")
-        .unwrap()
-        .local_addr()
-        .unwrap()
-        .port();
+    // Let the server own the port from the start. Probing a released port can
+    // mistake an unrelated listener in a parallel test for this child.
+    let log = root.join("server.log");
     std::fs::write(root.join("none.toml"), "").unwrap();
-    let server = ChildGuard::spawn(
+    let mut server = ChildGuard::spawn(
         Command::new(env!("CARGO_BIN_EXE_qulight"))
             .env("QULIGHT_EXIT_ON_STDIN_EOF", "1")
             .env("QULIGHT_CONFIG", root.join("none.toml"))
             .stdin(Stdio::piped())
             .args(["serve", "--data-dir"])
             .arg(root.join("data"))
-            .args([
-                "--http-listen",
-                &format!("127.0.0.1:{port}"),
-                "--grpc-listen",
-                "off",
-            ])
+            .args(["--http-listen", "127.0.0.1:0", "--grpc-listen", "off"])
             .stdout(Stdio::null())
-            .stderr(Stdio::null()),
+            .stderr(std::fs::File::create(&log).unwrap()),
     );
     let deadline = Instant::now() + Duration::from_secs(20);
-    while TcpStream::connect(("127.0.0.1", port)).is_err() {
-        assert!(Instant::now() < deadline, "server did not start");
+    let port = loop {
+        let output = std::fs::read_to_string(&log).unwrap();
+        if let Some(port) = output
+            .split_once("OTLP/HTTP on http://127.0.0.1:")
+            .and_then(|(_, s)| s.split_once('/'))
+            .and_then(|(port, _)| port.parse::<u16>().ok())
+        {
+            break port;
+        }
+        assert!(
+            Instant::now() < deadline && server.try_wait().unwrap().is_none(),
+            "server did not start: {output}"
+        );
         std::thread::sleep(Duration::from_millis(20));
-    }
+    };
     Setup {
         _tmp: tmp,
         endpoint: format!("http://127.0.0.1:{port}"),

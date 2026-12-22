@@ -1828,7 +1828,7 @@ dependencies = [
 
 [[package]]
 name = "qulight-corpus"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "base64",
  "flate2",
@@ -1838,7 +1838,7 @@ dependencies = [
 
 [[package]]
 name = "qulight-normalise"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "serde_json",
 ]
@@ -1880,7 +1880,7 @@ dependencies = [
 
 [[package]]
 name = "qulight-store"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "blake3",
  "crc32fast",
@@ -1898,7 +1898,7 @@ dependencies = [
 
 [[package]]
 name = "qulight-wal"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "bytes",
  "crc32fast",

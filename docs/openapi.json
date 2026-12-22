@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Qulight Observability query and export API",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Read traces, sessions, usage and cost from a Qulight Observability server, and export spans as JSON Lines, OTLP/JSON or Parquet. Served on the same port as OTLP ingest. Keys: `qulight key create <project> --scope read` (or `full`); ingest-only keys cannot read. On a server that takes data without a key from this machine, reads without a key from this machine work the same way.",
     "license": {
       "name": "Apache-2.0",
