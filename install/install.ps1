@@ -56,9 +56,21 @@ function Install-Qulight {
     $tmp = Join-Path ([IO.Path]::GetTempPath()) ("qulight-install-" + [Guid]::NewGuid().ToString('N'))
     New-Item -ItemType Directory -Path $tmp | Out-Null
     try {
+        $sums = Join-Path $tmp 'SHA256SUMS'
+        Invoke-WebRequest -UseBasicParsing -Uri "$base/SHA256SUMS" -OutFile $sums
+        if ($Version -eq 'latest' -and -not $env:QULIGHT_DOWNLOAD_URL) {
+            foreach ($line in Get-Content -LiteralPath $sums) {
+                if ($line -match "^[0-9a-f]{64}  qulight-$target\.fallback-(v[0-9]+\.[0-9]+\.[0-9]+)$") {
+                    $Version = $Matches[1]
+                    Write-Step "no new build for $target, installing $Version"
+                    $base = "https://github.com/$Repo/releases/download/$Version"
+                    Invoke-WebRequest -UseBasicParsing -Uri "$base/SHA256SUMS" -OutFile $sums
+                    break
+                }
+            }
+        }
         Write-Step "downloading $archive ($Version) from $base"
         Invoke-WebRequest -UseBasicParsing -Uri "$base/$archive" -OutFile (Join-Path $tmp $archive)
-        Invoke-WebRequest -UseBasicParsing -Uri "$base/SHA256SUMS" -OutFile (Join-Path $tmp 'SHA256SUMS')
 
         $cosign = Get-Command cosign -ErrorAction SilentlyContinue
         if ($cosign) {

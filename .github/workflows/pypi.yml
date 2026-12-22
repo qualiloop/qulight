@@ -37,6 +37,7 @@ jobs:
           python scripts/registry/build.py "$TAG" --out target/packages
           python -m twine check --strict target/packages/pypi/*.whl
       - name: Install wheel and read a test trace through the CLI
+        if: hashFiles('target/packages/npm/qulight-cli-linux-x64-*.tgz') != ''
         run: |
           python3 -m venv "$RUNNER_TEMP/test"
           source "$RUNNER_TEMP/test/bin/activate"

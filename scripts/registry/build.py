@@ -34,16 +34,42 @@ def git(*args):
     return subprocess.check_output(["git", *args], cwd=ROOT)
 
 
-def verified_binary(assets, target, tag, commit):
-    path = assets / f"qulight-{target}.bin.gz"
-    checksum = hashlib.sha256(path.read_bytes()).hexdigest()
-    if f"{checksum}  {path.name}" not in (assets / "SHA256SUMS").read_text().splitlines():
-        raise ValueError(f"Checksum mismatch for {path.name}")
+def attest(path, tag, commit):
     subprocess.run([
         "gh", "attestation", "verify", str(path), "--repo", REPO,
         "--signer-workflow", f"{REPO}/.github/workflows/release.yml",
         "--source-ref", f"refs/tags/{tag}", "--source-digest", commit,
     ], check=True)
+
+
+def fallback_versions(assets, tag, commit):
+    manifest = assets / "SHA256SUMS"
+    lines = manifest.read_text().splitlines()
+    if not any(".fallback-" in line for line in lines):
+        return {}
+    attest(manifest, tag, commit)
+    result = {}
+    for line in lines:
+        match = re.fullmatch(r"[a-f0-9]{64}  qulight-(.+)\.fallback-v(\d+\.\d+\.\d+)", line)
+        if not match:
+            continue
+        target, version = match.groups()
+        if target == "docker":
+            continue
+        if (target not in TARGETS or target in result
+                or (assets / f"qulight-{target}.bin.gz").exists()
+                or tuple(map(int, version.split("."))) >= tuple(map(int, tag[1:].split(".")))):
+            raise ValueError(f"Invalid platform fallback for {target}")
+        result[target] = version
+    return result
+
+
+def verified_binary(assets, target, tag, commit):
+    path = assets / f"qulight-{target}.bin.gz"
+    checksum = hashlib.sha256(path.read_bytes()).hexdigest()
+    if f"{checksum}  {path.name}" not in (assets / "SHA256SUMS").read_text().splitlines():
+        raise ValueError(f"Checksum mismatch for {path.name}")
+    attest(path, tag, commit)
     return gzip.decompress(path.read_bytes())
 
 
@@ -129,11 +155,16 @@ def main():
         npm.mkdir(parents=True)
         pypi.mkdir()
         dependencies = {}
+        fallbacks = fallback_versions(assets, tag, commit)
         for target, (system, platform) in TARGETS.items():
+            package = "@qulight/cli-" + system
+            if target in fallbacks:
+                dependencies[package] = fallbacks[target]
+                print(f"Keep {package} at {fallbacks[target]} and omit its wheel")
+                continue
             data = verified_binary(assets, target, tag, commit)
             os_name, cpu = system.split("-")
             exe = "qulight.exe" if os_name == "win32" else "qulight"
-            package = "@qulight/cli-" + system
             dependencies[package] = version
             npm_pack(npm, version, license_text,
                      {"name": package, "os": [os_name], "cpu": [cpu]},

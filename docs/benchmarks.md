@@ -400,7 +400,8 @@ export; every 5th round also traces with errors over 31 days, sessions over 31 d
 
 ## CI gate
 
-`ci.sh` runs in the `packaging` job of `.github/workflows/ci.yml` on the static binary
+When **Footprint benchmarks** is selected, `ci.sh` runs in the `packaging` job of
+`.github/workflows/ci.yml` on the static binary
 taken out of the image (a few minutes on a GitHub Linux runner). It fails the build when a
 number goes over its limit:
 

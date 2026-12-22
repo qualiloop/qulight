@@ -135,9 +135,21 @@ main() {
     trap 'rm -rf "$tmp"' EXIT
     trap 'exit 130' INT TERM
 
+    download "$base/SHA256SUMS" "$tmp/SHA256SUMS"
+    # Only the default latest install can follow a platform fallback. Never
+    # substitute a different version for a pin, a mirror, or a failed download.
+    if [ "$version" = latest ] && [ "$proto" = '=https' ]; then
+        fallback=$(sed -n "s/^[0-9a-f]\{64\}  qulight-$target\.fallback-\(v[0-9][0-9]*\.[0-9][0-9]*\.[0-9][0-9]*\)$/\1/p" "$tmp/SHA256SUMS")
+        if [ -n "$fallback" ]; then
+            case "$fallback" in *[!v0-9.]*) fail "invalid release fallback" ;; esac
+            version=$fallback
+            say "no new build for $target, installing $version"
+            base="https://github.com/$repo/releases/download/$version"
+            download "$base/SHA256SUMS" "$tmp/SHA256SUMS"
+        fi
+    fi
     say "downloading $archive ($version) from $base"
     download "$base/$archive" "$tmp/$archive"
-    download "$base/SHA256SUMS" "$tmp/SHA256SUMS"
 
     # The signature is what proves the files come from this repository's release workflow:
     # SHA256SUMS alone comes from the same place as the archive.

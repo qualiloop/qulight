@@ -58,13 +58,18 @@ server. It uses a temporary store and no model calls.
 Confirm control of the npm organization and the PyPI project before publishing.
 An organization on PyPI manages access without reserving the project name.
 
-1. Publish the five native npm tarballs with public access. Verify all five
+For partial releases, the launcher pins skipped platforms to their previous
+native packages. Verify these versions are available before publishing.
+PyPI receives only newly built wheels. An unpinned pip install selects the
+latest compatible wheel. Test on a selected platform if Linux x64 was skipped.
+
+1. Publish the new native npm tarballs with public access. Verify all five
    exact versions are accessible anonymously before publishing the launcher.
 2. Publish the matching `qulight-cli-0.1.0.tgz` launcher with public access.
    Check `npx @qulight/cli@0.1.0 --version` in an empty directory.
 3. Run the **Publish to PyPI** workflow on main with the existing release tag.
-   It verifies the binaries, tests a local installation on Linux and uploads
-   the five wheels through the PyPI trusted publisher for `pypi.yml` and the
+   It verifies the binaries, tests a local installation when Linux x64 is included
+   and uploads the wheels through the PyPI trusted publisher for `pypi.yml` and the
    `pypi` environment. Check
    `uvx qulight@0.1.0 --version` and test `import qulight` with a fresh pip install.
 4. Update the public install guide after the live registry checks pass.

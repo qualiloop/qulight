@@ -335,8 +335,8 @@ cargo build --release --locked -p qulight
 ./target/release/qulight --version
 ```
 
-That is a build without profile-guided optimisation (PGO). The Linux and Apple silicon
-release binaries are built with PGO: an instrumented build runs a training load
+That is a build without profile-guided optimisation (PGO). Native Linux and Apple silicon
+release builds use PGO. An instrumented build runs a training load
 (`bench/pgo/train.sh`), and its profile steers the release build. The profile of each
 release is published with it (`qulight-<target>.profdata`), so the same binary can be
 built again from the source and that profile:
@@ -456,16 +456,33 @@ curl -s http://127.0.0.1:4318/v1/storage | grep -q '{'
 
 ## Release process (maintainers)
 
-Push a tag `vX.Y.Z` that matches the version in `Cargo.toml`. The
-[release workflow](../.github/workflows/release.yml) then, and only then:
+Push a protected tag `vX.Y.Z` matching `Cargo.toml`. This runs the docs checks.
+Start the [release workflow](../.github/workflows/release.yml) against that tag
+with `gh workflow run release.yml --ref vX.Y.Z`. All five platforms are selected
+by default. Linux tests, formatting, Clippy, dependency checks, Docker, systemd
+and TLS interoperability must pass before publication.
 
-1. builds static binaries for the five targets above, checks each is static, under 12 MiB
-   and prints the right version;
-2. writes the CycloneDX SBOM, `SHA256SUMS`, signs it with Sigstore (keyless, through GitHub's
-   OIDC token) and adds build provenance attestations;
-3. creates the GitHub release with all files (a `-rc.N` style tag makes a pre-release);
-4. builds the `linux/amd64` and `linux/arm64` image from the same binaries, fails if either
+The workflow performs these steps.
+
+1. Builds the selected binaries, checks linkage and size (12 MiB limit), and
+   checks the version on native builds.
+2. Writes the CycloneDX SBOM and `SHA256SUMS`, signs the checksums with Sigstore
+   and adds build provenance attestations.
+3. Creates the GitHub release with all files (a `-rc.N` style tag makes a pre-release).
+4. Builds the `linux/amd64` and `linux/arm64` image from the same binaries, fails if either
    is 15 MiB or more, pushes it to `ghcr.io` with SBOM and provenance, and signs it.
+
+Use `-f cross_mac=true` to build Apple Silicon on Intel macOS without PGO or
+a native smoke test. To omit a platform, pass its flag as false, for example
+`-f macos_arm64=false`. The other flags are `macos_x64`, `windows_x64`,
+`linux_x64` and `linux_arm64`. A skipped platform needs an earlier stable
+release. The default installer and updater follow a platform marker to that
+release and verify its original files. An explicit version pin stays exact.
+Omitting either Linux target leaves the multi-platform container unchanged.
+
+Routine CI runs the Rust checks on Linux. In Actions, use **CI** then **Run
+workflow** to add Windows or macOS tests, packaging, TLS or footprint checks.
+Extra Windows and macOS tests and the footprint checks are optional on releases.
 
 The base image of the source build is pinned by digest in the `Dockerfile`; when bumping
 `RUST_VERSION` or `ALPINE_VERSION`, update `RUST_IMAGE_DIGEST` too
@@ -473,8 +490,7 @@ The base image of the source build is pinned by digest in the `Dockerfile`; when
 
 ### Release protection
 
-Pushing a `v*` tag starts a release. Two repository settings make sure only a maintainer can
-ship one:
+Two repository settings restrict publication to maintainers.
 
 1. **Release tags are protected.** A tag ruleset on `v*` lets only repository admins create,
    move or delete release tags.

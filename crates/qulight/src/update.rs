@@ -84,9 +84,51 @@ struct Release {
 
 impl Release {
     fn latest() -> Result<Self, String> {
-        let url = format!("https://api.github.com/repos/{}/releases/latest", repo()?);
+        let latest = Self::fetch("latest")?;
+        let asset = asset_name()?;
+        let platform = if container() {
+            "qulight-docker"
+        } else {
+            asset.trim_end_matches(".bin.gz")
+        };
+        if let Some(version) = latest.fallback(platform)? {
+            let previous = Self::fetch(&format!("tags/v{version}"))?;
+            if previous.version != version || previous.fallback(platform)?.is_some() {
+                return Err("invalid platform release".into());
+            }
+            return Ok(previous);
+        }
+        Ok(latest)
+    }
+
+    fn fetch(endpoint: &str) -> Result<Self, String> {
+        let url = format!(
+            "https://api.github.com/repos/{}/releases/{endpoint}",
+            repo()?
+        );
         let data = get(&url, 1024 * 1024, 15)?;
         Self::parse(serde_json::from_slice(&data).map_err(|_| "invalid release metadata")?)
+    }
+
+    fn fallback(&self, platform: &str) -> Result<Option<Version>, String> {
+        let prefix = format!("{platform}.fallback-v");
+        let mut matches = self.metadata["assets"]
+            .as_array()
+            .ok_or("missing release assets")?
+            .iter()
+            .filter_map(|a| a["name"].as_str()?.strip_prefix(&prefix));
+        let Some(tag) = matches.next() else {
+            return Ok(None);
+        };
+        let version = Version::parse(tag).map_err(|_| "invalid fallback version")?;
+        if matches.next().is_some()
+            || version >= self.version
+            || !version.pre.is_empty()
+            || !version.build.is_empty()
+        {
+            return Err("expected one earlier stable platform release".into());
+        }
+        Ok(Some(version))
     }
 
     fn parse(metadata: Value) -> Result<Self, String> {
@@ -529,6 +571,22 @@ mod tests {
                 .newer()
         );
         assert!(Release::parse(release("v999.0.0")).unwrap().newer());
+    }
+
+    #[test]
+    fn fallback_is_platform_specific_and_only_accepts_earlier_stable_versions() {
+        let mut meta = release("v2.0.0");
+        meta["assets"] = json!([{"name": "qulight-test.fallback-v1.9.0"}]);
+        let mut r = Release::parse(meta).unwrap();
+        assert_eq!(r.fallback("qulight-other").unwrap(), None);
+        assert_eq!(
+            r.fallback("qulight-test").unwrap(),
+            Some(Version::new(1, 9, 0))
+        );
+        for bad in ["2.0.0", "3.0.0", "1.0.0-beta", "1.0.0+build", "1.0.0/evil"] {
+            r.metadata["assets"] = json!([{"name": format!("qulight-test.fallback-v{bad}")}]);
+            assert!(r.fallback("qulight-test").is_err());
+        }
     }
 
     #[test]

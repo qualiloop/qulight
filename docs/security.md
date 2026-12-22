@@ -121,7 +121,7 @@ HTML. These docs follow the same rule: no scripts, fonts or requests from other 
 - Releases list every file in `SHA256SUMS`, signed with Sigstore keyless signing, plus
   GitHub build provenance attestations and an SBOM ([verify a download](install.md#verify-a-download)).
 - The install scripts check the checksum, and the signature when `cosign` or `gh` is there.
-- CI runs `cargo deny` on every change (RustSec advisories, licences, sources); workflow
+- CI runs `cargo deny` on code changes (RustSec advisories, licences, sources). Workflow
   actions are pinned by commit and tokens have the least rights they need.
 
 ## Reporting a vulnerability
