@@ -1,8 +1,7 @@
 name: Docs
 
-# Builds the docs site from docs/, runs every code block marked `test` in the docs against a
-# freshly built qulight binary, and publishes the site to GitHub Pages. Runs on release tags
-# and by hand.
+# Build the docs and run every code block marked `test` against a fresh Qulight
+# binary on release tags or by manual request.
 
 on:
   push:
@@ -52,9 +51,6 @@ jobs:
             cat build.txt
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
-        with:
-          path: site
 
   snippets:
     name: Test doc snippets
@@ -74,7 +70,7 @@ jobs:
           python-version: "3.12"
       # The snippets install their own Python packages, as a reader would; the runner puts
       # them in a throwaway virtual environment per page. This job has no secrets and no
-      # write access, and the site that gets published comes from the build job.
+      # write access.
       - name: Build qulight
         run: cargo build --locked --release -p qulight -p qulight-docs
       # Model calls go to a local stand-in that answers with fixed, synthetic replies: no API
@@ -82,17 +78,3 @@ jobs:
       # it needs (python) is missing.
       - name: Run the snippets
         run: target/release/qulight-docs test --bin target/release/qulight --require-all
-
-  deploy:
-    name: Publish to GitHub Pages
-    needs: [build, snippets]
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
